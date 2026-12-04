@@ -1,0 +1,602 @@
+{
+ "v0000": {
+  "orig": "In the table, which value corresponds to \"Target Cell ID\"?",
+  "para": "Which value in the table identifies the \"Target Cell ID\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0001": {
+  "orig": "For video call, in Steps 16 and 17, to complete the session and bearer setup, the specific handling as described in clause 7.4.2.2.1 applies.",
+  "para": "The session and bearer setup completion for video calls, specifically during Steps 16 and 17, follows the handling procedures detailed in clause 7.4.2.2.1.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0002": {
+  "orig": "The Destination Layer-2 ID is the unicast Layer-2 ID of target End UE or a broadcast Layer-2 ID. Unicast Layer-2 ID is used if the Layer-2 ID of the Target End UE is known to the UE-to-UE Relay.",
+  "para": "The Destination Layer-2 ID can be either the unicast Layer-2 ID of the intended Target End UE, or a broadcast Layer-2 ID; the unicast Layer-2 ID is selected when the UE-to-UE Relay possesses knowledge of the Target End UE's Layer-2 ID.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0005": {
+  "orig": "Such request also includes the application QoS attributes to be analyzed (latency, bitrate, jitter, application layer PER). A session starts between the VAL UE #1 and a VAL UE #2 (or more VAL UEs).",
+  "para": "The request further specifies the application QoS attributes for analysis, namely latency, bitrate, jitter, and application layer PER. A session is established between a VAL UE #1 and one or more VAL UE #2.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0006": {
+  "orig": "This procedure is mapped to the commands Configuration-Information-Request/Answer in the Diameter application specified in clause 6. The tables 5.4.1-1 and 5.4.1-2 detail the involved information elements.",
+  "para": "The Diameter application, as defined in clause 6, utilizes Configuration-Information-Request/Answer commands for this procedure, and the information elements involved are described in tables 5.4.1-1 and 5.4.1-2.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0007": {
+  "orig": "This IE contains the definition of this broadcast message. The length of this IE is 19 bits and it is mandatory. This IE contains the following bits.",
+  "para": "This broadcast message is defined within this IE, which has a length of 19 bits and is required. The following bits are included in this IE.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0008": {
+  "orig": "This solution addresses key issue #4 on AL-FEC awareness for PDU Set handling and Key Issue #3: Enhancements for application-layer FEC support.",
+  "para": "This solution resolves critical issue #4 concerning AL-FEC awareness in PDU Set handling, as well as addressing Key Issue #3: Enhancements for application-layer FEC support.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0010": {
+  "orig": "In summary the applicable steps (1 and 3) do not provide any benefit.",
+  "para": "The procedures specified in steps 1 and 3 yield no advantages.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0011": {
+  "orig": "In the table, which Description corresponds to \"\"nhss-ims-uecm:authorize:invoke\"\"?",
+  "para": "Which entry in the table maps to the identifier \"\"nhss-ims-uecm:authorize:invoke\"\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0012": {
+  "orig": "This parameter is used to indicate the SLPK allocated by the SLPKMF. The calculation of the SLPK is defined in 3GPP TS 33.533 [5].",
+  "para": "The SLPK allocated by the SLPKMF is indicated by this parameter, with its calculation specified in 3GPP TS 33.533 [5].",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0013": {
+  "orig": "In the table, which value corresponds to \"IDP\"?",
+  "para": "Within the provided table, identify the value associated with the identifier \"IDP\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0014": {
+  "orig": "In the table, which value corresponds to \"objectClass\"?",
+  "para": "Within the provided table, identify the value associated with the attribute \"objectClass\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0015": {
+  "orig": "In the table, which value corresponds to \"event type\"?",
+  "para": "Within the provided table, identify the value associated with the field labeled \"event type\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0018": {
+  "orig": "CS domain online charging is implemented by CAMEL techniques as described in TS 23.078 [207] and TS 29.078 [212], i.e. outside the scope of the 32 series of charging TSs.",
+  "para": "Utilizing CAMEL techniques, as detailed in TS 23.078 [207] and TS 29.078 [212], CS domain online charging is performed and is therefore not covered by the 32 series of charging TSs.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0019": {
+  "orig": "In the table, which value corresponds to \"C-MSISDN\"?",
+  "para": "Identify the \"C-MSISDN\" value presented in the table.",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0020": {
+  "orig": "For scenario 3, a mapping to a deployment architecture is provided in figure 5.9.3-2.",
+  "para": "Figure 5.9.3-2 illustrates the mapping to a deployment architecture for scenario 3.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0021": {
+  "orig": "UE category M1 is designed to operate in the E-UTRA satellite access operating bands defined in Table 5.2-1 in both half duplex FDD mode and full-duplex FDD mode.",
+  "para": "The UE category M1 supports operation within the E-UTRA satellite access bands specified in Table 5.2-1, utilizing both half-duplex and full-duplex FDD modes.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0024": {
+  "orig": "In the table, which value corresponds to \"64 kbit/s\"?",
+  "para": "Within the provided table, identify the value that represents \"64 kbit/s\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0026": {
+  "orig": "The ngKSI (Key Set Identifier in 5G) as defined in TS 33.501 [105] is coded on 1 byte.",
+  "para": "According to TS 33.501 [105], the ngKSI (Key Set Identifier in 5G) is represented using a 1-byte encoding.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0031": {
+  "orig": "In the table, which value corresponds to \"OFDMA\"?",
+  "para": "Which entry in the table represents the value for \"OFDMA\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0032": {
+  "orig": "The filter language used in the SS is the XPath Language (see W3C XPath 1.0 specification [9]). Service Provider may throw a FilterComplexityLimit fault when a given filter is too complex.",
+  "para": "The SS employs the XPath Language (as defined in W3C XPath 1.0 specification [9]) for filtering; a FilterComplexityLimit fault may be raised by the Service Provider if a filter exceeds complexity limits.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0033": {
+  "orig": "According to the specification, what does the term **Registration expiration interval** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **Registration expiration interval**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0034": {
+  "orig": "The information flows for the CUG supplementary service are shown in figures 1.3 to 1.7.",
+  "para": "Figures 1.3 through 1.7 illustrate the information flows for the CUG supplementary service.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0036": {
+  "orig": "In the table, which value corresponds to \"'6F05'\"?",
+  "para": "Within the provided table, identify the value associated with the identifier \"'6F05'\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0038": {
+  "orig": "The total maximum of free format data Furnish Charging Information is 160 octets.",
+  "para": "A maximum of 160 octets is allocated for the Furnish Charging Information free format data.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0039": {
+  "orig": "The warning messages use the coding scheme for CBS data specified in 3GPP TS 23.038 [3].",
+  "para": "CBS data is encoded according to the scheme defined in 3GPP TS 23.038 [3] for the warning messages.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0040": {
+  "orig": "The number of parallel HARQ processes per HARQ entity is specified in TS 36.213 [2], clause 8. NB-IoT has one or two UL HARQ processes.",
+  "para": "According to TS 36.213 [2], clause 8, the quantity of parallel HARQ processes allocated to each HARQ entity is defined, with NB-IoT employing either one or two uplink HARQ processes.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0042": {
+  "orig": "A Phase 2 network shall not send network initiated requests or notifications during a mobile initiated USSD request if the MS or any network entity involved in the operation is of Phase 1.",
+  "para": "If the Mobile Station (MS) or any network element participating in the process is operating in Phase 1, a Phase 2 network must refrain from transmitting network-initiated requests or notifications while a USSD request was started by the mobile device.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0043": {
+  "orig": "According to the specification, what does the term **Application type** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **Application type**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0045": {
+  "orig": "The required TMSI addressing space is thereby reduced to 15 bit per MSC.",
+  "para": "Consequently, the TMSI addressing space is limited to 15 bits for each MSC.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0046": {
+  "orig": "The general rules for IP address and UDP port number handling for the GTP messages on the Sv interface is per 3GPP TS 29.274 [3].",
+  "para": "Handling of IP addresses and UDP port numbers in GTP messages on the Sv interface follows the guidelines specified in 3GPP TS 29.274 [3].",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0047": {
+  "orig": "If successful, the Media AF shall return a *200 (OK)* HTTP response message that includes a representation of the target Dynamic Policy Instance resource (see clause 9.3.3.1) in the response message body.",
+  "para": "Upon successful completion, the Media AF will provide a *200 (OK)* HTTP response, containing a representation of the target Dynamic Policy Instance resource (as detailed in clause 9.3.3.1), within the response message body.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0048": {
+  "orig": "For US E-911-calls an additional method is given by looking at the CPC field. A special value is given.",
+  "para": "The CPC field provides an alternative approach for US E-911 calls, utilizing a designated value.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0051": {
+  "orig": "In the table, which value corresponds to \"MSISDN\"?",
+  "para": "Identify the entry in the table that represents the \"MSISDN\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0052": {
+  "orig": "In the table, which value corresponds to \"GSM900\"?",
+  "para": "Which entry in the table represents the value for \"GSM900\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0054": {
+  "orig": "In the table, which value corresponds to \"1 to X\"?",
+  "para": "Within the provided table, identify the value that represents the range \"1 to X\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0057": {
+  "orig": "Solutions #5.1 solves key issues #5.1. The satellite information is reported to CHF in MNO and A-CHF to support MVNO charging.",
+  "para": "To facilitate MVNO charging, Solutions #5.1 addresses critical issues #5.1 by reporting satellite information to CHF in MNO and A-CHF.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0058": {
+  "orig": "In the table, which value corresponds to \"TCH/AFS 4.75\"?",
+  "para": "Identify the value in the table that is associated with \"TCH/AFS 4.75\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0059": {
+  "orig": "A complete specification of Rijndael-256-256 is given in clause 11 of this document.",
+  "para": "Clause 11 of this document provides a full specification for Rijndael-256-256.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0060": {
+  "orig": "In the table, which value corresponds to \"2D relative location\"?",
+  "para": "Which entry in the table represents the \"2D relative location\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0061": {
+  "orig": "SA1 has performed various studies on IoT in previous releases, where related normative stage 1 requirements are introduced in TS 22.011 [9], TS 22.278 [7], TS 22.368 [6], and TS 22.261 [8].",
+  "para": "Previous releases saw SA1 conduct multiple investigations into IoT, resulting in the incorporation of relevant normative stage 1 requirements within TS 22.011 [9], TS 22.278 [7], TS 22.368 [6], and TS 22.261 [8].",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0063": {
+  "orig": "In the table, which value corresponds to \"#bb\"?",
+  "para": "Which value in the table is assigned to the identifier \"#bb\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0064": {
+  "orig": "The first quarter of an RLP frame to be transmitted shall contain the E2 and E3 bit code 00 as shown in Table 1. The second quarter contains the code 01, etc.",
+  "para": "As illustrated in Table 1, the initial quarter of an RLP frame's transmission must include the E2 and E3 bit code 00, with subsequent quarters utilizing codes such as 01.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0066": {
+  "orig": "Figure 7.6.2.6-1 describes how IMS CW is performed via the MSC Server enhanced for ICS.",
+  "para": "The procedure for performing IMS CW using an MSC Server enhanced for ICS is illustrated in Figure 7.6.2.6-1.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0068": {
+  "orig": "The \"Security Threats and Requirements\" specified in 21.133 [1] shall not be compromised.",
+  "para": "The security threats and requirements detailed in 21.133 [1] must remain uncompromised.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0069": {
+  "orig": "In the table, which value corresponds to \"CDR\"?",
+  "para": "Which value in the table represents the \"CDR\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0070": {
+  "orig": "In the table, which value corresponds to \"S-CSCF\"?",
+  "para": "Within the provided table, identify the value associated with the identifier \"S-CSCF\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0072": {
+  "orig": "The grouping implies that if e.g. code 25 is used, the Supplementary Service procedure concerned applies to all Asynchronous Data Circuit mode Bearer Services subscribed to.",
+  "para": "For instance, if code 25 is utilized, the relevant Supplementary Service procedure is applicable to all Asynchronous Data Circuit mode Bearer Services to which a user is subscribed.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0073": {
+  "orig": "Table 5.2.A-3 contains additional parameter to be hold when optimised handover to 3GPP2 is supported.",
+  "para": "When optimised handover to 3GPP2 is supported, Table 5.2.A-3 includes further parameters that must be maintained.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0075": {
+  "orig": "Spare bits should be set to \"0\" by the sender and should not be checked by the receiver.",
+  "para": "The sender is responsible for setting spare bits to \"0\", and the receiver is not expected to validate them.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0076": {
+  "orig": "In the table, which Measurement Bandwidth corresponds to \"30 MHz - 1 GHz\"?",
+  "para": "Which Measurement Bandwidth in the table is associated with the range \"30 MHz to 1 GHz\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0077": {
+  "orig": "In the table, which value corresponds to \"PDU Set Sequence number\"?",
+  "para": "Within the provided table, identify the value associated with the field labeled \"PDU Set Sequence number\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0078": {
+  "orig": "Non-LSA subscriber shall consider exclusive access cells as not suitable, only allowing to camp for emergency calls (limited service state 3GPP TS 23.122 [3]).",
+  "para": "For non-LSA subscribers, exclusive access cells are deemed unsuitable for general camping, permitting only camping for emergency calls under a limited service state (as defined in 3GPP TS 23.122 [3]).",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0079": {
+  "orig": "In the table, which value corresponds to \"T#22\"?",
+  "para": "Within the provided table, identify the value associated with the identifier \"T#22\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0080": {
+  "orig": "In the table, which Value corresponds to \"OCNG pattern\"?",
+  "para": "Which Value in the table identifies the \"OCNG pattern\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0081": {
+  "orig": "In the table, which Meaning corresponds to \"0000 0001\"?",
+  "para": "Which Meaning in the table is associated with the value \"0000 0001\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0084": {
+  "orig": "In the table, which value corresponds to \"RF electromagnetic field (80 MHz to 6000 MHz)\"?",
+  "para": "Within the provided table, identify the value associated with the frequency range of \"RF electromagnetic field (80 MHz to 6000 MHz)\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0085": {
+  "orig": "In the table, which value corresponds to \"51MF Offset Value Nb10 (MSB)\"?",
+  "para": "Identify the value in the table that is associated with the identifier \"51MF Offset Value Nb10 (MSB)\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0087": {
+  "orig": "This reference point is implemented using the existing mechanisms of CAMEL phase 4, 3GPP Release 5.",
+  "para": "The implementation of this reference point leverages the mechanisms defined in CAMEL phase 4, as specified in 3GPP Release 5.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0088": {
+  "orig": "When a 401 (Unauthorized) response to a REGISTER is received the UE shall behave as described in subclause 5.1.1.5.6.",
+  "para": "Upon receipt of a 401 (Unauthorized) response to a REGISTER, the UE must follow the procedure outlined in subclause 5.1.1.5.6.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0089": {
+  "orig": "Having established calls to these two parties with one call active and the other on hold, enter 3 followed by SEND for a multiparty conversation.",
+  "para": "To initiate a multiparty conversation after establishing active communication with both parties (one active, one on hold), input 3 followed by SEND.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0090": {
+  "orig": "In the table, which value corresponds to \"additionalInformation\"?",
+  "para": "Within the provided table, identify the value associated with the field labeled \"additionalInformation\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0091": {
+  "orig": "The PNM AS sends a HTTP 200 OK response to the PN UE to indicate the success of the PN-deconfiguration.",
+  "para": "Upon successful PN-deconfiguration, the PNM AS transmits an HTTP 200 OK response to the PN UE.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0093": {
+  "orig": "In the table, which value corresponds to \"Transaction management\"?",
+  "para": "Which entry in the table identifies \"Transaction management\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0094": {
+  "orig": "In case 1, the MNP-SRF may perform one of the following depending on agreements within the number portability domain.",
+  "para": "Depending on agreements established within the number portability domain, the MNP-SRF may execute one of the actions listed below in scenario 1.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0095": {
+  "orig": "In the table, which value corresponds to \"Monitoring Event Report (see 6.4.3)\"?",
+  "para": "Referring to the table, what value is associated with the \"Monitoring Event Report\" as defined in section 6.4.3?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0096": {
+  "orig": "The UE-to-UE Relay Discovery Announcement message is sent using the Source Layer-2 ID and Destination Layer-2 ID as described in clause 5.8.4.",
+  "para": "As detailed in clause 5.8.4, the Source Layer-2 ID and Destination Layer-2 ID are utilized when transmitting the UE-to-UE Relay Discovery Announcement message.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0097": {
+  "orig": "The IRPAgent shall use the `locator` parameter. The value of \"channel 1\" is an example. IRPAgent could choose any other identification.",
+  "para": "The `locator` parameter must be utilized by the IRPAgent, with \"channel 1\" serving as a sample value; however, the IRPAgent is permitted to select an alternative identifier.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0099": {
+  "orig": "According to the specification, what does the term **Naming conventions** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **Naming conventions**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0100": {
+  "orig": "The 22.278 provides efficient data transmission in between core network and UE.",
+  "para": "Efficient data transmission between the core network and the User Equipment is facilitated by 3GPP TS 22.278.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0102": {
+  "orig": "In the table, which value corresponds to \"RAI\"?",
+  "para": "Which value in the table identifies \"RAI\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0103": {
+  "orig": "In the table, which AVP corresponds to \"Final Unit Action\"?",
+  "para": "Which AVP in the table identifies \"Final Unit Action\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0104": {
+  "orig": "If the serving network supports HSS based P-CSCF restoration procedures and the P-CSCF has no binding for the identity in the Request-URI, the P-CSCF shall reject the request with a 404 (Not Found) response.",
+  "para": "When the serving network provides HSS-based P-CSCF restoration, and the P-CSCF lacks a binding for the identity specified in the Request-URI, the P-CSCF must respond to the request with a 404 (Not Found) error.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0105": {
+  "orig": "The authentication management field (AMF) shall have a length of 16 bits.",
+  "para": "The authentication management field (AMF) must be 16 bits in length.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0107": {
+  "orig": "MSC#2 conveys call acceptance to MSC#1 forwarding any User-User information to MSC#1 that is included in the CONNECT from CUA#2.",
+  "para": "Upon receiving a CONNECT from CUA#2, MSC#2 relays call acceptance to MSC#1, along with any User-User information present within that CONNECT message.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0109": {
+  "orig": "In the table, which value corresponds to \"2023-09\"?",
+  "para": "Which entry in the table represents the value for \"2023-09\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0110": {
+  "orig": "In the table, which value corresponds to \"STN-SR\"?",
+  "para": "Identify the value in the table that is associated with the identifier \"STN-SR\".",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0111": {
+  "orig": "Figure 5.2.2.3-1 below presents the architecture for the S-CSCF and the HSS to provide presence related information to the Presence Server.",
+  "para": "The architecture facilitating the provision of presence-related information to the Presence Server by the S-CSCF and the HSS is illustrated in Figure 5.2.2.3-1 below.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0112": {
+  "orig": "In the table, which value corresponds to \"2023-09\"?",
+  "para": "Which entry in the table represents the value for \"2023-09\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0113": {
+  "orig": "The version-independent semantics of HTTP specified in RFC 9110 [11] shall be followed.",
+  "para": "Adherence to the version-independent semantics of HTTP, as defined in RFC 9110 [11], is required.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0114": {
+  "orig": "Same as steps for OPTIONS when no CS call is established, see clause B.6.2 steps 1 to 4.",
+  "para": "For scenarios where a CS call is not established, the procedure mirrors that of OPTIONS, as detailed in clause B.6.2, steps 1 through 4.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0115": {
+  "orig": "Provider and the BM-SC. The delivery method is set based on \u201cSession Type\u201d property, as described in tables 5.4A-2, 5.4A-3, 5.4A-4, 5.4A-5, and 5.4A-6 in TS 26.346 [16].",
+  "para": "The delivery method is determined by the \"Session Type\" property, as detailed in tables 5.4A-2 through 5.4A-6 of TS 26.346 [16], and is configured by the Provider and the BM-SC.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0116": {
+  "orig": "A more elaborated background is found in TS 22.226 [3], Global Text Telephony, Stage 1, Annex A.",
+  "para": "For a more detailed explanation, refer to TS 22.226 [3], Global Text Telephony, Stage 1, Annex A.",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0117": {
+  "orig": "Table 11.5.2-3 provides a list of general error events exposed by the Media Session Handler.",
+  "para": "The Media Session Handler exposes a list of general error events, as detailed in Table 11.5.2-3.",
+  "ok": false,
+  "kind": "tf"
+ },
+ "v0118": {
+  "orig": "In the table, which value corresponds to \"2019-12\"?",
+  "para": "Which entry in the table represents the value associated with \"2019-12\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0119": {
+  "orig": "In the table, which Description corresponds to \"Current location report\"?",
+  "para": "Which entry in the table describes a \"Current location report\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0120": {
+  "orig": "The protocol used between the S-CSCF and HSS (Cx Interface) is specified in 3GPP TS 29.228 [8].",
+  "para": "3GPP TS 29.228 [8] details the protocol employed for communication between the S-CSCF and HSS (Cx Interface).",
+  "ok": true,
+  "kind": "tf"
+ },
+ "v0122": {
+  "orig": "According to the specification, what does the term **Traffic mode** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **Traffic mode**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0129": {
+  "orig": "In the table, which value corresponds to \"DCCA\"?",
+  "para": "Which entry in the table represents the value for \"DCCA\"?",
+  "ok": true,
+  "kind": "table"
+ },
+ "v0160": {
+  "orig": "According to the specification, what does the term **User-Agent** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **User-Agent**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0169": {
+  "orig": "According to the specification, what does the term **Presence User Agent** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **Presence User Agent**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0174": {
+  "orig": "According to the specification, what does the term **Regionally Provided Service** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **Regionally Provided Service**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0206": {
+  "orig": "According to the specification, what does the term **number portability status** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **number portability status**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0219": {
+  "orig": "According to the specification, what does the term **portable number** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **portable number**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0271": {
+  "orig": "According to the specification, what does the term **MS clears transaction** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **MS clears transaction**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0284": {
+  "orig": "According to the specification, what does the term **Implicit Grant handling** describe?",
+  "para": "As defined in the specification, what is the meaning of **Implicit Grant handling**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0295": {
+  "orig": "According to the specification, what does the term **REQ-EUSPC-CON-4** describe?",
+  "para": "As defined in the specification, what is the meaning of the identifier **REQ-EUSPC-CON-4**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0300": {
+  "orig": "According to the specification, what does the term **Secondary Serving E-DCH RLS or Secondary Serving RLS** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **Secondary Serving E-DCH RLS** or **Secondary Serving RLS**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0310": {
+  "orig": "According to the specification, what does the term **Category NB1/NB2 in-band operation** describe?",
+  "para": "As defined in the specification, what is the meaning of **Category NB1/NB2 in-band operation**?",
+  "ok": true,
+  "kind": "definition"
+ },
+ "v0319": {
+  "orig": "According to the specification, what does the term **REQ-EUSPC-CON-5** describe?",
+  "para": "As defined in the specification, what is the meaning of the term **REQ-EUSPC-CON-5**?",
+  "ok": true,
+  "kind": "definition"
+ }
+}
