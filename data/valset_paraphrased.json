@@ -1,0 +1,1336 @@
+[
+ {
+  "question": "Which value in the table identifies the \"Target Cell ID\"? (according to 3GPP Rel-19, TS 29.280 v19.0.0)",
+  "options": {
+   "A": "ARP",
+   "B": "Target RNC ID",
+   "C": "Service Area Identifier",
+   "D": "Target Global Cell ID"
+  },
+  "answer": "D",
+  "spec": "29.280",
+  "gold": 35,
+  "kind": "table",
+  "ID": "v0000"
+ },
+ {
+  "question": "The session and bearer setup completion for video calls, specifically during Steps 16 and 17, follows the handling procedures detailed in clause 7.4.2.2.1. (according to 3GPP Rel-19, TS 23.292 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.292",
+  "gold": 231,
+  "kind": "tf",
+  "ID": "v0001"
+ },
+ {
+  "question": "The session and bearer setup completion for video calls, specifically during Steps 16 and 34, follows the handling procedures detailed in clause 7.4.2.2.1. (according to 3GPP Rel-19, TS 23.292 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.292",
+  "gold": 231,
+  "kind": "tf",
+  "ID": "v0001f"
+ },
+ {
+  "question": "The Destination Layer-2 ID can be either the unicast Layer-2 ID of the intended Target End UE, or a broadcast Layer-2 ID; the unicast Layer-2 ID is selected when the UE-to-UE Relay possesses knowledge of the Target End UE's Layer-2 ID. (according to 3GPP Rel-19, TS 23.304 v19.3.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.304",
+  "gold": 985,
+  "kind": "tf",
+  "ID": "v0002"
+ },
+ {
+  "question": "The Destination Layer-4 ID can be either the unicast Layer-2 ID of the intended Target End UE, or a broadcast Layer-2 ID; the unicast Layer-2 ID is selected when the UE-to-UE Relay possesses knowledge of the Target End UE's Layer-2 ID. (according to 3GPP Rel-19, TS 23.304 v19.3.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.304",
+  "gold": 985,
+  "kind": "tf",
+  "ID": "v0002f"
+ },
+ {
+  "question": "This broadcast message is defined within this IE, which has a length of 19 bits and is required. The following bits are included in this IE. (according to 3GPP Rel-19, TS 44.035 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "44.035",
+  "gold": 20,
+  "kind": "tf",
+  "ID": "v0007"
+ },
+ {
+  "question": "This broadcast message is defined within this IE, which has a length of 38 bits and is required. The following bits are included in this IE. (according to 3GPP Rel-19, TS 44.035 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "44.035",
+  "gold": 20,
+  "kind": "tf",
+  "ID": "v0007f"
+ },
+ {
+  "question": "This solution resolves critical issue #4 concerning AL-FEC awareness in PDU Set handling, as well as addressing Key Issue #3: Enhancements for application-layer FEC support. (according to 3GPP Rel-19, TS 26.822 v19.1.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "26.822",
+  "gold": 386,
+  "kind": "tf",
+  "ID": "v0008"
+ },
+ {
+  "question": "This solution resolves critical issue #8 concerning AL-FEC awareness in PDU Set handling, as well as addressing Key Issue #3: Enhancements for application-layer FEC support. (according to 3GPP Rel-19, TS 26.822 v19.1.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "26.822",
+  "gold": 386,
+  "kind": "tf",
+  "ID": "v0008f"
+ },
+ {
+  "question": "The procedures specified in steps 1 and 3 yield no advantages. (according to 3GPP Rel-19, TS 23.335 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.335",
+  "gold": 123,
+  "kind": "tf",
+  "ID": "v0010"
+ },
+ {
+  "question": "The procedures specified in steps 2 and 3 yield no advantages. (according to 3GPP Rel-19, TS 23.335 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.335",
+  "gold": 123,
+  "kind": "tf",
+  "ID": "v0010f"
+ },
+ {
+  "question": "Which entry in the table maps to the identifier \"\"nhss-ims-uecm:authorize:invoke\"\"? (according to 3GPP Rel-19, TS 29.562 v19.1.0)",
+  "options": {
+   "A": "Access to invoke the Authorize custom operation",
+   "B": "Access to create S-CSCF Registration resources",
+   "C": "Access to the Nhss IMS UE Context Management API",
+   "D": "Access to read the S-CSCF Restoration resource"
+  },
+  "answer": "A",
+  "spec": "29.562",
+  "gold": 550,
+  "kind": "table",
+  "ID": "v0011"
+ },
+ {
+  "question": "The SLPK allocated by the SLPKMF is indicated by this parameter, with its calculation specified in 3GPP TS 33.533 [5]. (according to 3GPP Rel-19, TS 24.514 v19.2.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "24.514",
+  "gold": 345,
+  "kind": "tf",
+  "ID": "v0012"
+ },
+ {
+  "question": "The SLPK allocated by the SLPKMF is indicated by this parameter, with its calculation specified in 3GPP TS 33.533 [10]. (according to 3GPP Rel-19, TS 24.514 v19.2.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "24.514",
+  "gold": 345,
+  "kind": "tf",
+  "ID": "v0012f"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the identifier \"IDP\". (according to 3GPP Rel-19, TS 24.259 v19.0.0)",
+  "options": {
+   "A": "IMS Communication Service Identifier",
+   "B": "International Mobile Equipment Identity",
+   "C": "Integrated Services Digital Network",
+   "D": "IM CN subsystem",
+   "E": "Initial Detection Point"
+  },
+  "answer": "E",
+  "spec": "24.259",
+  "gold": 24,
+  "kind": "table",
+  "ID": "v0013"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the attribute \"objectClass\". (according to 3GPP Rel-19, TS 32.352 v19.0.0)",
+  "options": {
+   "A": "CSIRP.objectClass.",
+   "B": "CSIRP.heartbeatPeriod",
+   "C": "\"notifyHeartbeat\"",
+   "D": "CSIRP.objectInstance."
+  },
+  "answer": "A",
+  "spec": "32.352",
+  "gold": 41,
+  "kind": "table",
+  "ID": "v0014"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the field labeled \"event type\". (according to 3GPP Rel-19, TS 33.108 v19.0.0)",
+  "options": {
+   "A": "Provide the date and time the event is detected.",
+   "B": "Provide location information request event type.",
+   "C": "Shall be provided.",
+   "D": "Provide at least one and others when available."
+  },
+  "answer": "B",
+  "spec": "33.108",
+  "gold": 688,
+  "kind": "table",
+  "ID": "v0015"
+ },
+ {
+  "question": "Utilizing CAMEL techniques, as detailed in TS 23.078 [207] and TS 29.078 [212], CS domain online charging is performed and is therefore not covered by the 32 series of charging TSs. (according to 3GPP Rel-19, TS 32.276 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "32.276",
+  "gold": 32,
+  "kind": "tf",
+  "ID": "v0018"
+ },
+ {
+  "question": "Utilizing CAMEL techniques, as detailed in TS 23.078 [207] and TS 29.078 [212], CS domain online charging is performed and is therefore not covered by the 64 series of charging TSs. (according to 3GPP Rel-19, TS 32.276 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "32.276",
+  "gold": 32,
+  "kind": "tf",
+  "ID": "v0018f"
+ },
+ {
+  "question": "Identify the \"C-MSISDN\" value presented in the table. (according to 3GPP Rel-19, TS 23.292 v19.0.0)",
+  "options": {
+   "A": "UE assisted Terminating ADS",
+   "B": "Correlation MSISDN",
+   "C": "IMS Centralized Services",
+   "D": "IP Multimedia Routing Number.",
+   "E": "Unified Data Management"
+  },
+  "answer": "B",
+  "spec": "23.292",
+  "gold": 66,
+  "kind": "table",
+  "ID": "v0019"
+ },
+ {
+  "question": "The UE category M1 supports operation within the E-UTRA satellite access bands specified in Table 5.2-1, utilizing both half-duplex and full-duplex FDD modes. (according to 3GPP Rel-19, TS 36.102 v19.3.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "36.102",
+  "gold": 79,
+  "kind": "tf",
+  "ID": "v0021"
+ },
+ {
+  "question": "The UE category M1 supports operation within the E-UTRA satellite access bands specified in Table 5.2-2, utilizing both half-duplex and full-duplex FDD modes. (according to 3GPP Rel-19, TS 36.102 v19.3.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "36.102",
+  "gold": 79,
+  "kind": "tf",
+  "ID": "v0021f"
+ },
+ {
+  "question": "Within the provided table, identify the value that represents \"64 kbit/s\". (according to 3GPP Rel-19, TS 48.020 v19.0.0)",
+  "options": {
+   "A": "5X11,2 kbit/s",
+   "B": "4X9,6 kbit/s",
+   "C": "6x11,2 kbit/s w/padd.",
+   "D": "5X9,6 kbit/s"
+  },
+  "answer": "C",
+  "spec": "48.020",
+  "gold": 91,
+  "kind": "table",
+  "ID": "v0024"
+ },
+ {
+  "question": "According to TS 33.501 [105], the ngKSI (Key Set Identifier in 5G) is represented using a 1-byte encoding. (according to 3GPP Rel-19, TS 31.102 v19.1.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "31.102",
+  "gold": 1388,
+  "kind": "tf",
+  "ID": "v0026"
+ },
+ {
+  "question": "According to TS 33.501 [105], the ngKSI (Key Set Identifier in 5G) is represented using a 2-byte encoding. (according to 3GPP Rel-19, TS 31.102 v19.1.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "31.102",
+  "gold": 1388,
+  "kind": "tf",
+  "ID": "v0026f"
+ },
+ {
+  "question": "Which entry in the table represents the value for \"OFDMA\"? (according to 3GPP Rel-19, TS 36.102 v19.3.0)",
+  "options": {
+   "A": "Orthogonal Frequency Division Multiple Access",
+   "B": "OFDMA Channel Noise Generator",
+   "C": "Quadrature Amplitude Modulation",
+   "D": "Radio Access Network",
+   "E": "Out-of-band"
+  },
+  "answer": "A",
+  "spec": "36.102",
+  "gold": 71,
+  "kind": "table",
+  "ID": "v0031"
+ },
+ {
+  "question": "The SS employs the XPath Language (as defined in W3C XPath 1.0 specification [9]) for filtering; a FilterComplexityLimit fault may be raised by the Service Provider if a filter exceeds complexity limits. (according to 3GPP Rel-19, TS 28.669 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "28.669",
+  "gold": 35,
+  "kind": "tf",
+  "ID": "v0032"
+ },
+ {
+  "question": "The SS employs the XPath Language (as defined in W3C XPath 2 specification [9]) for filtering; a FilterComplexityLimit fault may be raised by the Service Provider if a filter exceeds complexity limits. (according to 3GPP Rel-19, TS 28.669 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "28.669",
+  "gold": 35,
+  "kind": "tf",
+  "ID": "v0032f"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **Registration expiration interval**? (according to 3GPP Rel-19, TS 24.229 v19.2.0)",
+  "options": {
+   "A": "The registration procedure initiated by the UE to explicitly register an additional public user identity during the life time of the registration of another registered public user identity, where both public user identities have the same contact address and P-CSCF",
+   "B": "An indication on how long a registration is valid, indicated using the Expires header field, or the \"expires\" header field parameter within the Contact header field, according to the procedures specified in RFC 3261 [26]",
+   "C": "An emergency registration that is also an initial registration"
+  },
+  "answer": "B",
+  "spec": "24.229",
+  "gold": 471,
+  "kind": "definition",
+  "ID": "v0033"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the identifier \"'6F05'\". (according to 3GPP Rel-19, TS 31.102 v19.1.0)",
+  "options": {
+   "A": "Operator controlled signal threshold per access technology",
+   "B": "HPLMN Direct Access Indicator",
+   "C": "enhanced AKA support",
+   "D": "Operator CSG Type",
+   "E": "Language indication"
+  },
+  "answer": "E",
+  "spec": "31.102",
+  "gold": 2166,
+  "kind": "table",
+  "ID": "v0036"
+ },
+ {
+  "question": "A maximum of 160 octets is allocated for the Furnish Charging Information free format data. (according to 3GPP Rel-19, TS 32.276 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "32.276",
+  "gold": 47,
+  "kind": "tf",
+  "ID": "v0038"
+ },
+ {
+  "question": "A maximum of 320 octets is allocated for the Furnish Charging Information free format data. (according to 3GPP Rel-19, TS 32.276 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "32.276",
+  "gold": 47,
+  "kind": "tf",
+  "ID": "v0038f"
+ },
+ {
+  "question": "CBS data is encoded according to the scheme defined in 3GPP TS 23.038 [3] for the warning messages. (according to 3GPP Rel-19, TS 23.041 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.041",
+  "gold": 130,
+  "kind": "tf",
+  "ID": "v0039"
+ },
+ {
+  "question": "CBS data is encoded according to the scheme defined in 3GPP TS 23.038 [6] for the warning messages. (according to 3GPP Rel-19, TS 23.041 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.041",
+  "gold": 130,
+  "kind": "tf",
+  "ID": "v0039f"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **Application type**? (according to 3GPP Rel-19, TS 23.335 v19.0.0)",
+  "options": {
+   "A": "facility where user data can be accessed stored and managed in a common way",
+   "B": "The application handled by a FE (e.g. HLR) determines the application type of the FE. The application type is derived from the name indicated by a FE",
+   "C": "a transaction is a sequence of operations towards the User Data Repository (one or several), performed as a single logical unit of work. A logical unit of work must exhibit four properties, called the ACID (Atomicity, Consistency, Isolation, and Durability) properties, to qualify as a transaction"
+  },
+  "answer": "B",
+  "spec": "23.335",
+  "gold": 15,
+  "kind": "definition",
+  "ID": "v0043"
+ },
+ {
+  "question": "Consequently, the TMSI addressing space is limited to 15 bits for each MSC. (according to 3GPP Rel-19, TS 23.236 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.236",
+  "gold": 175,
+  "kind": "tf",
+  "ID": "v0045"
+ },
+ {
+  "question": "Consequently, the TMSI addressing space is limited to 30 bits for each MSC. (according to 3GPP Rel-19, TS 23.236 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.236",
+  "gold": 175,
+  "kind": "tf",
+  "ID": "v0045f"
+ },
+ {
+  "question": "Handling of IP addresses and UDP port numbers in GTP messages on the Sv interface follows the guidelines specified in 3GPP TS 29.274 [3]. (according to 3GPP Rel-19, TS 29.280 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "29.280",
+  "gold": 15,
+  "kind": "tf",
+  "ID": "v0046"
+ },
+ {
+  "question": "Handling of IP addresses and UDP port numbers in GTP messages on the Sv interface follows the guidelines specified in 3GPP TS 29.274 [6]. (according to 3GPP Rel-19, TS 29.280 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "29.280",
+  "gold": 15,
+  "kind": "tf",
+  "ID": "v0046f"
+ },
+ {
+  "question": "Upon successful completion, the Media AF will provide a *200 (OK)* HTTP response, containing a representation of the target Dynamic Policy Instance resource (as detailed in clause 9.3.3.1), within the response message body. (according to 3GPP Rel-19, TS 26.510 v19.1.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "26.510",
+  "gold": 300,
+  "kind": "tf",
+  "ID": "v0047"
+ },
+ {
+  "question": "Upon successful completion, the Media AF will provide a *400 (OK)* HTTP response, containing a representation of the target Dynamic Policy Instance resource (as detailed in clause 9.3.3.1), within the response message body. (according to 3GPP Rel-19, TS 26.510 v19.1.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "26.510",
+  "gold": 300,
+  "kind": "tf",
+  "ID": "v0047f"
+ },
+ {
+  "question": "The CPC field provides an alternative approach for US E-911 calls, utilizing a designated value. (according to 3GPP Rel-19, TS 23.226 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.226",
+  "gold": 61,
+  "kind": "tf",
+  "ID": "v0048"
+ },
+ {
+  "question": "The CPC field provides an alternative approach for US E-1822 calls, utilizing a designated value. (according to 3GPP Rel-19, TS 23.226 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.226",
+  "gold": 61,
+  "kind": "tf",
+  "ID": "v0048f"
+ },
+ {
+  "question": "Identify the entry in the table that represents the \"MSISDN\". (according to 3GPP Rel-19, TS 32.276 v19.0.0)",
+  "options": {
+   "A": "Mobile Station ISDN number",
+   "B": "Universal Mobile Telecommunications System",
+   "C": "Voice Call Service",
+   "D": "Online Charging System",
+   "E": "Mobile services Switching Centre"
+  },
+  "answer": "A",
+  "spec": "32.276",
+  "gold": 27,
+  "kind": "table",
+  "ID": "v0051"
+ },
+ {
+  "question": "Which entry in the table represents the value for \"GSM900\"? (according to 3GPP Rel-19, TS 38.195 v19.0.0)",
+  "options": {
+   "A": "1930 - 1990",
+   "B": "1805 - 1880",
+   "C": "869 - 894",
+   "D": "921 - 960"
+  },
+  "answer": "D",
+  "spec": "38.195",
+  "gold": 195,
+  "kind": "table",
+  "ID": "v0052"
+ },
+ {
+  "question": "Within the provided table, identify the value that represents the range \"1 to X\". (according to 3GPP Rel-19, TS 31.102 v19.1.0)",
+  "options": {
+   "A": "Update activity: low",
+   "B": "Description",
+   "C": "Structure: transparent",
+   "D": "UE pre-configuration for PLMN 5MBS data object"
+  },
+  "answer": "D",
+  "spec": "31.102",
+  "gold": 1652,
+  "kind": "table",
+  "ID": "v0054"
+ },
+ {
+  "question": "Identify the value in the table that is associated with \"TCH/AFS 4.75\". (according to 3GPP Rel-19, TS 51.021 v19.0.0)",
+  "options": {
+   "A": "-7.5",
+   "B": "-12.5",
+   "C": "-4.5",
+   "D": "-3.5",
+   "E": "-6.5"
+  },
+  "answer": "B",
+  "spec": "51.021",
+  "gold": 932,
+  "kind": "table",
+  "ID": "v0058"
+ },
+ {
+  "question": "Which entry in the table represents the \"2D relative location\"? (according to 3GPP Rel-19, TS 24.514 v19.2.0)",
+  "options": {
+   "A": "octet (o3+1)",
+   "B": "octet (o3+2)",
+   "C": "octet (o4+1)",
+   "D": "octet (o6+1)",
+   "E": "octet (o5+1)"
+  },
+  "answer": "C",
+  "spec": "24.514",
+  "gold": 391,
+  "kind": "table",
+  "ID": "v0060"
+ },
+ {
+  "question": "Previous releases saw SA1 conduct multiple investigations into IoT, resulting in the incorporation of relevant normative stage 1 requirements within TS 22.011 [9], TS 22.278 [7], TS 22.368 [6], and TS 22.261 [8]. (according to 3GPP Rel-19, TS 22.840 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "22.840",
+  "gold": 312,
+  "kind": "tf",
+  "ID": "v0061"
+ },
+ {
+  "question": "Previous releases saw SA1 conduct multiple investigations into IoT, resulting in the incorporation of relevant normative stage 2 requirements within TS 22.011 [9], TS 22.278 [7], TS 22.368 [6], and TS 22.261 [8]. (according to 3GPP Rel-19, TS 22.840 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "22.840",
+  "gold": 312,
+  "kind": "tf",
+  "ID": "v0061f"
+ },
+ {
+  "question": "Which value in the table is assigned to the identifier \"#bb\"? (according to 3GPP Rel-19, TS 26.822 v19.1.0)",
+  "options": {
+   "A": "Total Burst packets (#bp)",
+   "B": "Percentage of burst packets (%bp)",
+   "C": "Percentage of lone packets (%lp)",
+   "D": "Percentage of lone bytes (%lb)",
+   "E": "Total Burst Bytes (#bb)"
+  },
+  "answer": "E",
+  "spec": "26.822",
+  "gold": 290,
+  "kind": "table",
+  "ID": "v0063"
+ },
+ {
+  "question": "The security threats and requirements detailed in 21.133 [1] must remain uncompromised. (according to 3GPP Rel-19, TS 22.174 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "22.174",
+  "gold": 28,
+  "kind": "tf",
+  "ID": "v0068"
+ },
+ {
+  "question": "The security threats and requirements detailed in 42.266 [1] must remain uncompromised. (according to 3GPP Rel-19, TS 22.174 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "22.174",
+  "gold": 28,
+  "kind": "tf",
+  "ID": "v0068f"
+ },
+ {
+  "question": "Which value in the table represents the \"CDR\"? (according to 3GPP Rel-19, TS 24.229 v19.2.0)",
+  "options": {
+   "A": "Authentication Token",
+   "B": "Charging Data Function",
+   "C": "Charging Collection Function",
+   "D": "Charging Data Record",
+   "E": "Calling Party's Category"
+  },
+  "answer": "D",
+  "spec": "24.229",
+  "gold": 508,
+  "kind": "table",
+  "ID": "v0069"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the identifier \"S-CSCF\". (according to 3GPP Rel-19, TS 26.264 v19.2.0)",
+  "options": {
+   "A": "Interrogating-CSCF",
+   "B": "Linear Blend Skinning",
+   "C": "Inverse Bind Matrix",
+   "D": "Serving-CSCF",
+   "E": "Proxy-CSCF"
+  },
+  "answer": "D",
+  "spec": "26.264",
+  "gold": 31,
+  "kind": "table",
+  "ID": "v0070"
+ },
+ {
+  "question": "For instance, if code 25 is utilized, the relevant Supplementary Service procedure is applicable to all Asynchronous Data Circuit mode Bearer Services to which a user is subscribed. (according to 3GPP Rel-19, TS 22.030 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "22.030",
+  "gold": 79,
+  "kind": "tf",
+  "ID": "v0072"
+ },
+ {
+  "question": "For instance, if code 50 is utilized, the relevant Supplementary Service procedure is applicable to all Asynchronous Data Circuit mode Bearer Services to which a user is subscribed. (according to 3GPP Rel-19, TS 22.030 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "22.030",
+  "gold": 79,
+  "kind": "tf",
+  "ID": "v0072f"
+ },
+ {
+  "question": "When optimised handover to 3GPP2 is supported, Table 5.2.A-3 includes further parameters that must be maintained. (according to 3GPP Rel-19, TS 23.008 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.008",
+  "gold": 659,
+  "kind": "tf",
+  "ID": "v0073"
+ },
+ {
+  "question": "When optimised handover to 3GPP2 is supported, Table 5.2.A-6 includes further parameters that must be maintained. (according to 3GPP Rel-19, TS 23.008 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.008",
+  "gold": 659,
+  "kind": "tf",
+  "ID": "v0073f"
+ },
+ {
+  "question": "The sender is responsible for setting spare bits to \"0\", and the receiver is not expected to validate them. (according to 3GPP Rel-19, TS 25.446 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "25.446",
+  "gold": 34,
+  "kind": "tf",
+  "ID": "v0075"
+ },
+ {
+  "question": "The sender is responsible for setting spare bits to \"1\", and the receiver is not expected to validate them. (according to 3GPP Rel-19, TS 25.446 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "25.446",
+  "gold": 34,
+  "kind": "tf",
+  "ID": "v0075f"
+ },
+ {
+  "question": "Which Measurement Bandwidth in the table is associated with the range \"30 MHz to 1 GHz\"? (according to 3GPP Rel-19, TS 37.461 v19.0.0)",
+  "options": {
+   "A": "1 kHz",
+   "B": "10 kHz",
+   "C": "100 kHz",
+   "D": "1 MHz"
+  },
+  "answer": "C",
+  "spec": "37.461",
+  "gold": 26,
+  "kind": "table",
+  "ID": "v0076"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the field labeled \"PDU Set Sequence number\". (according to 3GPP Rel-19, TS 26.822 v19.1.0)",
+  "options": {
+   "A": "From PDU sequence number in RTP HE",
+   "B": "Set by interpreting PSI field in [2]",
+   "C": "End of the PDU Set in RTP HE",
+   "D": "Can be set by EoDB flag",
+   "E": "PSSN field from RTP HE with most significant bit is set to 0"
+  },
+  "answer": "E",
+  "spec": "26.822",
+  "gold": 432,
+  "kind": "table",
+  "ID": "v0077"
+ },
+ {
+  "question": "For non-LSA subscribers, exclusive access cells are deemed unsuitable for general camping, permitting only camping for emergency calls under a limited service state (as defined in 3GPP TS 23.122 [3]). (according to 3GPP Rel-19, TS 22.011 v19.5.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "22.011",
+  "gold": 103,
+  "kind": "tf",
+  "ID": "v0078"
+ },
+ {
+  "question": "For non-LSA subscribers, exclusive access cells are deemed unsuitable for general camping, permitting only camping for emergency calls under a limited service state (as defined in 3GPP TS 23.122 [6]). (according to 3GPP Rel-19, TS 22.011 v19.5.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "22.011",
+  "gold": 103,
+  "kind": "tf",
+  "ID": "v0078f"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the identifier \"T#22\". (according to 3GPP Rel-19, TS 23.041 v19.0.0)",
+  "options": {
+   "A": "TP-030267",
+   "B": "TP-020252",
+   "C": "CP-060126",
+   "D": "TP-030038"
+  },
+  "answer": "A",
+  "spec": "23.041",
+  "gold": 501,
+  "kind": "table",
+  "ID": "v0079"
+ },
+ {
+  "question": "Which Value in the table identifies the \"OCNG pattern\"? (according to 3GPP Rel-19, TS 36.102 v19.3.0)",
+  "options": {
+   "A": "NB.OP.1",
+   "B": "OCNG",
+   "C": "N/A",
+   "D": "Normal"
+  },
+  "answer": "A",
+  "spec": "36.102",
+  "gold": 438,
+  "kind": "table",
+  "ID": "v0080"
+ },
+ {
+  "question": "Which Meaning in the table is associated with the value \"0000 0001\"? (according to 3GPP Rel-19, TS 29.205 v19.0.0)",
+  "options": {
+   "A": "LCLS is feasible but not yet connected",
+   "B": "LCLS connected",
+   "C": "no indication",
+   "D": "LCLS not connected"
+  },
+  "answer": "A",
+  "spec": "29.205",
+  "gold": 87,
+  "kind": "table",
+  "ID": "v0081"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the frequency range of \"RF electromagnetic field (80 MHz to 6000 MHz)\". (according to 3GPP Rel-19, TS 36.124 v19.0.0)",
+  "options": {
+   "A": "IEC 61000-4-6 [20]",
+   "B": "IEC 61000-4-4 [19]",
+   "C": "IEC 61000-4-3 [17]",
+   "D": "IEC 61000-4-2 [18]"
+  },
+  "answer": "C",
+  "spec": "36.124",
+  "gold": 59,
+  "kind": "table",
+  "ID": "v0084"
+ },
+ {
+  "question": "Identify the value in the table that is associated with the identifier \"51MF Offset Value Nb10 (MSB)\". (according to 3GPP Rel-19, TS 44.035 v19.0.0)",
+  "options": {
+   "A": "Octet21",
+   "B": "Octet24",
+   "C": "Octet23",
+   "D": "Octet22"
+  },
+  "answer": "C",
+  "spec": "44.035",
+  "gold": 153,
+  "kind": "table",
+  "ID": "v0085"
+ },
+ {
+  "question": "The implementation of this reference point leverages the mechanisms defined in CAMEL phase 4, as specified in 3GPP Release 5. (according to 3GPP Rel-19, TS 23.141 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.141",
+  "gold": 33,
+  "kind": "tf",
+  "ID": "v0087"
+ },
+ {
+  "question": "The implementation of this reference point leverages the mechanisms defined in CAMEL phase 8, as specified in 3GPP Release 5. (according to 3GPP Rel-19, TS 23.141 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.141",
+  "gold": 33,
+  "kind": "tf",
+  "ID": "v0087f"
+ },
+ {
+  "question": "Upon receipt of a 401 (Unauthorized) response to a REGISTER, the UE must follow the procedure outlined in subclause 5.1.1.5.6. (according to 3GPP Rel-19, TS 24.229 v19.2.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "24.229",
+  "gold": 762,
+  "kind": "tf",
+  "ID": "v0088"
+ },
+ {
+  "question": "Upon receipt of a 802 (Unauthorized) response to a REGISTER, the UE must follow the procedure outlined in subclause 5.1.1.5.6. (according to 3GPP Rel-19, TS 24.229 v19.2.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "24.229",
+  "gold": 762,
+  "kind": "tf",
+  "ID": "v0088f"
+ },
+ {
+  "question": "To initiate a multiparty conversation after establishing active communication with both parties (one active, one on hold), input 3 followed by SEND. (according to 3GPP Rel-19, TS 22.030 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "22.030",
+  "gold": 47,
+  "kind": "tf",
+  "ID": "v0089"
+ },
+ {
+  "question": "To initiate a multiparty conversation after establishing active communication with both parties (one active, one on hold), input 6 followed by SEND. (according to 3GPP Rel-19, TS 22.030 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "22.030",
+  "gold": 47,
+  "kind": "tf",
+  "ID": "v0089f"
+ },
+ {
+  "question": "Within the provided table, identify the value associated with the field labeled \"additionalInformation\". (according to 3GPP Rel-19, TS 32.322 v19.0.0)",
+  "options": {
+   "A": "TesterObject.proposedRepairActions",
+   "B": "TesterObject.fileReference",
+   "C": "TesterObject.theMORT",
+   "D": "TesterObject.additionalInformation"
+  },
+  "answer": "D",
+  "spec": "32.322",
+  "gold": 121,
+  "kind": "table",
+  "ID": "v0090"
+ },
+ {
+  "question": "Upon successful PN-deconfiguration, the PNM AS transmits an HTTP 200 OK response to the PN UE. (according to 3GPP Rel-19, TS 24.259 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "24.259",
+  "gold": 237,
+  "kind": "tf",
+  "ID": "v0091"
+ },
+ {
+  "question": "Upon successful PN-deconfiguration, the PNM AS transmits an HTTP 400 OK response to the PN UE. (according to 3GPP Rel-19, TS 24.259 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "24.259",
+  "gold": 237,
+  "kind": "tf",
+  "ID": "v0091f"
+ },
+ {
+  "question": "Which entry in the table identifies \"Transaction management\"? (according to 3GPP Rel-19, TS 23.110 v19.0.0)",
+  "options": {
+   "A": "transmission mode",
+   "B": "bit string",
+   "C": "route",
+   "D": "enumerated (single, first, subsequent, last)"
+  },
+  "answer": "D",
+  "spec": "23.110",
+  "gold": 70,
+  "kind": "table",
+  "ID": "v0093"
+ },
+ {
+  "question": "Referring to the table, what value is associated with the \"Monitoring Event Report\" as defined in section 6.4.3? (according to 3GPP Rel-19, TS 29.128 v19.1.0)",
+  "options": {
+   "A": "User-Identifier",
+   "B": "Monitoring-Event-Report",
+   "C": "Supported-Features",
+   "D": "Monitoring-Event-Configuration"
+  },
+  "answer": "B",
+  "spec": "29.128",
+  "gold": 73,
+  "kind": "table",
+  "ID": "v0095"
+ },
+ {
+  "question": "As detailed in clause 5.8.4, the Source Layer-2 ID and Destination Layer-2 ID are utilized when transmitting the UE-to-UE Relay Discovery Announcement message. (according to 3GPP Rel-19, TS 23.304 v19.3.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.304",
+  "gold": 654,
+  "kind": "tf",
+  "ID": "v0096"
+ },
+ {
+  "question": "As detailed in clause 5.8.4, the Source Layer-4 ID and Destination Layer-2 ID are utilized when transmitting the UE-to-UE Relay Discovery Announcement message. (according to 3GPP Rel-19, TS 23.304 v19.3.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.304",
+  "gold": 654,
+  "kind": "tf",
+  "ID": "v0096f"
+ },
+ {
+  "question": "The `locator` parameter must be utilized by the IRPAgent, with \"channel 1\" serving as a sample value; however, the IRPAgent is permitted to select an alternative identifier. (according to 3GPP Rel-19, TS 32.352 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "32.352",
+  "gold": 54,
+  "kind": "tf",
+  "ID": "v0097"
+ },
+ {
+  "question": "The `locator` parameter must be utilized by the IRPAgent, with \"channel 2\" serving as a sample value; however, the IRPAgent is permitted to select an alternative identifier. (according to 3GPP Rel-19, TS 32.352 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "32.352",
+  "gold": 54,
+  "kind": "tf",
+  "ID": "v0097f"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **Naming conventions**? (according to 3GPP Rel-19, TS 24.259 v19.0.0)",
+  "options": {
+   "A": "Each user known to the XCAP server is associated with a user name, called XCAP User Identifier (XUI), which is pre-configured at the PN UE. The XUI for PNM can be the shared public user identity used of the PN user",
+   "B": "The XCAP root defines all contexts in which all XCAP resources defined by the operator (e.g., an operator with a domain name of example.com) exist and the corresponding XCAP root URI is:",
+   "C": "By default, a PNM XML document is stored under the user's Home Directory (which is located under the \"users\" sub-tree). In order to facilitate the manipulation of a PNM XML document, the present document defines a default XML file name:"
+  },
+  "answer": "C",
+  "spec": "24.259",
+  "gold": 383,
+  "kind": "definition",
+  "ID": "v0099"
+ },
+ {
+  "question": "Which value in the table identifies \"RAI\"? (according to 3GPP Rel-19, TS 33.102 v19.0.0)",
+  "options": {
+   "A": "Routing Area Identifier",
+   "B": "(GSM) Subscriber Identity Module",
+   "C": "Sequence number",
+   "D": "Random challenge",
+   "E": "Security Gateway"
+  },
+  "answer": "A",
+  "spec": "33.102",
+  "gold": 55,
+  "kind": "table",
+  "ID": "v0102"
+ },
+ {
+  "question": "Which AVP in the table identifies \"Final Unit Action\"? (according to 3GPP Rel-19, TS 32.276 v19.0.0)",
+  "options": {
+   "A": "Requested-Service-Unit",
+   "B": "Final-Unit-Action",
+   "C": "Final-Unit-Indication",
+   "D": "CC-Time",
+   "E": "Rating-Group"
+  },
+  "answer": "B",
+  "spec": "32.276",
+  "gold": 112,
+  "kind": "table",
+  "ID": "v0103"
+ },
+ {
+  "question": "When the serving network provides HSS-based P-CSCF restoration, and the P-CSCF lacks a binding for the identity specified in the Request-URI, the P-CSCF must respond to the request with a 404 (Not Found) error. (according to 3GPP Rel-19, TS 24.229 v19.2.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "24.229",
+  "gold": 1297,
+  "kind": "tf",
+  "ID": "v0104"
+ },
+ {
+  "question": "When the serving network provides HSS-based P-CSCF restoration, and the P-CSCF lacks a binding for the identity specified in the Request-URI, the P-CSCF must respond to the request with a 808 (Not Found) error. (according to 3GPP Rel-19, TS 24.229 v19.2.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "24.229",
+  "gold": 1297,
+  "kind": "tf",
+  "ID": "v0104f"
+ },
+ {
+  "question": "The authentication management field (AMF) must be 16 bits in length. (according to 3GPP Rel-19, TS 33.102 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "33.102",
+  "gold": 136,
+  "kind": "tf",
+  "ID": "v0105"
+ },
+ {
+  "question": "The authentication management field (AMF) must be 32 bits in length. (according to 3GPP Rel-19, TS 33.102 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "33.102",
+  "gold": 136,
+  "kind": "tf",
+  "ID": "v0105f"
+ },
+ {
+  "question": "Which entry in the table represents the value for \"2023-09\"? (according to 3GPP Rel-19, TS 33.108 v19.0.0)",
+  "options": {
+   "A": "SA#101",
+   "B": "SA#100",
+   "C": "SA#92e",
+   "D": "SA#95e"
+  },
+  "answer": "A",
+  "spec": "33.108",
+  "gold": 1554,
+  "kind": "table",
+  "ID": "v0109"
+ },
+ {
+  "question": "Identify the value in the table that is associated with the identifier \"STN-SR\". (according to 3GPP Rel-19, TS 29.280 v19.0.0)",
+  "options": {
+   "A": "Source to Target Transparent Container IE",
+   "B": "MM Context for UTRAN SRVCC",
+   "C": "STN-SR",
+   "D": "MM Context for E-UTRAN (v)SRVCC"
+  },
+  "answer": "C",
+  "spec": "29.280",
+  "gold": 34,
+  "kind": "table",
+  "ID": "v0110"
+ },
+ {
+  "question": "The architecture facilitating the provision of presence-related information to the Presence Server by the S-CSCF and the HSS is illustrated in Figure 5.2.2.3-1 below. (according to 3GPP Rel-19, TS 23.141 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.141",
+  "gold": 56,
+  "kind": "tf",
+  "ID": "v0111"
+ },
+ {
+  "question": "The architecture facilitating the provision of presence-related information to the Presence Server by the S-CSCF and the HSS is illustrated in Figure 5.2.2.3-2 below. (according to 3GPP Rel-19, TS 23.141 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.141",
+  "gold": 56,
+  "kind": "tf",
+  "ID": "v0111f"
+ },
+ {
+  "question": "Which entry in the table represents the value for \"2023-09\"? (according to 3GPP Rel-19, TS 22.011 v19.5.0)",
+  "options": {
+   "A": "SA#96",
+   "B": "SA#100",
+   "C": "SA#101",
+   "D": "SA#99"
+  },
+  "answer": "C",
+  "spec": "22.011",
+  "gold": 197,
+  "kind": "table",
+  "ID": "v0112"
+ },
+ {
+  "question": "Adherence to the version-independent semantics of HTTP, as defined in RFC 9110 [11], is required. (according to 3GPP Rel-19, TS 26.264 v19.2.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "26.264",
+  "gold": 200,
+  "kind": "tf",
+  "ID": "v0113"
+ },
+ {
+  "question": "Adherence to the version-independent semantics of HTTP, as defined in RFC 9110 [22], is required. (according to 3GPP Rel-19, TS 26.264 v19.2.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "26.264",
+  "gold": 200,
+  "kind": "tf",
+  "ID": "v0113f"
+ },
+ {
+  "question": "For scenarios where a CS call is not established, the procedure mirrors that of OPTIONS, as detailed in clause B.6.2, steps 1 through 4. (according to 3GPP Rel-19, TS 24.279 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "24.279",
+  "gold": 247,
+  "kind": "tf",
+  "ID": "v0114"
+ },
+ {
+  "question": "For scenarios where a CS call is not established, the procedure mirrors that of OPTIONS, as detailed in clause B.6.2, steps 2 through 4. (according to 3GPP Rel-19, TS 24.279 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "24.279",
+  "gold": 247,
+  "kind": "tf",
+  "ID": "v0114f"
+ },
+ {
+  "question": "For a more detailed explanation, refer to TS 22.226 [3], Global Text Telephony, Stage 1, Annex A. (according to 3GPP Rel-19, TS 23.226 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.226",
+  "gold": 10,
+  "kind": "tf",
+  "ID": "v0116"
+ },
+ {
+  "question": "For a more detailed explanation, refer to TS 22.226 [3], Global Text Telephony, Stage 2, Annex A. (according to 3GPP Rel-19, TS 23.226 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.226",
+  "gold": 10,
+  "kind": "tf",
+  "ID": "v0116f"
+ },
+ {
+  "question": "Which entry in the table represents the value associated with \"2019-12\"? (according to 3GPP Rel-19, TS 22.011 v19.5.0)",
+  "options": {
+   "A": "SP-86",
+   "B": "SA#89e",
+   "C": "SP-87",
+   "D": "SA#90e"
+  },
+  "answer": "A",
+  "spec": "22.011",
+  "gold": 194,
+  "kind": "table",
+  "ID": "v0118"
+ },
+ {
+  "question": "Which entry in the table describes a \"Current location report\"? (according to 3GPP Rel-19, TS 23.434 v19.5.0)",
+  "options": {
+   "A": "Identity of the VAL UE-2 who will reuse the location of UE-1.",
+   "B": "Location report of the UE-1 (as specified in Table 9.3.2.2-1)",
+   "C": "Indicates whether to enable or disable reuse of location",
+   "D": "Identity of the requestor VAL UE."
+  },
+  "answer": "B",
+  "spec": "23.434",
+  "gold": 432,
+  "kind": "table",
+  "ID": "v0119"
+ },
+ {
+  "question": "3GPP TS 29.228 [8] details the protocol employed for communication between the S-CSCF and HSS (Cx Interface). (according to 3GPP Rel-19, TS 23.218 v19.0.0)",
+  "options": {},
+  "answer": "TRUE",
+  "spec": "23.218",
+  "gold": 96,
+  "kind": "tf",
+  "ID": "v0120"
+ },
+ {
+  "question": "3GPP TS 29.228 [16] details the protocol employed for communication between the S-CSCF and HSS (Cx Interface). (according to 3GPP Rel-19, TS 23.218 v19.0.0)",
+  "options": {},
+  "answer": "FALSE",
+  "spec": "23.218",
+  "gold": 96,
+  "kind": "tf",
+  "ID": "v0120f"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **Traffic mode**? (according to 3GPP Rel-19, TS 36.124 v19.0.0)",
+  "options": {
+   "A": "The telecommunications system, incorporating mobile cellular and other functionality, that is the subject of specifications produced by 3GPP",
+   "B": "Is the state of User Equipment (UE) when switched on and with Radio Resource Control (RRC) connection established",
+   "C": "Ports which are intended to be connected to telecommunication networks (e.g. public switched telecommunication networks, integrated services digital networks), local area networks (e.g. Ethernet, Token Ring) and similar networks (see CISPR 22 [10])"
+  },
+  "answer": "B",
+  "spec": "36.124",
+  "gold": 34,
+  "kind": "definition",
+  "ID": "v0122"
+ },
+ {
+  "question": "Which entry in the table represents the value for \"DCCA\"? (according to 3GPP Rel-19, TS 32.276 v19.0.0)",
+  "options": {
+   "A": "CAMEL Application Part",
+   "B": "Home Location Register",
+   "C": "Credit Control Answer",
+   "D": "Diameter Credit Control Application",
+   "E": "Integrated Services Digital Network"
+  },
+  "answer": "D",
+  "spec": "32.276",
+  "gold": 25,
+  "kind": "table",
+  "ID": "v0129"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **User-Agent**? (according to 3GPP Rel-19, TS 24.259 v19.0.0)",
+  "options": {
+   "A": "Contains information about the user agent originating the request and it includes the static string \"3gpp-gba\" to indicate to the application server (i.e., NAF) that the UE supports 3GPP-bootstrapping based authentication",
+   "B": "Specifies the Internet host and port number of the PNM AS, obtained from the original URI provided by the referring resource",
+   "C": "Allows the user agent to specify the address (URI) of the resource from which the URI for the PNM AS was obtained",
+   "D": "Contains the credentials obtained by means of the bootstrapping procedure (as described in 3GPP TS 33.220 [8])"
+  },
+  "answer": "A",
+  "spec": "24.259",
+  "gold": 236,
+  "kind": "definition",
+  "ID": "v0160"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **Presence User Agent**? (according to 3GPP Rel-19, TS 23.141 v19.0.0)",
+  "options": {
+   "A": "a terminal or network located element that collects and sends user related presence information to a presence server on behalf of a Principal",
+   "B": "functional entity that provides presentity related functionality such as determining the presence server associated with a presentity",
+   "C": "a functional entity that provides watcher related function such as authentication of watchers"
+  },
+  "answer": "A",
+  "spec": "23.141",
+  "gold": 18,
+  "kind": "definition",
+  "ID": "v0169"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **Regionally Provided Service**? (according to 3GPP Rel-19, TS 22.011 v19.5.0)",
+  "options": {
+   "A": "The localised service area concept shall give the operator a basis to offer subscribers different services (e.g. tariffs or access rights) depending on the location of the subscriber. An LSA consists of a cell or a number of cells within a PLMN. (3GPP TS 22.043 [5])",
+   "B": "Regionally Provided Service is defined as a service entitlement to only certain geographical part(s) of a PLMN, as controlled by the network operator",
+   "C": "MCC assigned by ITU-T as shared MCC according to ITU-T E.212 [19], except within this specification for PLMN selection purposes the MCC of value 999 is not considered a shared MCC"
+  },
+  "answer": "B",
+  "spec": "22.011",
+  "gold": 20,
+  "kind": "definition",
+  "ID": "v0174"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **number portability status**? (according to 3GPP Rel-19, TS 23.066 v19.0.0)",
+  "options": {
+   "A": "set of GSM PLMNs in a country between which MSISDNs may be ported or a set of North American GSM Mobile networks and other subscription networks within a regulated geographical area within North America",
+   "B": "information indicating the status of number portability for a mobile subscriber. It may be one of: own number ported out, own number not ported out, foreign number ported in, foreign number ported to a foreign network, foreign number not known to be ported",
+   "C": "network to which the number range containing the ported number has been allocated"
+  },
+  "answer": "B",
+  "spec": "23.066",
+  "gold": 30,
+  "kind": "definition",
+  "ID": "v0206"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **portable number**? (according to 3GPP Rel-19, TS 23.066 v19.0.0)",
+  "options": {
+   "A": "network that receives the number in the porting process. This network becomes the subscription network when the porting process is complete",
+   "B": "E.164 number that can be ported between networks in one nation",
+   "C": "routeing number is the data stored against the ported number or the non-ported number in the Number Portability Database. The routeing number points to Subscription Network or Recipient Network"
+  },
+  "answer": "B",
+  "spec": "23.066",
+  "gold": 31,
+  "kind": "definition",
+  "ID": "v0219"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **MS clears transaction**? (according to 3GPP Rel-19, TS 23.090 v19.0.0)",
+  "options": {
+   "A": "The request reaches the MS, which returns an Error that propagates back through MSC and VLR to the HLR",
+   "B": "The request reaches the MS, which sends a Release message that propagates back through MSC and VLR to the HLR",
+   "C": "HLR sends a USSD request to VLR, VLR forwards it to MSC, MSC returns an Error to VLR, and VLR returns an Error to HLR"
+  },
+  "answer": "B",
+  "spec": "23.090",
+  "gold": 47,
+  "kind": "definition",
+  "ID": "v0271"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of **Implicit Grant handling**? (according to 3GPP Rel-19, TS 25.319 v19.0.0)",
+  "options": {
+   "A": "One HARQ profile consists of a power offset attribute and maximum number of transmissions",
+   "B": "MAC-es/MAC-is PDUs, carrying MAC-d and MAC-c (FDD only) data sharing the same traffic characteristics, and that can be multiplexed with MAC-es/MAC-is PDUs of same or other MAC-d flows on MAC-e/MAC-i",
+   "C": "A scheduling scheme where a UE's Scheduling Grant on the Secondary Serving E-DCH cell may be revoked by means of an Absolute Grant addressed to another UE"
+  },
+  "answer": "C",
+  "spec": "25.319",
+  "gold": 24,
+  "kind": "definition",
+  "ID": "v0284"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the identifier **REQ-EUSPC-CON-4**? (according to 3GPP Rel-19, TS 28.404 v19.0.0)",
+  "options": {
+   "A": "The operator shall have a capability to request collection of QoE information per end user service/end user service type for a specified area. The request may include an address of a collection centre to which the collected information shall be delivered",
+   "B": "It should be possible to restrict the QoE information collection to a subset of the sessions in a UE using an end user service/end user service type",
+   "C": "The application providing the end user service performance information should have the capability to provide this information to a collection centre",
+   "D": "The management system shall have a capability to request collection of end user service performance information for one specified UE. The request may include an address of a collection centre to which the collected information shall be delivered"
+  },
+  "answer": "D",
+  "spec": "28.404",
+  "gold": 7,
+  "kind": "definition",
+  "ID": "v0295"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **Secondary Serving E-DCH RLS** or **Secondary Serving RLS**? (according to 3GPP Rel-19, TS 25.319 v19.0.0)",
+  "options": {
+   "A": "The set of cells on the secondary downlink frequency where E-DCH is carried for one UE. Only radio links for which an E-HICH configuration is stored are considered part of the secondary E-DCH active set",
+   "B": "Cell from which the UE receives Absolute Grants from the Node-B scheduler on the secondary downlink frequency. A UE has one Serving E-DCH cell on the secondary uplink frequency",
+   "C": "In Dual Cell E-DCH operation, the set of cells which contains at least the Secondary Serving E-DCH cell and from which the UE can receive and combine one Relative Grant. A UE can have zero or one Secondary Serving E-DCH RLS"
+  },
+  "answer": "C",
+  "spec": "25.319",
+  "gold": 27,
+  "kind": "definition",
+  "ID": "v0300"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of **Category NB1/NB2 in-band operation**? (according to 3GPP Rel-19, TS 36.102 v19.3.0)",
+  "options": {
+   "A": "category NB1/NB2 is operating in-band when it utilizes the resource block(s) within a normal E-UTRA carrier or within a normal NR carrier plus 15 kHz at each edge (and not within NR minimum guard band)",
+   "B": "category NB1/NB2 is operating standalone when it utilizes its own spectrum, for example the spectrum used by GERAN systems as a replacement of one or more GSM carriers, as well as scattered spectrum for potential IoT deployment",
+   "C": "Earth-centred orbit at approximately 35786 kilometres above Earth's surface and synchronised with Earth's rotation. A geostationary orbit is a non-inclined geosynchronous orbit, i.e. in the Earth's equator plane",
+   "D": "category NB1/NB2 is operating in guard band when it utilizes the unused resource block(s) within a E-UTRA carrier's guard-band"
+  },
+  "answer": "A",
+  "spec": "36.102",
+  "gold": 61,
+  "kind": "definition",
+  "ID": "v0310"
+ },
+ {
+  "question": "As defined in the specification, what is the meaning of the term **REQ-EUSPC-CON-5**? (according to 3GPP Rel-19, TS 28.404 v19.0.0)",
+  "options": {
+   "A": "The 3GPP network shall have a capability to forward an indication to the management system that a recording session has been started",
+   "B": "The RAN, with exception of UTRAN and E-UTRAN, shall have the capability to temporarily stop QoE measurement reporting at RAN overload",
+   "C": "The management system shall have a capability to request collection of end user service performance information for a specific service type provided by specific streaming sources. The request may include information of streaming sources for which the information shall be collected",
+   "D": "In 5G the operator shall have a capability to order several QoE measurement collections from each UE simultaneously, e.g. for different end user services",
+   "E": "The operator shall have a capability to stop the collection of QoE information job"
+  },
+  "answer": "C",
+  "spec": "28.404",
+  "gold": 8,
+  "kind": "definition",
+  "ID": "v0319"
+ }
+]
