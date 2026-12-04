@@ -16,6 +16,7 @@ from telco.store import ChunkStore
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--questions", default="data/Test.csv")
+ap.add_argument("--valset", default=None, help="validation JSON instead of a questions CSV")
 ap.add_argument("--db", default="/home/user/runs/telcoretrievechallenge/fixed-grid/text_baseline/otel-0.6b/db")
 ap.add_argument("--out", default="data/cache/candidates.json")
 ap.add_argument("-n", type=int, default=12, help="BM25 candidates per question")
@@ -23,7 +24,21 @@ args = ap.parse_args()
 
 os.makedirs(os.path.dirname(args.out), exist_ok=True)
 done = json.load(open(args.out)) if os.path.exists(args.out) else {}
-qs = load_questions(args.questions)
+if args.valset:
+    from telco.questions import Question
+
+    qs = [
+        Question(
+            id=i["ID"],
+            text=i["question"],
+            stem=i["question"].split(" (according to")[0],
+            options=i["options"],
+            spec=i["spec"],
+        )
+        for i in json.load(open(args.valset))
+    ]
+else:
+    qs = load_questions(args.questions)
 retr = SpecRetriever(ChunkStore(args.db), OTelScorer())
 t0 = time.time()
 for i, q in enumerate(qs, 1):

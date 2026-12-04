@@ -14,6 +14,7 @@ from dataclasses import dataclass
 class Chunk:
     idx: int
     text: str
+    heading: str = ""
 
 
 class ChunkStore:
@@ -30,13 +31,16 @@ class ChunkStore:
         file_cond = "f.string_value = ?" if part else "f.string_value like ?"
         file_arg = f"{stem}-{part}.md" if part else f"{stem}-%"
         rows = self.conn.execute(
-            f"""select e.embedding_id, d.string_value from embeddings e
+            f"""select e.embedding_id, d.string_value, h.string_value from embeddings e
             join embedding_metadata s on s.id=e.id and s.key='spec_number'
             join embedding_metadata f on f.id=e.id and f.key='filename'
             join embedding_metadata d on d.id=e.id and d.key='chroma:document'
+            left join embedding_metadata h on h.id=e.id and h.key='heading'
             where s.string_value=? and {file_cond}""",
             (base, file_arg),
         ).fetchall()
-        chunks = sorted((Chunk(int(i.rsplit("::", 1)[1]), t) for i, t in rows), key=lambda c: c.idx)
+        chunks = sorted(
+            (Chunk(int(i.rsplit("::", 1)[1]), t, hd or "") for i, t, hd in rows), key=lambda c: c.idx
+        )
         self._cache[spec] = chunks
         return chunks

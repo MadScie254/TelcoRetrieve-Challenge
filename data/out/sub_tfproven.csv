@@ -1,0 +1,1910 @@
+"ID","input_prompt","answer"
+"07ed0b91d8c6","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] C-MSISDN | Correlation MSISDN.
+GWCN | Gateway Core Network
+MME/SGSN | MME or SGSN.
+MOCN | Multi-Operator Core Network
+# 4 General Description
+This document describes the Sv interface related procedures, message parameters and protocol specifications. The Sv messages are based on GTP. The message format, IE coding, and protocol error handling for Sv is per GTP as specified in 3GPP TS 29.274 [3].
+
+[2] The general rules for IP address and UDP port number handling for the GTP messages on the Sv interface is per 3GPP TS 29.274 [3].
+# 5 Sv Messages and Information Elements
+## 5.1 Introduction
+
+Question: What underlying protocol are the Sv interface messages based on? (according to 3GPP Rel-19, TS 29.280 v19.0.0)
+Options:
+A. SIP
+B. SCTP
+C. DIAM
+D. GTP
+Answer with only the letter of the correct option.","D"
+"08d093af2b62","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 2023-03 | SA#99 | SP-230293 | 0168 | 3 | F | Add ""supplementary location information source"" parameter in related information flows | 18.4.0
+2023-03 | SA#99 | SP-230283 | 0169 | 2 | B | Update the Procedure and information flow to add location QoS | 18.4.0
+
+[2] 2023-03 | SA#99 | SP-230293 | 0153 | 1 | F | Service based interface representation of location management service | 18.4.0
+2023-03 | SA#99 | SP-230293 | 0154 | 1 | F | Service based interface representation of group management | 18.4.0
+
+Question: Which SP identifier in the table corresponds to the addition of the “supplementary location information source” parameter in related information flows? (according to 3GPP Rel-19, TS 23.434 v19.5.0)
+Options:
+A. 0169
+B. 0168
+C. 0154
+D. 0170
+E. 0153
+Answer with only the letter of the correct option.","B"
+"09436ccaeebf","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 155 | |
+Range bound | Explanation
+maxnoofNIDs | Maximum no. of NIDs broadcast in a cell. Value is 12.
+#### 9.3.1.160 Broadcast CAG-Identifier List
+This IE contains a list of CAG-Identifiers.
+
+[2] Range bound | Explanation
+maxnoofCAGsupported | Maximum no. of CAG-Identifiers broadcast in a cell. Value is 12.
+#### 9.3.1.161 CAG ID
+This IE is used to identify (together with a PLMN identifier) a Public Network Integrated NPN, as defined in TS 23.003 [23].
+
+Question: According to the specification, what is the maximum number of CAG‑Identifiers that can be broadcast in a cell? (according to 3GPP Rel-19, TS 38.473 v19.2.0)
+Options:
+A. 16
+B. 12
+C. 10
+Answer with only the letter of the correct option.","B"
+"0ad222e3e40e","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The location management server communicates with the SCEF via T8 reference point to obtain location information from the underlying 3GPP network system. The location management server obtains location information from the NEF via N33 reference point by mechanism defined in clause 5.2.6.2 of 3GPP TS 23.502 [11]. The location management server may obtain location information from the GMLC via Le reference point defined in clause 4.4.1 of 3GPP TS 23.273 [50]. The location management server may optionally obtains location information from the 3rd party location server via LM-3P reference point.
+When the fused location function is present, the location management server, may use the location information from multiple sources to determine a more accurate UE location. The fused location function may select one or more location sources and location methods based on the requested location QoS which obtained from the location management server.
+
+[2] 6 LM-E
+The interactions related to location management functions between the location management servers in a distributed deployment are supported by LM-E reference point.
+#### 9.2.5.7 T8
+The reference point T8 supports the interactions between the location management server and the SCEF and is specified in 3GPP TS 23.682 [13]. The functions related to location management of T8 are supported by the location management server.
+#### 9.2.5.8 Le
+The reference point Le supports the interactions between the location management server and the GMLC and is specified in 3GPP TS 23.273 [50].
+#### 9.2.5.9 LM-3P
+The reference point LM-3P is used for location retrieval of the target UE from a third-party location server.
+NOTE: Further definition of LM-3P is out of scope of this specification.
+#### 9.2.5.10 N33
+
+Statement: The location management server may obtain location information from the GMLC via the Le reference point. (according to 3GPP Rel-19, TS 23.434 v19.5.0)
+Answer with only TRUE or FALSE.","TRUE"
+"0b404baea125","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Type | Number | Title | Group | For publication?
+TR | 22.979 | Feasibility study on combined Circuit Switched (CS) calls and IP Multimedia Subsystem (IMS) sessions | S1 | YES
+TS | 23.141 | Presence service; Architecture and functional description | S2 | YES
+
+[2] TS | 22.071 | Location Services (LCS); Service description; Stage 1 | S1 | YES
+TS | 22.101 | Service aspects; Service principles | S1 | YES
+TS | 22.105 | Services and service capabilities | S1 | YES
+TS | 22.141 | Presence service; Stage 1 | S1 | YES
+TS | 22.153 | Multimedia priority service | S1 | YES
+
+Question: Which TS specification number in the list corresponds to the title “Presence service; Architecture and functional description”? (according to 3GPP Rel-19, TS 21.202 v19.1.0)
+Options:
+A. TS 22.111
+B. TS 23.141
+C. TS 22.141
+D. TS 22.101
+Answer with only the letter of the correct option.","B"
+"0d131dcc2250","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] ```
+stateDiagram-v2
+[*] --> MI_wait_VLR_response : MI wait VLR response
+MI_wait_VLR_response --> USSD_response_VLR : USSD response (VLR)
+MI_wait_VLR_response --> USSD_request_VLR : USSD request (VLR)
+MI_wait_VLR_response --> USSD_notify_VLR : USSD notify (VLR)
+MI_wait_VLR_response --> release : release
+MI_wait_VLR_response --> release_VLR : release (VLR)
+
+[2] ```
+Figure 6.2 (sheet 2 of 3): Mobile initiated USSD at MSC
+Process USSD\_MI2
+390\_623(3)
+
+Question: According to the state diagram, which state is entered directly after the “MI_wait_VLR_response” state when a USSD request is sent to the VLR? (according to 3GPP Rel-19, TS 23.090 v19.0.0)
+Options:
+A. USSD response (VLR)
+B. USSD request (VLR)
+C. release (VLR)
+Answer with only the letter of the correct option.","B"
+"10976b0ada2c","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Upon reception of a PCC rule with Periodicity information, the SMF determines the TSCAI and forwards it to the NG-RAN. If the PCC rule indicates to perform N6 Traffic Parameter measurements, the SMF requests the UPF to monitor and periodically report the N6 Traffic Parameters (i.e. the N6 jitter range associated with the DL Periodicity and, if not provided by the AF, UL/DL periodicity) using the N4 Session Modification procedure, see clause 5.8.5.11. If the measurement of N6 jitter range associated with the DL Periodicity is required and the DL Periodicity is available at the SMF, the SMF also sends the DL Periodicity to the UPF. The UPF reports the measured N6 Traffic Parameters to SMF via N4 interface.
+The way how the N6 jitter and periodicity (when it is not provided by the AF) is derived by the UPF is implementation dependent.
+
+[2] There is an existing mechanism, Time Sensitive Communication Assistance Information (TSCAI) in 3GPP TS 23.501 [3] and TS 38.413 [61], to signal a traffic pattern in the control plane. TSCAI carries the periodicity as a mandatory field, Burst Arrival Time, Burst Arrival time window among others as optional fields. The Burst Arrival Time is the latest possible time when the first packet of the (first) data burst arrives at either the ingress of the RAN (downlink flow direction) or the egress of the UE (uplink flow direction). According to Table 5.27.1.2-1 in 3GPP TS 23.501 the following parameters are available in TSCAI:
+- 1) flow direction (up link or down link),
+- 2) periodicity,
+- 3) burst arrival time,
+- 4) survival time (time the application can survive without the burst),
+- 5) burst arrival time window,
+- 6) capability for BAT adaptation,
+- 7) jitter information (optional),
+- 8) periodicity range.
+
+Statement: Jitter information is a mandatory parameter in the TSCAI. (according to 3GPP Rel-19, TS 26.822 v19.1.0)
+Answer with only TRUE or FALSE.","FALSE"
+"172aefe17e87","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 4 Interface CSIRPOperations\_2 (O)
+### 6.4.1 Operation setHeartbeatPeriod (M)
+#### 6.4.1.1 Definition
+The IRPManager invokes this operation to set the `heartbeatPeriod`.
+As a consequence and indicative of successful completion of the operation the IRPAgent shall emit the `notifyHeartbeat` specified in clause 6.4.1 immediately and continue to emit based on the newly specified `heartbeatPeriod`, to all established notification subscriptions of all subscribed IRPManagers.
+If the `heartbeatPeriod` specified is the same as the current value in IRPAgent, the operation shall fail.
+#### 6.4.1.2 Input parameters
+
+[2] Assertion Name | Definition
+countDownTimerZero | CSIRP.countDownTimer becomes zero.
+heartbeatPeriodReset | CSIRP.heartbeatPeriod is set, to a new or same value, by setHeartbeatPeriod operation.
+heartbeatTriggeredByNM | NM invoke ""triggerHeartbeat"" operation to trigger ""notifyHeartbeat"" notification positively.
+##### 6.5.1.3.2 To-state
+countDownTimerMayReset.
+
+Statement: When the `heartbeatPeriod` supplied to the `setHeartbeatPeriod` operation is identical to the IRPAgent’s current heartbeatPeriod, the operation shall fail. (according to 3GPP Rel-19, TS 32.352 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"18e2ee620b4c","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] A.1.7R.5: P2P ADC for feedback (D.4b.2)
+**Network Centric**
+A.1.7N.1: P2A2P ADC for Scene Description (B, C)
+A.1.7N.2a: RTP stream for animation source data (D.3b.1)
+A.1.7N.3: P2P ADC for feedback (D.4c.4)
+
+[2] A.1.7S.2: P2A2P ADC for Scene Description (B, C)
+**Receiving UE Centric**
+A.1.7R.2: P2A2P ADC for Scene Description (B, C)
+A.1.7R.3a: P2P ADC for Avatar Animation Data (D.3a.2)
+A.1.7R.4b: P2A ADC for Avatar Animation data (D.3b.3)
+
+Question: In the Receiving UE Centric section, which step specifies the use of a P2A2P ADC for Scene Description? (according to 3GPP Rel-19, TS 26.264 v19.2.0)
+Options:
+A. A.1.7R.5
+B. A.1.7R.2
+C. A.1.7R.3a
+D. A.1.7N.2a
+E. A.1.7N.3
+Answer with only the letter of the correct option.","B"
+"1dd232e1b1bf","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] To obtain all NRM properties supported by a MnS producer it is necessary to inspect the root schema and all its descendant schemas.
+The following example shows an excerpt of a file specifying a NRM, that supports the complete Generic NRM and the complete NR NRM. The root class is ""SubNetwork"".
+The schema definition published by 3GPP specifies the allowed root classes.
+NrmRoot:
+This definition needs to be modified to produce the following schema definition that allows only ""SubNetwork"" as root class.
+
+[2] ### MnS producer specific schema definitions
+For example, the schema of the Generic NRM as published by 3GPP allows both a ""SubNetwork"" of type ""SubNetwork-Multiple"" and a ""ManagedElement"" of type ""ManagedElement-Multiple"" as roots. A concrete MnS producer has only one root class. Therefore, the schema definitions need to be modified accordingly in the file describing the NRM properties of a concrete MnS producer.
+
+Question: According to the modified **NrmRoot** schema definition, which root class is allowed? (according to 3GPP Rel-19, TS 28.623 v19.3.0)
+Options:
+A. ManagedElem
+B. TopClass
+C. RootNode
+D. SubNetwork
+E. NetworkRoot
+Answer with only the letter of the correct option.","D"
+"1eb5c0936d52","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 200 | 15 | A-FR1-A1-1 | -94.5
+ |  | A-FR1-A1-2 | -91.5
+3520 | 2880 | A-FR1-A1-3 | -71.7
+
+[2] <b>BS D2R channel bandwidth (KHz)</b> | <b>DSB (kHz)</b> | <b>Reference measurement channel</b> | <b>Reference sensitivity power level, <math>P_{\text{REFSENS}}</math> (dBm)</b>
+
+Statement: For a BS D2R channel bandwidth of 200 kHz, the reference sensitivity power level for measurement channel A‑FR1‑A1‑2 is –91.5 dBm. (according to 3GPP Rel-19, TS 38.195 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"23cf46d1a0f2","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] NOTE 2: There is no change to the maximum number of held calls allowed for the Multicall supplementary service. The maximum number of held calls is still 1 per a subscriber.
+### 7.3.2 Call Waiting (CW)
+- 4) there are no speech calls (including a call on hold), the maximum number of bearers ( $N_{br}$ ) has been reached and Call Waiting is active and operative for at least one of the basic services currently in use.
+
+[2] When the subscriber has at least one ongoing call and a new terminating call is not speech; then Call Waiting shall be invoked if the maximum number of bearers ( $N_{br}$ ) has been reached and Call Waiting is active and operative for at least one of the basic services currently in use.
+NOTE: There is no change to the maximum number of waiting calls allowed for the Multicall service. The maximum number of waiting calls is still 1 per a subscriber.
+## 7.4 Multi Party (MPTY)
+
+Question: What is the maximum number of held calls allowed for a subscriber using the Multicall supplementary service? (according to 3GPP Rel-19, TS 22.135 v19.0.0)
+Options:
+A. Four per subscriber
+B. Three per subscriber
+C. Two per subscriber
+D. One per subscriber
+Answer with only the letter of the correct option.","D"
+"2523ba987dda","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] # 3GPP TS 32.322 V19.0.0 (2025-09) ---
+*Technical Specification*
+## **The present document is part of a TS-family covering the 3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Telecommunication management; Test management Integration Reference Point (IRP), as identified below:
+32.321: ""Test management Integration Reference Point (IRP); Requirements""
+**32.322: ""Test management Integration Reference Point (IRP): Information Service (IS)""**
+32.326: ""Test management Integration Reference Point (IRP): Solution Set (SS) definitions""
+A 3G telecommunication network is composed of a multitude of different Network Elements (NE). For a successful operation of the network the operator must be provided with mechanisms allowing him to manage the network. These management activities can be grouped into several areas: configuration management, fault management, performance management, accounting management and security management.
+
+[2] - [5] ITU-T Recommendation X.745: ""Information technology - Open Systems Interconnection - Systems Management: Test management function"".
+- [6] 3GPP TS 32.101: ""Telecommunication management; Principles and high level requirements"".
+- [7] 3GPP TS 32.102: ""Telecommunication management; Architecture"".
+- [8] 3GPP TS 32.321: ""Telecommunication management; Test management Integration Reference Point (IRP): Requirements"".
+- [9] 3GPP TS 32.672: ""Telecommunication management; Configuration Management (CM); State Management Integration Reference Point (IRP): Information Service (IS)"".
+- [10] ITU-T Recommendation X.737: ""Information technology - Open Systems Interconnection - Systems Management: Confidence and diagnostic test categories"".
+- [11] 3GPP TS 32.150: ""Telecommunication management; Integration Reference Point (IRP) Concept and definitions"".
+- [12] IETF RFC4656: ""A One-way Active Measurement Protocol (OWAMP)"".
+
+Statement: 32.322 defines the Solution Set (SS) definitions for the Test Management Integration Reference Point (IRP). (according to 3GPP Rel-19, TS 32.322 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"25a0ae28e99e","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 2. The *Provisioning* function configures the DVB-MABR multicast transport session(s) in the *Multicast server* as usual via $C_{MS}$ .
+NOTE 1: The multicast address(es) nominated by the MB-SMF are included in the DVB-MABR multicast server configuration instance document passed at reference point $C_{MS}$ . (This includes the transport parameters for each multicast transport session, plus those for the multicast gateway configuration transport session.)
+NOTE 2: This step is outside the scope of 3GPP standardisation.
+
+[2] 2. The *Provisioning* function configures the DVB-MABR multicast transport session(s) in the *Multicast server* as usual via $C_{MS}$ . (This replaces the notional Nx2 interface in this collaboration.)
+NOTE 1: The multicast address(es) nominated by the MB-SMF are included in the DVB-MABR multicast server configuration instance document passed at reference point $C_{MS}$ . (This includes the transport parameters for each multicast transport session, plus those for the multicast gateway configuration transport session.)
+NOTE 2: This step is outside the scope of 3GPP standardisation.
+
+Statement: The multicast addresses nominated by the MB‑SMF are included in the DVB‑MABR multicast server configuration instance document passed at reference point C_MS. (according to 3GPP Rel-19, TS 26.802 v19.1.0)
+Answer with only TRUE or FALSE.","TRUE"
+"275de743e021","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] # --- 3 Definitions, symbols and abbreviations
+## 3.1 Definitions
+## 3.2 Symbols
+For the purposes of the present document, the following symbols apply:
+Nc | Interface between the (G)MSC servers.
+Mc | Interface between the server and the media gateway.
+Nb | Interface between media gateways (MGW).
+## 3.3 Abbreviations
+For the purposes of the present document, the abbreviations as defined in 3GPP TR 21.905 [28] and the following apply. An abbreviation defined in the present document takes precedence over the definition of the same abbreviation, if any, in 3GPP TR 21.905 [28].
+
+[2] 3GPP TS 29.232 | ""Media Gateway Controller (MGC) – Media Gateway (MGW) Interface;Stage 3"" [3]
+## 4.4 Bearer control protocol between MGWs (Nb interface)
+
+Statement: The symbol “Mc” denotes the interface between the server and the media gateway. (according to 3GPP Rel-19, TS 29.205 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"294fc53ee135","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 329 [2] used for the formulation of unwanted emission requirements for FR1
+NOTE 1: The *BS channel bandwidth* is measured in MHz and is used as a reference for transmitter and receiver RF requirements.
+**BS type 1-C:** NR base station operating at FR1 with requirements set consisting only of conducted requirements defined at individual *antenna connectors*
+**channel edge:** lowest or highest frequency of the A-IoT carrier, separated by the *BS channel bandwidth*
+
+[2] **antenna connector:** connector at the conducted interface of the *BS type 1-C*
+**active transmitter unit:** transmitter unit which is ON, and has the ability to send modulated data streams that are parallel and distinct to those sent from other transmitter units to a *BS type 1-C antenna connector*
+**Base Station RF Bandwidth:** RF bandwidth in which a base station transmits and/or receives single or multiple carrier(s) within a supported *operating band*
+
+Question: According to the specification, what does the term **BS type 1‑C** describe? (according to 3GPP Rel-19, TS 38.195 v19.0.0)
+Options:
+A. NR base station operating at FR2 with requirements set that includes both conducted and radiated requirements specified at the antenna ports
+B. NR base station operating at FR1 with requirements set consisting only of conducted requirements defined at individual antenna connectors
+C. NR base station operating at FR1 that supports multiple carriers and requires both hardware and software verification for each antenna connector
+D. NR base station operating at FR1 with a conducted‑only requirement set but applies to the entire antenna array rather than individual connectors
+Answer with only the letter of the correct option.","B"
+"297b6238c3e7","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - Access control for CSFB shall not apply to an Indirect 3GPP Communication;
+- ACB, EAB and ACDC shall apply when the Evolved ProSe UE-to-Network Relay is in IDLE mode and when the access control information for the respective access control is broadcast by the network;
+- SSAC shall apply when the Evolved ProSe UE-to-Network Relay is either in IDLE or CONNECTED mode and when the access control information for SSAC is broadcast by the network;
+- During the access control procedure, the requirements in subsections of 4.3.1, 4.3.2, 4.3.4 and 4.3.5 shall be performed by Evolved Prose Remote UE using the following parameters:
+- Access control parameters broadcast by the cell where the Evolved ProSe UE-to-Network Relay is camped on or connected to shall be used in all access control procedures;
+- Access Class of the Evolved ProSe Remote UE shall be used;
+- For ACB, the type of access attempt (i.e.
+
+[2] ### 4.3.3 Access Control for CSFB
+Access control for CSFB provides a mechanism to prohibit UEs to access E-UTRAN to perform CSFB. It minimizes service availability degradation (i.e. radio resource shortage, congestion of fallback network) caused by mass simultaneous mobile originating requests for CSFB and increases the availability of the E-UTRAN resources for UEs accessing other services.
+When an operator determines that it is appropriate to apply access control for CSFB, the network may broadcast necessary information to provide access control for CSFB for each class to UEs in a specific area. The network shall be able to separately apply access control for CSFB, SSAC and enhanced Access control on E-UTRAN.
+The following requirements apply for CSFB to 1xRTT:
+
+Statement: Access control for CSFB shall apply to an Indirect 3GPP Communication. (according to 3GPP Rel-19, TS 22.011 v19.5.0)
+Answer with only TRUE or FALSE.","FALSE"
+"2cd929d6a9f8","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - Monitoring-Type set to LOSS\_OF\_CONNECTIVITY (0)
+The following AVPs may be present within the Monitoring-Event-Report AVP when the UE Loss of Connectivity event is reported:
+- Loss-Of-Connectivity-Reason set to one of the values defined in 3GPP TS 29.336 [5]
+#### 5.2.2.2 UE Reachability
+The following AVPs shall be present within the Monitoring-Event-Report AVP when the UE Reachability event is reported:
+- Monitoring-Type set to either UE\_REACHABILITY (1) or UE\_REACHABILITY\_AND\_IDLE\_STATUS\_INDICATION (8), as received in the configuration request.
+- Reachability-Information set to REACHABLE\_FOR\_DATA(1)
+The following AVPs may be present within the Monitoring-Event-Report AVP when the UE Reachability event is reported:
+- Maximum-UE-Availability-Time
+- Reachability-Cause
+
+[2] NOTE: When the Monitoring-Type is UE\_REACHABILITY\_AND\_IDLE\_STATUS\_INDICATION (8), absence of the Idle-Status-Indication AVP from the Monitoring-Event-Report AVP indicates that UE reachability is reported.
+
+Statement: When a UE Reachability event is reported, the Monitoring-Type AVP must be set to either UE_REACHABILITY (1) or UE_REACHABILITY_AND_IDLE_STATUS_INDICATION (8). (according to 3GPP Rel-19, TS 29.128 v19.1.0)
+Answer with only TRUE or FALSE.","TRUE"
+"2d3e33412a8a","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] For the purposes of the present document, the abbreviations given in 3GPP TR 21.905 [1] and the following apply. An abbreviation defined in the present document takes precedence over the definition of the same abbreviation, if any, in 3GPP TR 21.905 [1].
+
+[2] MiD | Multi-iDentity
+MO | Management Object
+MuD | Multi-Device
+SNPN
+Stand-alone Non-Public Network
+# 4 Multi-Device and Multi-Identity management object
+The MO for Multi-Device and Multi-Identity in IMS is used to manage settings of the UE for Multi-Device and Multi-Identity in IMS. Figure 4-1 gives an overview of the configuration parameters of this MO. The conventions used in this specification are as defined in OMA-TS-DM\_TND [4] with the following modifications:
+- interior nodes are drawn as rectangles, not rectangles with rounded corners; and
+- leaf nodes are plain text, not rectangles.
+The MO for Multi-Device and Multi-Identity in IMS covers configuration parameters for a UE supporting Multi-Device and Multi-Identity in IMS specified in TS 24.174 [3].
+The MO identifier is: urn:oma:mo:ext-3gpp-mudmid:1.0.
+
+Statement: In this specification, the abbreviation “MO” is defined as “Management Operation”. (according to 3GPP Rel-19, TS 24.175 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"2e32e73ea2ef","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The power shall be measured over the BSS operating receive band.
+- c) Step b) shall be repeated for the following frequency band:
+- for a T-GSM 810, GSM 900 or GSM 400 BSS, the band 1 805 – 1 880 MHz.
+- for a T-GSM 810, DCS 1800 or GSM 400 BSS, the band 921 – 960 MHz.
+- for a GSM 900, DCS 1800 or GSM 400 BSS, the band 851 – 866 MHz.
+- d) If the manufacturer declares that the BSS is suitable for the co-siting of GSM 400, GSM 900, DCS 1800 and T-GSM810 BSSs the following test shall be performed:
+Step b) shall be repeated for the following frequency band:
+
+[2] The power shall be measured over the BSS operating receive band.
+- c) Step b) shall be repeated for the following frequency band:
+- for a T-GSM 810, GSM 900 or GSM 400 BSS, the band 1 805 – 1 880 MHz.
+- for a T-GSM 810, DCS 1800 or GSM 400 BSS, the band 918 – 960 MHz when co-existing with an ER-GSM 900 BTS
+- for a T-GSM 810, DCS 1800 or GSM 400 BSS, the band 921 – 960 MHz.
+- for a GSM 900, DCS 1800 or GSM 400 BSS, the band 851 – 866 MHz.
+- d) If the manufacturer declares that the BSS is suitable for the co-siting of GSM 400, GSM 900, DCS 1800 and T-GSM 810 BSSs the following test shall be performed:
+Step b) shall be repeated for the following frequency band:
+
+Statement: For a GSM 900, DCS 1800 or GSM 400 BSS, the test band includes 851 – 866 MHz. (according to 3GPP Rel-19, TS 51.021 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"2e43892ea5d6","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - 1) Operator- (NO/AN/SP) identifier (mandatory):
+Unique identification of network operator, access network provider or service provider.
+- 2) Network element identifier NEID (optional):
+The purpose of the network element identifier is to uniquely identify the relevant network element carrying out the LI operations, such as LI activation, IRI record sending, etc.
+A network element identifier may be an IP address or other identifier. National regulations may mandate the sending of the NEID.
+## 7.1.3 Correlation number
+
+[2] - Operator - (NO/AN/SP) identifier (mandatory):
+Unique identification of network operator, access network provider or service provider.
+- Network element identifier NEID (optional):
+The purpose of the network element identifier is to uniquely identify the relevant network element carrying out the LI operations, such as LI activation, IRI record sending, etc.
+A network element identifier may be:
+- an E.164 international node number
+- an X.25 address;
+- an IP address.
+National regulations may mandate the sending of the NEID.
+### 5.1.2.2 Communication Identity Number (CIN) - optional
+This parameter is mandatory for IRI in case of reporting events for connection-oriented types of communication (e.g. circuit switched calls).
+The communication identity number is a temporary identifier of an intercepted communication, relating to a specific target identity.
+
+Statement: The Network element identifier (NEID) is a mandatory parameter for identifying the network element that carries out LI operations. (according to 3GPP Rel-19, TS 33.108 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"3204aa68df06","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] This leaf node indicates the ProSe group IP multicast address as specified in 3GPP TS 23.303 [6].
+## 6.2.29 /<x>/<x>/OffNetwork/MCPTTGroupParameter/<x>/RelayServiceCode
+**Table 6.2.29.1: /<x>/<x>/OffNetwork/MCPTTGroupParameter/<x>/RelayServiceCode**
+<x>/OffNetwork/MCPTTGroupParameter/<x>/RelayServiceCode
+
+[2] 6.2.27 | /<x>/<x>/OffNetwork/MCPTTGroupParameter/<x>/ ProSeLayer2GroupID..... | 180
+6.2.28 | /<x>/<x>/OffNetwork/MCPTTGroupParameter/<x>/ IPMulticastAddress..... | 180
+6.2.29 | /<x>/<x>/OffNetwork/MCPTTGroupParameter/<x>/ RelayServiceCode..... | 180
+
+Question: What is the defined Format for the /OffNetwork/MCPTTGroupParameter/<x>/RelayServiceCode leaf node? (according to 3GPP Rel-19, TS 24.483 v19.0.0)
+Options:
+A. str
+B. chr
+C. int
+Answer with only the letter of the correct option.","A"
+"32273935642b","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The Ephemeris and Clock Correction data set needs to be broadcast once every 90 s. The period for broadcasting the data set is chosen to provide the entire ephemeris (three subframes) in a reasonable amount of time. For 8 satellites, it would take 12 minutes. The Almanac and Other Data data set can be broadcast every several hours. To deliver the entire data set within 6 minutes, 12 broadcasts with a 30 s rate are required. It can also be broadcast at a much slower rate. For instance, for a 20 minute rate, the data set can be delivered to the mobile station every 4 hours.
+### *Capacity*
+The SMSCB used for LCS uses the basic CBCH or extended CBCH. The support of E-OTD and/or DGPS broadcast needs capacity related to broadcast message characteristics (RTD/DGPS validity). The SMSCB DRX service also needs to schedule a message that is sent once per schedule period. The maximum schedule period is 48 SMSCB message slots.
+Example of capacity scenario:
+
+[2] ### Broadcast Other Data
+The contents of the other broadcast GPS Assistance Message data sets are ephemeris and clock correction, as well as almanac and other data. This information can be used by the GPS receiver integrated with MS to improve the signal acquisition time and sensitivity, to recover GPS time and to obtain Ephemeris, clock correction, UTC offset, Ionospheric delay, and Almanac data. For example, the ephemeris data set may be broadcast every 90 s, and Almanac may be broadcast once every several hours. The mobile station which does not require E-OTD and/or DGPS assistance can wake up at 90 s intervals, download these data, and then go back to sleep. This broadcast message can assist mobile station in idle mode to acquire GPS satellites with improved sensitivity and perform GPS time recovery without point-to-point communication, therefore improving the time to the first fix and reducing the point-to-point message traffic. The message can be provided within a single SMSCB message.
+
+Statement: The ephemeris data set is broadcast once every several hours. (according to 3GPP Rel-19, TS 44.035 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"32c4de67f53e","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - required: [accessValue]
+SmsRegistrationInfo:
+description: SMS Registration Information (IP-SM-GW number and SC address)
+type: object
+required:
+- ipSmGwNumber
+properties:
+ipSmGwNumber:
+$ref: '#/components/schemas/Msisdn'
+ipSmGwAddress:
+$ref: '#/components/schemas/IpSmGwAddress'
+```
+```
+scAddress:
+$ref: '#/components/schemas/Msisdn'
+
+[2] NOTE 2: The syntax of accessType, accessInfo and accessValue is as described in 3GPP TS 24.229 [18] for P-Access-Network-Info header fields: accessType corresponds to the ""access-type"" field whereas accessInfo and accessValue correspond to the type and associated value defined for the ""access-info"" field.
+## 6.2.6.2.43 Type: SmsRegistrationInfo
+
+Question: Which attribute in the **SmsRegistrationInfo** type is defined as mandatory (M) in the specification? (according to 3GPP Rel-19, TS 29.562 v19.1.0)
+Options:
+A. ipSmGwNumber
+B. accessType
+C. ipSmGwAddress
+D. accessInfo
+E. scAddress
+Answer with only the letter of the correct option.","A"
+"34065a557925","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The first quarter of an RLP frame to be transmitted shall contain the E2 and E3 bit code 00 as shown in Table 1. The second quarter contains the code 01, etc.
+## 15.2 TCH/F14.4, TCH/F28.8, and TCH/F43.2 channel codings
+
+[2] The E2 and E3 bits in the modified ITU-T V.110 80 bit frames shown in Figure 3 (derived from the standard ITU-T V.110 frame shown in Figure 2) are used to indicate each consecutive sequence of ITU-T V.110 80 bit frames corresponding to the four modified ITU-T V.110 60 bit frames (Figure 4) received/transmitted in one radio interface frame. This allows 240 bit Radio Link Protocol frames to/from the MSC to be aligned with the $4 \times 60$ bit frames encoded by the radio subsystem channel coder as a single unit (see 3GPP TS 45.003). The 8 bits consisting of the E2 and E3 bits in one of the above sequences is referred to as the Frame Start Identifier. The FSI value is 00 01 10 11. This value is assigned to the E2 and E3 bits as shown in Table 7.
+Table 7
+
+Statement: The first quarter of an RLP frame to be transmitted shall contain the E2 and E3 bit code **01**. (according to 3GPP Rel-19, TS 48.020 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"38539637a63a","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 32.0 kbit/s | Synch | UDI | H.223 & H.245 | T | Supported | Supported | Supported | 
+33.6 kbit/s | Synch | 3.1kHz Audio | H.223 & H.245 | T | Supported | Supported | Supported | Note 1
+56 kbit/s | Synch | RDI | H.223 & H.245 | T | Supported | Supported | Supported | 
+
+[2] 64 kbit/s | Synch | UDI | - | T | Supported | Supported | Supported | 
+##### 3.1.2.1.3 BS 30 transparent for Multimedia
+
+Question: In the “BS 30 transparent for Multimedia” table, which Fixed Network User Rate is stated as applicable only for UTRAN? (according to 3GPP Rel-19, TS 22.002 v19.0.0)
+Options:
+A. 33.6 kbit/s
+B. 56 kbit/s
+C. 32.0 kbit/s
+D. 28.8 kbit/s
+Answer with only the letter of the correct option.","A"
+"3929c34fa21e","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Wideband Adaptive full rate speech TCH (12,65 kbit/s) | 12,65 | 253 | 20
+Wideband Adaptive full rate speech TCH (8,85 kbit/s) | 8,85 | 177 | 20
+Wideband Adaptive full rate speech TCH (6,60 kbit/s) | 6,60 | 132 | 20
+Wideband Adaptive full rate 8-PSK speech TCH (23,85 kbit/s) | 23,85 | 477 | 20
+
+[2] Type of channel | net bit rate (kbit/s) | block length (bits) | block recurrence (ms)
+Wideband Adaptive full rate 8-PSK speech TCH (15,85 kbit/s) | 15,85 | 317 | 20
+Wideband Adaptive full rate 8-PSK speech TCH (12,65 kbit/s) | 12,65 | 253 | 20
+
+Statement: The third column value for the “Wideband Adaptive full rate speech TCH (12,65 kbit/s)” entry is 253. (according to 3GPP Rel-19, TS 45.001 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"3cca935f28c6","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The Enhanced Uplink in CELL\_FACH state and Idle mode combines the Rel99 random access power ramping phase with E-DCH transmission on common E-DCH resources, and is characterized by the following:
+- Up to 32 common E-DCH resources can be configured in the cell and are broadcast by system information 5/5bis;
+- The E-DCH resources are configured per cell either with 2ms or 10ms TTI, and UE has to support both TTI values;
+
+[2] # --- 16 E-DCH transmission in CELL\_FACH state and Idle Mode (FDD only)
+For FDD, the E-DCH transmission in CELL\_FACH state and Idle Mode is a mechanism to improve the performance of the random access procedure. The Enhanced Uplink in CELL\_FACH state and Idle mode combines the Rel99 random access power ramping phase with E-DCH transmission on common E-DCH resources, and is characterized by the following:
+
+Question: What is the maximum number of common E‑DCH resources that can be configured in a cell? (according to 3GPP Rel-19, TS 25.319 v19.0.0)
+Options:
+A. 24
+B. 16
+C. 32
+D. 40
+E. 48
+Answer with only the letter of the correct option.","C"
+"403dd4d84e80","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The S-CSCF Reassignment Pending Flag, described in 3GPP TS 29.228 [43] indicates that the subscription can be reassigned to a new S-CSCF (i.e. the current S-CSCF is not responding).
+The S-CSCF Reassignment Pending Flag is temporary data and is stored in the HSS.
+
+[2] 1 Data related to NASS Bundled Authentication
+### 3.3.3.1 Line Identifier List
+Line Identifier List contains a list of fixed broadband access line identifiers associated to the user and used by the S-CSCF to authenticate the user.
+Line Identifier List is permanent subscriber data and is stored in HSS and the S-CSCF.
+## 3.4 Data related S-CSCF selection information
+### 3.4.1 Server Capabilities
+The Server Capabilities contains information to assist the I-CSCF in the selection of a S-CSCF for an IMS subscriber or a PSI user. For definition and handling of the data see 3GPP TS 29.228 [43] and 3GPP TS 29.229 [44].
+The Server Capabilities information is permanent data and is stored in HSS.
+### 3.4.2 S-CSCF Reassignment Pending Flag
+
+Statement: The S‑CSCF Reassignment Pending Flag is stored as temporary data in the HSS. (according to 3GPP Rel-19, TS 23.008 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"48afc659fe50","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Requested sidelink results (octet 3) | 
+Absolute location requested (octet 3, bit 1) | 
+0 | The absolute location of the target UE not requested
+1 | The absolute location of the target UE requested
+Relative location requested (octet 3, bit 2) | 
+0 | The position of the target UE relative to other UEs not requested
+
+[2] Absolute location indication (octet 5, bit 1) (NOTE 1)<br>Bit<br><b>1</b><br>0 Absolute location does not exist<br>1 Absolute location exists
+Relative location indication (octet 5, bit 2) (NOTE 1)<br>Bit<br><b>2</b><br>0 Relative location does not exist<br>1 Relative location exists
+
+Question: Which bit in octet 3 indicates whether the absolute location of the target UE is requested? (according to 3GPP Rel-19, TS 24.514 v19.2.0)
+Options:
+A. Octet 3, bit 3
+B. Octet 3, bit 4
+C. Octet 3, bit 2
+D. Octet 3, bit 1
+Answer with only the letter of the correct option.","D"
+"4b1d9d98fb41","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] **CUG Related Call Barring:** CUG related call barring is call barring applied to a CUG subscriber by the home network when roaming in a non-CUG network. The user is unable to remove CUG related call barring.
+**Normal Call:** Normal call in the context of this CUG TS is a call established from a CUG subscriber where no CUG information is passed from the originating switching entity to the destination entity.
+## 0.3 Abbreviations
+
+[2] In the case of a normal call, no CUG information is passed to the MSC and the call is established normally.
+### 1.1.2 Mobile Terminated (MT) CUG call handling
+The terminating network is responsible for enforcing the integrity of a CUG related call. The terminating network must therefore ensure that the calling party attributes and the called party subscription meet CUG restrictions. The terminating network provides the called user with an indication of an incoming CUG call.
+
+Question: According to the specification, which network entity is responsible for determining a subscriber’s authorization for a mobile‑originated CUG call? (according to 3GPP Rel-19, TS 23.085 v19.0.0)
+Options:
+A. HLR
+B. MME
+C. VLR
+D. SGW
+Answer with only the letter of the correct option.","C"
+"4c3e34a2a8f7","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 
+
+[2] An MS is served by one dedicated CN node of a pool-area as long as it is in radio coverage of the pool-area. Figure 1 shows most of the possible pool-area configurations. It contains CS pool-area 1 (RAN area 1, 2, 5, 6 served by MSCs 1, 2, 3), CS pool-areas 2 (RAN area 2, 3, 6, 7 served by MSCs 4, 5, 6), PS pool-area 1 (RAN area 1, 5 served by SGSNs 1, 2) and PS pool-area 2 (RAN area 2, 3, 6, 7 served by SGSNs 3, 4, 5). In addition the RAN areas 4 and 8 are served by MSC 7 and SGSN 6 without any usage of the Intra Domain Connection of RAN Nodes to Multiple CN Nodes. The possibility to configure overlapping pool-areas is shown by the CS pool-areas 1 and 2. The PS pool-areas 1 and 2 are configured non-overlapping.
+
+Statement: CS pool-area 1 includes areas 2, 3, 6, and 7. (according to 3GPP Rel-19, TS 23.236 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"539112daaacc","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Scenario | Max. allowed end-to-end latency | Communication Service Availability |  | User-experienced data rate | Message Size | Device density | Communication Range | Service area dimension | Device speed | Transfer interval | Positioning service latency | Positioning service availability | Positioning Accuracy
+
+[2] Scenario | Max. allowed end-to-end latency | Communication Service Availability | Reliability | User-experienced data rate | Message Size | Device density | Communication Range | Service area dimension | Device speed | Transfer interval | Positioning service latency | Positioning service availability | Positioning Accuracy
+
+Statement: The maximum allowed end-to-end latency for the BSMR environmental supervision scenario is 10 seconds. (according to 3GPP Rel-19, TS 22.840 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"54ff378b9ed0","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] During the power-up period a BS modem, antenna modem or a RET control unit shall exhibit the circuit equivalent of a DC power consumer with a current consumption of maximum 400 mA in parallel with a capacitor of maximum 0.5 µF.
+During the power-up period the TMA control unit shall exhibit the circuit equivalent of a DC power consumer with a current consumption of maximum 1A in parallel with a capacitor of maximum 0.5 µF.
+# --- Annex A (normative): Test procedures
+## Test pattern
+
+[2] All units connected to a DC supply bus shall exhibit full performance up to the limit of 112 mV<sub>pp</sub> total noise and ripple within 0.15 - 30 MHz.
+### 4.4.3 Power-up characteristics
+A BS modem, antenna modem or RET/TMA control units shall have a power-up period of 3 s.
+
+Question: What is the maximum current consumption specified for a BS modem, antenna modem, or RET control unit during the 3‑second power‑up period? (according to 3GPP Rel-19, TS 37.461 v19.0.0)
+Options:
+A. 300 mA
+B. 400 mA
+C. 500 mA
+D. 1.0 A
+Answer with only the letter of the correct option.","B"
+"566f693a1450","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - randomly select, with equal probability, an integer value in the interval [5, 15] for the resource reservation interval higher than or equal to 100ms, in the interval [10, 30] for the resource reservation interval equal to 50ms or in the interval [25, 75] for the resource reservation interval equal to 20ms, and set *SL\_RESOURCE\_RESELECTION\_COUNTER* to the selected value;
+
+[2] - randomly select, with equal probability, an integer value in the interval [5, 15] for the resource reservation interval higher than or equal to 100ms, in the interval [10, 30] for the resource reservation interval equal to 50ms or in the interval [25, 75] for the resource reservation interval equal to 20ms, and set SL\_RESOURCE\_RESELECTION\_COUNTER to the selected value;
+- consider the selected sidelink grant to be a configured sidelink grant;
+
+Question: According to the specification, which interval is used for a resource reservation interval equal to 50 ms? (according to 3GPP Rel-19, TS 36.321 v19.2.0)
+Options:
+A. [25, 75]
+B. [10, 32]
+C. [10, 30]
+D. [5, 15]
+Answer with only the letter of the correct option.","C"
+"5674bdd89d21","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Senders are not required to retransmit an exact copy of the lost source packet. For example, they may retransmit the same encoded data at a lower rate to avoid overloading the network. However, senders must ensure that the receiver will still be able to decode the payload sent in the retransmission packet. Senders can determine the acceptable bit rate and packet rate according to the congestion control mechanism defined in the RTP/AVPF profile.
+The format for retransmission packets is shown in Figure 6.9.2.1-1. The sequence number of the source RTP packet, i.e., the Original Sequence Number (OSN), is inserted into the first two octets of the RTP payload as the payload header. The remaining payload corresponds to the original RTP packet payload.
+
+[2] Diagram of Retransmission packet format defined in RFC 4588. It shows a 32-bit word structure with four nibbles (0-9) at the top. Below are two rows of '+' and '-' signs. The first row of signs encloses the 'RTP Header'. The second row of signs encloses 'OSN' (Original Sequence Number) and the 'Original RTP Packet Payload'.
+**Figure 6.9.2.1-1: Retransmission packet format defined in RFC 4588**
+
+Statement: In retransmission packets, the Original Sequence Number (OSN) is inserted into the first four octets of the RTP header. (according to 3GPP Rel-19, TS 26.822 v19.1.0)
+Answer with only TRUE or FALSE.","FALSE"
+"5a8590c176d0","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 3 Step 1 – Separating User Data from Application Logic
+In principle, any network node (in non-UDC networks) that stores user data while no session is ongoing and that performs application logic is a candidate for separation of user data and application logic:
+Diagram illustrating Step 1: Separating User Data from Application Logic. It shows a transition from a Non-UDC Network to a UDC Network. In the Non-UDC Network, 'Other nodes' are connected via an 'interface' to 'Node 1', which contains both 'Application Logic' (represented by a cube icon) and 'User Data' (represented by a cylinder icon). An arrow labeled 'Step 1' points to the UDC Network. In the UDC Network, 'Other nodes' are connected via an 'interface' to 'Node-FE 1', which contains only 'Application Logic'. 'Node-FE 1' is connected via a 'Ud' interface to a separate 'User Data' cylinder icon. A legend at the bottom left shows the cube icon for 'Application Logic' and the cylinder icon for 'User Data'.
+
+[2] 2 Basic Prerequisite
+A fundamental concept of UDC is to separate a network node's user data from a network node's application logic.
+It is understood that a network node's application logic is running in sessions, which last for a limited duration. During a session the application logic makes use of user data, i.e. user data cannot be separated from the application logic while a session is ongoing. Only when no session is ongoing user data can be separated from the application logic.
+NOTE: The terms ""session"" and ""application"" in this context have special meaning which must not be mixed up with a user's communication session or service application.
+Consequently, Network Nodes that (in non-UDC networks) do not store user data (while no session is ongoing), are not applicable to the UDC concept.
+Furthermore, Network Nodes that (in non-UDC networks) do not perform application logic (i.e. pure data bases), are not applicable to the UDC concept.
+## B.3 Step 1 – Separating User Data from Application Logic
+
+Statement: According to the text, a network node that stores user data while no session is ongoing but does not perform application logic is not a candidate for separation of user data and application logic. (according to 3GPP Rel-19, TS 23.335 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"5ff019f69168","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 
+
+[2] 
+
+Question: In the ICH VLR flowchart, when the decision node “Busy subscriber?” is answered **Yes**, which block is executed next? (according to 3GPP Rel-19, TS 23.018 v19.0.0)
+Options:
+A. CCBS_ICH_Report_Failure
+B. CCBS_ICH_Handle_UDUB
+C. Radio_Congestion_Procedure
+D. Complete_Call_Neg_Response
+Answer with only the letter of the correct option.","B"
+"68fad7ecca5e","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Idle frames are numbered from 1 to 31 [odd numbers]
+PTCCH frames are numbered from 0 to 30 [even numbers]
+**Figure 19: Mapping of the uplink access bursts and downlink timing advance signalling messages**
+(the figure applies also for the reduced TTI since the same 52-multiframe allocation of PTCCH and idle frames applies also for the reduced TTI configuration)
+
+[2] Figure 3: Multiframe structure for PDCH/H. The diagram shows a sequence of 52 TDMA frames, numbered 0 to 51. These frames are grouped into 6 blocks (B0 to B5), each containing 4 frames. The frames are arranged in two rows: the top row contains frames 0-25, and the bottom row contains frames 26-51. Each block Bn is associated with two sub-channels: sub-channel 0 (top row) and sub-channel 1 (bottom row). The frames are numbered sequentially from 0 to 51. A legend indicates that a solid rectangle represents 'Radio block n (sub-channel 0)' and a hatched rectangle represents 'Radio block n (sub-channel 1)'. Idle frames are indicated by a hatched pattern in the legend.
+Figure 3: Multiframe structure for PDCH/H
+A PDCH/H cannot be used as a PCCCH. On a PDCH/H all blocks can be used as PDTCH or PACCH. The actual usage is indicated by the message type. The PDCH/H shall only be assigned to a mobile station in conjunction with a TCH/H in the other subchannel of the physical channel.
+
+Statement: Idle frames are numbered from 0 to 30. (according to 3GPP Rel-19, TS 43.064 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"68fbc3929c01","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 
+
+[2] 5. The ICS UE A sends a CS call disconnect message to the MSC server to release the existing CS access leg.
+6. The MSC server sends the BYE message to the S-CSCF.
+9. The ICS UE A sends a CS call setup message to the MSC server to establish a new CS access leg supporting video and speech media.
+10. The MSC server sends an INVITE message to the S-CSCF.
+11. The S-CSCF sends the INVITE to the SCC AS.
+
+Question: After the ICS UE A sends a CS call disconnect, which message does the MSC Server send to the MGCF? (according to 3GPP Rel-19, TS 23.292 v19.0.0)
+Options:
+A. REL message
+B. INVITE req
+C. 200 OK answer
+D. BYE message
+Answer with only the letter of the correct option.","D"
+"696a604879d1","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The USIM receives the NAF\_ID and IMPI.
+The USIM performs Ks\_ext\_NAF and Ks\_int\_NAF derivation as defined in TS 33.220 [42] using the key material from the previous GBA\_U bootstrapping procedure.
+If no key material is available this is considered as a GBA Bootstrapping failure and the USIM abandons the function. The status word '6985' (Conditions of use not satisfied) is returned.
+
+[2] The function is used in GBA security context in two different modes:
+- a) Bootstrapping Mode: during the procedure for mutual authenticating of the USIM and the Bootstrapping Server Function (BSF) and for deriving bootstrapped key material from the AKA run.
+- b) NAF Derivation Mode: during the procedure for deriving Network Application Function (NAF) specific keys from previous bootstrapped key material.
+The function is used in MBMS security context in two different modes:
+
+Question: What status word does the USIM return when no bootstrapped key material is available during the GBA bootstrapping procedure? (according to 3GPP Rel-19, TS 31.102 v19.1.0)
+Options:
+A. 6985
+B. 6999
+C. 6310
+Answer with only the letter of the correct option.","A"
+"6be3dd973936","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] In a PLMN, the MS shall discard a CBS message in Message Identifier value range ""A000hex-AFFFhex"" unless it is received from:
+- HPLMN;
+- EHPLMN; or
+- PLMN that is equivalent to either HPLMN or EHPLMN.
+
+[2]  |  | compliant to this version of this document. If a Message Identifier from this range is in the ""search list"", the ME shall attempt to receive this CBS message.
+
+Question: According to the specification, which Message Identifier value range must the MS discard unless the message is received from the HPLMN, EHPLMN, or an equivalent PLMN? (according to 3GPP Rel-19, TS 23.041 v19.0.0)
+Options:
+A. A000hex-AFFFhex
+B. 9000hex-9FFFhex
+C. C000hex-CFFFhex
+D. B000hex-BFFFhex
+Answer with only the letter of the correct option.","A"
+"730cc53d7536","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 1: Modem attenuation**
+#### 4.3.1.3 Modem intermodulation attenuation
+For 2 downlink carriers of 43 dBm the power of third order intermodulation products in the UL operating bands for the external BS modem and antenna modem shall not exceed:
+- -130 dBm/100 kHz for frequencies $< 1$ GHz
+- -120 dBm/1 MHz for frequencies $\geq 1$ GHz
+- -98dBm/100kHz
+
+[2] For frequencies $\geq 1\text{GHz}$ the general emission limit is $-98\text{dBm}$ , except modem operating band UL frequencies where the emission limit is $-125 \text{ dBm}$ .
+Band | Measurement Bandwidth
+9 kHz - 150 kHz | 1 kHz
+150 kHz - 30 MHz | 10 kHz
+30 MHz - 1 GHz | 100 kHz
+1 GHz - 12.75 GHz | 1 MHz
+
+Question: According to the specification, what is the maximum allowed power of third‑order intermodulation products for frequencies ≥ 1 GHz? (according to 3GPP Rel-19, TS 37.461 v19.0.0)
+Options:
+A. -98 dBm/100 kHz
+B. -120 dBm/1 MHz
+C. -150 dBm/1 MHz
+D. -130 dBm/100 kHz
+Answer with only the letter of the correct option.","B"
+"77977859b09e","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Note that error cases are not shown in the diagram as they normally do not cause a state change. Additionally, some successful requests may not cause a state change and are therefore not shown in the diagram.
+```
+stateDiagram-v2
+state ""(Not Provisioned, Not Applicable, Not Active, Not Induced)"" as state1
+state ""(Provisioned, Not Applicable, Active and Operative, Not Induced)"" as state2
+state1 --> state2 : Provision
+state2 --> state1 : Withdrawal
+```
+State transition model diagram for Explicit Call Transfer service. It shows two states: (Not Provisioned, Not Applicable, Not Active, Not Induced) and (Provisioned, Not Applicable, Active and Operative, Not Induced). A transition arrow labeled 'Provision' goes from the first state to the second. A transition arrow labeled 'Withdrawal' goes from the second state back to the first.
+Figure 10: State transition model
+## 4.6 Transfer of information from the HLR to the VLR
+
+[2] <b><u>Provisioning State</u></b> | <b><u>Registration State</u></b> | <b><u>Activation State</u></b> | <b><u>HLR Induction State</u></b>
+(Not Provisioned, | Not Applicable, | Not Active, | Not Induced)
+(Provisioned, | Not Applicable, | Active and Operative, | Not Induced)
+
+Statement: The state transition labeled “Withdrawal” moves the Explicit Call Transfer service from the “(Provisioned, Not Applicable, Active and Operative, Not Induced)” state back to the “(Not Provisioned, Not Applicable, Not Active, Not Induced)” state. (according to 3GPP Rel-19, TS 23.091 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"78fba787a308","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] **Figure 11.3-1: The State before and after byte substitution, the S-box is applied per entry (though only one application is shown)**
+## 11.4 The shift row transformation
+The shift row transformation shifts the last three rows of the *State* cyclically to the left, with each shifted row being shifted by a different offset. Specifically, row 0 is not shifted, row 1 is shifted by 1 byte, row 2 by 3 bytes and row 3 by 4 bytes.
+EXAMPLE: Bytes $a_{2,7}$ and $a_{3,3}$ in the current *State* are shifted to bytes in position $(2,4)$ and $(3,7)$ in the new *State*.
+Diagram showing the shift row transformation. On the left is a 4x8 grid of 'a' values. A blue arrow points to the right. On the right is the transformed 4x8 grid. Row 0 is unchanged. Row 1 is shifted left by 1. Row 2 is shifted left by 3. Row 3 is shifted left by 4. This illustrates the cyclic shift of rows.
+**Figure 11.4: The State before and after shift row**
+
+[2] 2 Internal structure
+Rijndael-256 consists of the following operations (in stated order):
+- An initial *Round Key* addition.
+- 13 rounds, numbered 1-13, each consisting of:
+- A byte substitution transformation.
+- A shift row transformation.
+- A mix column transformation.
+- A *Round Key* addition.
+- A final round (round 14) consisting of:
+- A byte substitution transformation.
+- A shift row transformation.
+- A *Round Key* addition.
+The component transformations and the relationship between the *Round Keys* and the PRF key **K** are specified in the following subclauses.
+In the following, when describing an operation on the *State* $\{ a_{i,j} \mid 0 \leq i \leq 3, 0 \leq j \leq 7 \}$ denotes the *State* before the operation and $\{ b_{i,j} \mid 0 \leq i \leq 3, 0 \leq j \leq 7 \}$ denotes the resulting *State* after the operation.
+## 11.3 The byte substitution transformation
+
+Statement: In the shift row transformation, row 2 is shifted left by 3 bytes. (according to 3GPP Rel-19, TS 35.235 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"7fec043a12b0","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The table 2 gives a relation between the AIUR, channel coding and number of substreams. As an example from table 2 : The wanted AIUR is 28,8 kbit/s, the number of substreams needed to support this rate is 2. Each individual substream shall be rate adapted as in the single slot case.
+**Table 2 Relationship between AIUR, channel coding and number of channels.**
+
+[2] The table 1 gives a relation between the AIUR, channel coding and number of substreams. As an example from table 1: The wanted AIUR is 28,8 kbit/s, the number of substreams needed to support this rate is 3. Each individual substream shall be rate adapted as in the single slot case.
+**Table 1: Relationship between AIUR, channel coding and number of channels**
+
+Question: According to Table 2, how many substreams are required to support an AIUR of 28,8 kbit/s in transparent mode? (according to 3GPP Rel-19, TS 48.020 v19.0.0)
+Options:
+A. 4
+B. 3
+C. 2
+Answer with only the letter of the correct option.","C"
+"83f52794c318","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The CBC may be connected to several BSCs/RNCs/MMEs/PWS-IWFs. The CBC may be connected to several CBEs. The CBC shall be responsible for the management of CBS messages including:
+- initiating broadcast by sending fixed length CBS messages to a BSC/RNC/eNodeB/NG-RAN node for each language provided by the cell, and where necessary padding the pages to a length of 82 octets (see 3GPP TS 23.038 [3]);
+
+[2] ### 9.3.19 CBS-Message-Information-Page n
+This parameter is of a fixed length of 82 octets and carries up to and including 82 octets of user information. Where the user information is less than 82 octets, the remaining octets must be filled with padding (see 3GPP TS 23.038 [3]).
+The content of a CBS-Message-Information-Page is passed transparently from the CBC to the MS/UE.
+
+Question: According to the specification, to what fixed length does the CBC pad CBS pages when initiating broadcast? (according to 3GPP Rel-19, TS 23.041 v19.0.0)
+Options:
+A. 82 octets
+B. 84 octets
+C. 86 octets
+D. 80 octets
+Answer with only the letter of the correct option.","A"
+"86b85107acfa","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] A.3.2 defines the NRM-specific XML schema `inventoryNrm.xsd` for the Inventory Management NRM IRP IS alternative 1 defined in 3GPP TS 28.632 [1].
+### A.3.2 XML schema ""inventoryNrm.xsd""
+The following XML schema `inventoryNrm.xsd` is the NRM-specific schema for the Inventory Management NRM IRP IS alternative 1 defined in 3GPP TS 28.632 [1].
+
+[2] </schema>
+```
+### A.3.3 XML schema ""inventoryNrmAlt2.xsd""
+The following XML schema inventoryNrmAlt2.xsd is the NRM-specific schema for the Inventory Management NRM IRP IS alternative 2 defined in 3GPP TS 28.632 [1].
+```
+
+Question: According to the specification excerpt, the XML schema **inventoryNrm.xsd** is defined for which alternative and referenced in which 3GPP TS? (according to 3GPP Rel-19, TS 28.633 v19.0.0)
+Options:
+A. Alternative 1, defined in 3GPP TS 28.633
+B. Alternative 2, defined in 3GPP TS 28.632
+C. Alternative 1, defined in 3GPP TS 28.632
+D. Alternative 2, defined in 3GPP TS 32.616
+Answer with only the letter of the correct option.","C"
+"8e087f12fc0c","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Figure 6.11-1: Sv Flags
+The following bits within Octet 5 indicate:
+- Bit 1 – EmInd (Emergency Indicator): This flag is used to indicate the IMS emergency session.
+- Bit 2 – ICS (IMS Centralized Service): This flag is used to request ICS support.
+- Bit 3 – STI (Session Transfer Indicator): This flag is used to indicate IMS session transfer has been invoked.
+- Bit 4 – VHO (vSRVCC flag): This flag is used to indicate that the vSRVCC HO is requested by the MME.
+## 6.12 Service Area Identifier
+
+[2] IMSI | C | This IE shall be included in the message except for the cases:<br>- The UE is emergency attached and it is UICClass<br>- The UE is emergency attached and the IMSI is not authenticated | IMSI | 0
+ME Identity (MEI) | C | This IE shall be included in the message for all types of emergency calls by the MME and the SGSN. | MEI | 0
+ | CO | This IE shall be included for all SRVCC calls if available in the MME or SGSN (NOTE 2). |  | 
+Sv Flags | C | This IE shall be included if any one of the applicable flags is set to 1.<br>The following flags are applicable:<br>- EmInd: this flag shall be sent if this session is for an emergency call.<br>- ICS: this flag shall be sent to request IMS Centralized Service support.<br>- VHO: this flag shall be sent if the MME requests the vSRVCC HO. | Sv Flags | 0
+
+Statement: Bit 2, labeled ICS (IMS Centralized Service), is used to request IMS Centralized Service support. (according to 3GPP Rel-19, TS 29.280 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"8e161b9b75ba","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  |  | 
+Field 3 |  |  |  |  |  | Field 4 |  | 2 | Octet 2 | 
+Field 4 continue |  |  |  | Spare |  |  |  |  | Octet 3 | 
+
+[2] 1 PDU Type
+**Description:** The PDU type indicates the structure of the SYNC frame. The field takes the value of the PDU Type it identifies: i.e. ""0"" for PDU Type 0. The PDU type is in bit 4 to bit 7 in the first octet of the frame.
+**Field length:** 4 bits
+#### 5.5.3.2 Timestamp
+**Field length:** 2 octets
+
+Question: What is the field length of the PDU Type field in a SYNC frame? (according to 3GPP Rel-19, TS 25.446 v19.0.0)
+Options:
+A. 3 bits
+B. 1 octet
+C. 4 bits
+D. 5 bits
+Answer with only the letter of the correct option.","C"
+"913c26fa0f5f","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] #### 5.2.1.1 Relationship of Presence User Agent with IMS entities
+When the Presence User Agent is located in an IMS UE the Pep reference point is implemented using the Gm, Mw and ISC reference points as defined in TS 23.002 [18].
+- The Gm, Mw, and ISC reference points allow a presentity's presence information to be supplied to the Presence Server. These reference points also allow for the Presence User Agent to obtain information on watcher subscriptions to the Presentities Presence Information.
+
+[2] Diagram of Presence User Agent in IMS architecture showing the interaction between P-CSCF, UE based PUA, Network based PUA, and UE with the Presence Server.
+Figure 5.2.1-3: Presence User Agent in IMS architecture
+
+Question: Which reference points are used to implement the Pep reference point when the Presence User Agent is located in an IMS UE? (according to 3GPP Rel-19, TS 23.141 v19.0.0)
+Options:
+A. Gm, Rx and Ut
+B. Mw, S1 and RAN
+C. Ut, Gm, S6a
+D. Gm, Mw and ISC
+Answer with only the letter of the correct option.","D"
+"967a0fc4c8d3","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 1920 - 1980 MHz | -43 dBm (*) | 3.84 MHz | 
+2110 - 2170 MHz | -52 dBm | 1 MHz | 
+2500 - 2570 MHz | -43 dBm(**) | 3.84 MHz | 
+2620 - 2690 MHz | -52 dBm | 1 MHz | 
+NOTE* For LCR TDD repeater which use carrier frequencies within the band 1900 - 1920 MHz or 1880-1920MHz, the requirement shall be measured RRC filtered mean power with the lowest centre frequency of measurement at 1922.6 MHz or 6.6 MHz above the highest TDD carrier used, whichever is higher. |  |  | 
+NOTE ** For LCR TDD repeater which use carrier frequencies within the band 2570 - 2620 MHz, the requirement shall be measured RRC filtered mean power with the highest centre frequency of measurement at 2567.5 MHz or 6.6 MHz below the lowest TDD carrier used, whichever is lower. |  |  | 
+
+[2] 1920 - 1980 MHz | -80 dBm (*) | 3.84 MHz
+2110 - 2170 MHz | -52 dBm | 1 MHz
+2500 - 2570 MHz | - 80 dBm(**) | 3.84 MHz
+2620 - 2690 MHz | -52 dBm | 1 MHz
+NOTE * For LCR TDD repeater which use carrier frequencies within the band 1900 - 1920 MHz or 1880-1920MHz, the requirement shall be measured RRC filtered mean power with the lowest centre frequency of measurement at 1922.6 MHz or 6.6 MHz above the highest TDD carrier used, whichever is higher. |  | 
+NOTE ** For LCR TDD repeater which use carrier frequencies within the band 2570 - 2620 MHz, the requirement shall be measured RRC filtered mean power with the highest centre frequency of measurement at 2567.5 MHz or 6.6MHz below the lowest TDD carrier used, whichever is lower. |  | 
+
+Statement: The maximum spurious emission level for the 2500 – 2570 MHz band of an LCR TDD repeater is –43 dBm measured with a 3.84 MHz bandwidth. (according to 3GPP Rel-19, TS 25.153 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"9c9c86473198","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] <b>Index</b> | <b>Buffer Size (BS) value [bytes]</b> | <b>Index</b> | <b>Buffer Size (BS) value [bytes]</b>
+0 | BS = 0 | 32 | 1132 < BS <= 1326
+1 | 0 < BS <= 10 | 33 | 1326 < BS <= 1552
+
+[2] Index | Buffer Size (BS) value [bytes] | Index | Buffer Size (BS) value [bytes]
+0 | BS = 0 | 32 | 4940 < BS <= 6074
+1 | 0 < BS <= 10 | 33 | 6074 < BS <= 7469
+2 | 10 < BS <= 13 | 34 | 7469 < BS <= 9185
+
+Question: Which index in the extended buffer size table corresponds to a Buffer Size (BS) range that includes 1500 bytes? (according to 3GPP Rel-19, TS 36.321 v19.2.0)
+Options:
+A. Index 33
+B. Index 31
+C. Index 34
+D. Index 35
+E. Index 32
+Answer with only the letter of the correct option.","A"
+"9d8bdf3b0190","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] mBMSRABRelease RANAP-ELEMENTARY-PROCEDURE ::= {
+INITIATING MESSAGE MBMSRABReleaseRequest
+SUCCESSFUL OUTCOME MBMSRABRelease
+UNSUCCESSFUL OUTCOME MBMSRABReleaseFailure
+PROCEDURE CODE id-mBMSRABRelease
+CRITICALITY reject
+}
+enhancedRelocationComplete RANAP-ELEMENTARY-PROCEDURE ::= {
+INITIATING MESSAGE EnhancedRelocationCompleteRequest
+SUCCESSFUL OUTCOME EnhancedRelocationCompleteResponse
+UNSUCCESSFUL OUTCOME EnhancedRelocationCompleteFailure
+PROCEDURE CODE id-enhancedRelocationComplete
+CRITICALITY reject
+}
+enhancedRelocationCompleteConfirm RANAP-ELEMENTARY-PROCEDURE ::= {
+INITIATING MESSAGE EnhancedRelocationCompleteConfirm
+PROCEDURE CODE id-enhancedRelocationCompleteConfirm
+CRITICALITY ignore
+}
+rRANAP-enhancedRelocation RANAP-ELEMENTARY-PROCEDURE ::= {
+```
+
+[2] }
+InitiatingMessage ::= SEQUENCE {
+procedureCode RANAP-ELEMENTARY-PROCEDURE.&procedureCode ({RANAP-ELEMENTARY-PROCEDURES}),
+```
+```
+PROCEDURE CODE id-CN-InvokeTrace
+CRITICALITY ignore
+}
+cN-DeactivateTrace RANAP-ELEMENTARY-PROCEDURE ::= {
+INITIATING MESSAGE CN-DeactivateTrace
+PROCEDURE CODE id-CN-DeactivateTrace
+CRITICALITY ignore
+}
+locationReportingControl RANAP-ELEMENTARY-PROCEDURE ::= {
+INITIATING MESSAGE LocationReportingControl
+PROCEDURE CODE id-LocationReportingControl
+CRITICALITY ignore
+}
+locationReport RANAP-ELEMENTARY-PROCEDURE ::= {
+INITIATING MESSAGE LocationReport
+PROCEDURE CODE id-LocationReport
+CRITICALITY ignore
+}
+initialUE-Message RANAP-ELEMENTARY-PROCEDURE ::= {
+INITIATING MESSAGE InitialUE-Message
+PROCEDURE CODE id-InitialUE-Message
+CRITICALITY ignore
+}
+directTransfer RANAP-ELEMENTARY-PROCEDURE ::= {
+INITIATING MESSAGE DirectTransfer
+PROCEDURE CODE id-DirectTransfer
+CRITICALITY ignore
+}
+
+Statement: The RANAP‑ELEMENTARY‑PROCEDURE **mBMSRABRelease** specifies a CRITICALITY of **ignore**. (according to 3GPP Rel-19, TS 25.413 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"9e1656e5b3dd","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The RS485 transmitter shall be set to drive the bus before the first start bit is sent and held active until the last stop bit is sent. The RS485 transmitter shall stop driving the bus within 20 bit-times after the last stop bit is sent.
+If an antenna modem is used ISB shall be implemented by the antenna modem.
+## 4.3 Modem option
+
+[2] 1: Duty cycles of the bit stream and OOK modulated subcarrier**
+For an input bit stream with a duty ratio of 50 %, the cascaded modulator and demodulator shall provide an output bit stream with a duty ratio within the limits 40 % - 60 %, measured in each case at 0.5 times peak amplitude (see figure 4.3.6.1).
+### 4.3.7 Operating bands
+**Table 4.3.7.1: Void**
+
+Question: Within how many bit-times must the RS485 transmitter stop driving the bus after the last stop bit is sent? (according to 3GPP Rel-19, TS 37.461 v19.0.0)
+Options:
+A. 15 bit-times
+B. 10 bit-times
+C. 30 bit-times
+D. 20 bit-times
+E. 25 bit-times
+Answer with only the letter of the correct option.","D"
+"9e6cea4d28de","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 200 | $P_{\text{REFSENS}} + x$ dB | -38 | $\pm 7.5$ | 5 MHz DFT-s-OFDM NR signal<br>15 kHz SCS, 25 RBs
+3520 | $P_{\text{REFSENS}} + x$ dB | -38 | $\pm 7.5$ | 5 MHz DFT-s-OFDM NR signal<br>15 kHz SCS, 25 RBs
+
+[2] $BW_{\text{Config}}$ | Transmission bandwidth configuration, expressed in MHz, where $BW_{\text{Config}} = N_{\text{RB}} \times \text{SCS} \times 12 \text{ kHz}$
+$\Delta f_{\text{max}}$ | $f_{\text{offsetmax}}$ minus half of the bandwidth of the measuring filter
+$\Delta F_{\text{Global}}$ | Global frequency raster granularity
+
+Question: How is the transmission bandwidth configuration (BW_Config) defined in the specification? (according to 3GPP Rel-19, TS 38.195 v19.0.0)
+Options:
+A. BW_Config = N_RB + SCS + 12 kHz
+B. BW_Config = N_RB × SCS × 12 kHz
+C. BW_Config = N_RB × 12 kHz × SCS
+D. BW_Config = N_RB × SCS × 15 kHz
+Answer with only the letter of the correct option.","B"
+"a1032cecf3e1","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] <Replace/>
+</AccessType>
+<DFFormat>
+<chr/>
+</DFFormat>
+<Occurrence>
+<One/>
+</Occurrence>
+<Scope>
+<Permanent/>
+</Scope>
+<DFTitle>The SNPN identifier.</DFTitle>
+<DFType>
+<MIME>text/plain</MIME>
+</DFType>
+</DFProperties>
+</Node>
+<Node>
+<NodeName>3GPP_PS_data_off</NodeName>
+<DFProperties>
+<AccessType>
+<Get/>
+<Replace/>
+</AccessType>
+<DFFormat>
+<node/>
+</DFFormat>
+<Occurrence>
+<ZeroOrOne/>
+</Occurrence>
+<Scope>
+<Dynamic/>
+</Scope>
+<DFTitle>Configuration parameters for 3GPP PS data off.</DFTitle>
+<DFType>
+```
+
+[2] ```
+<AccessType>
+<Get/>
+<Replace/>
+</AccessType>
+<DFFormat>
+<node/>
+</DFFormat>
+<Occurrence>
+<ZeroOrOne/>
+</Occurrence>
+<Scope>
+<Permanent/>
+</Scope>
+<DFTitle>SNPN configuration parameters</DFTitle>
+<DFType>
+<DDFName/>
+</DFType>
+</DFProperties>
+<Node>
+<NodeName/>
+<DFProperties>
+<AccessType>
+<Get/>
+</AccessType>
+<DFFormat>
+<node/>
+</DFFormat>
+<Occurrence>
+<OneOrMore/>
+</Occurrence>
+<Scope>
+<Dynamic/>
+</Scope>
+<DFTitle>Configuration parameters for an SNPN.</DFTitle>
+<DFType>
+<DDFName/>
+</DFType>
+</DFProperties>
+<Node>
+<NodeName>SNPN_identifier</NodeName>
+<DFProperties>
+<AccessType>
+<Get/>
+
+Statement: The 3GPP_PS_data_off configuration parameter is defined with a permanent scope. (according to 3GPP Rel-19, TS 24.391 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"a20b56c1fe70","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] ## J.2.4 Field coding
+### J.2.4.0 Introduction
+### J.2.4.1 Direction
+The direction field shall be coded as follows:
+**Table J.2.7: Direction coding**
+Indication | Value
+Mono mode (combined signal) (historic) | 0
+CC from target | 1
+CC to target | 2
+### J.2.4.2 Coding of the Calling Party Number
+
+[2] J.2.3 | Subaddress coding..... | 269
+J.2.3.0 | General..... | 269
+J.2.3.1 | BCD Values..... | 269
+J.2.3.2 | Field order and layout..... | 269
+J.2.4 | Field coding..... | 272
+J.2.4.0 | Introduction..... | 272
+J.2.4.1 | Direction..... | 273
+
+Question: According to Table J.2.7, which numeric value corresponds to the direction indication “CC to target”? (according to 3GPP Rel-19, TS 33.108 v19.0.0)
+Options:
+A. 1
+B. 4
+C. 0
+D. 3
+E. 2
+Answer with only the letter of the correct option.","E"
+"a211089bbc2b","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] NOTE 1: For splitting the session into two parts, the CSI AS will later initiate two INVITE requests: one in step 5 for the MSRP component and another in step 7 for the voice component. The sequence of these INVITE requests is implementation specific (although this example shows first the INVITE for the voice component).
+NOTE 2: The two sessions (for the voice and session containing MSRP stream) are presented to the user as a single composite session.
+
+[2] The CSI AS (acting as a B2B UA) initiates an INVITE request for the session containing the MRSP stream to the terminating CUA#2 with the Request URI set to the SIP URI received in the initial INVITE request received at step 3. See example in Table B.8.2-4
+**Table B.8.2-4: INVITE request (CSI AS as B2BUA to S-CSCF#2 for IMS session)**
+```
+
+Question: In the sequence diagram for UE capability exchange after a CS call is established, at which step is the OPTIONS request sent from the S‑SCF to the I‑SCF? (according to 3GPP Rel-19, TS 24.279 v19.0.0)
+Options:
+A. Step (6)
+B. Step (5)
+C. Step (3)
+D. Step (4)
+E. Step (2)
+Answer with only the letter of the correct option.","A"
+"a234a85f3927","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The diagram illustrates a network architecture for application servers. At the top left, an HSS (Home Subscriber Server) is connected to S-CSCF 1 via a 'Cx' interface. A 'Sh' interface connects the HSS to a central cloud representing the IP network. S-CSCF 1, S-CSCF 2, and S-CSCF 3 are stacked vertically and connected by 'ISC' (Inter-S-CSCF) interfaces. S-CSCF 1 is connected to SIP AS 1, which is connected to the central cloud. S-CSCF 2 is connected to SIP AS 2, which is also connected to the central cloud. S-CSCF 3 is connected to SIP AS 3 via an 'ISC' interface, and SIP AS 3 is connected to the central cloud. To the right of the cloud, there are three additional application servers: 'Other AS 4', 'Other AS 5', and 'Other AS 6', all connected to the cloud.
+Diagram showing a hierarchy of S-CSCFs and SIP ASes connected via ISC interfaces, with an HSS connected via Cx and Sh interfaces.
+
+[2] Figure A.1: Example hierarchical architecture for Application Servers. The diagram shows a hierarchical network architecture. At the top is the HSS (Home Subscriber Server). Below it are three S-CSCFs (S-CSCF 1, S-CSCF 2, S-CSCF 3) connected vertically. The HSS is connected to S-CSCF 1 via a Cx interface. S-CSCF 1 is connected to S-CSCF 2 via an ISC interface. S-CSCF 2 is connected to S-CSCF 3 via an ISC interface. S-CSCF 1 is also connected to SIP AS 1 via an ISC interface. S-CSCF 2 is connected to SIP AS 1 and SIP AS 2 via ISC interfaces. S-CSCF 3 is connected to SIP AS 2 via an ISC interface. SIP AS 1 and SIP AS 2 are connected to a central cloud representing the IP network. The HSS is also connected to the cloud via an Sh interface. The cloud is connected to three external Application Servers: Other AS 4, Other AS 5, and Other AS 6.
+
+Statement: S‑CSCF 2 is connected to SIP AS 2, and SIP AS 2 is also connected to the central cloud. (according to 3GPP Rel-19, TS 23.218 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"a52be9b00668","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Step 4 (M) | When the specified service type is started in the UE, the UE checks whether the streaming source is consistent with any of the streaming sources set by the request, and if yes, the UE collects relevant QoE information and send to the network. | 
+Ends when | The network request session expires. | 
+Traceability | <b>REQ-EUSPC-CON-2, REQ-EUSPC-CON-3 and REQ-EUSPC-CON-5.</b> | 
+
+[2] Goal | Allow the operator to change an ongoing QoE information collection job. | 
+Assumptions | - | 
+Step 1 (M) | The management system receives a request from the operator to terminate the ongoing QoE information collection job. | 
+Step 2 (M) | For all connections where the UE has been requested to start the QoE job, the mobile network transfer the termination request to the UE, which terminates the specified QoE collection information job. | 
+
+Question: During the QoE information collection procedure, at which step does the UE verify that the streaming source matches the request before collecting QoE data? (according to 3GPP Rel-19, TS 28.404 v19.0.0)
+Options:
+A. Step 3 (M)
+B. Step 2 (M)
+C. Step 4 (M)
+Answer with only the letter of the correct option.","C"
+"a5870ae5a5ef","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] # 3 Definitions and abbreviations
+## 3.1 Definitions
+**Push function:** the function in the PLMN that receives the Push Data from the Push initiator. The push function is responsible for delivering the push data to the Push recipient.
+**Push initiator:** the entity that originates push data and submits it to the push function for delivery to a Push recipient. A Push initiator may be e.g. an application providing value added services.
+
+[2] **Push recipient:** the entity that receives the push data from the Push function and processes or uses it. This may include the UE with which the PLMN communicates with, the user agent with the application level address, and the device, machine or person which uses the push data. A Push recipient is controlled by an individual user .
+
+Question: Which entity is described as being responsible for delivering the push data to the push recipient? (according to 3GPP Rel-19, TS 22.174 v19.0.0)
+Options:
+A. Push initiator
+B. Push function
+C. Push Data entity
+D. PLMN (Public)
+Answer with only the letter of the correct option.","B"
+"a910c6c74e0c","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Figure 8.10.2.2-1 illustrates the procedure for the consumer to request A-ADRF for data or analytics storage.
+1. ADAE server or A-DCCF has data or analytics need to store to A-ADRF.
+Note right of A-ADRF: 2. A-ADRF determines storage approach
+Consumer->>A-ADRF: 1. Data storage request
+A-ADRF->>A-ADRF: 2. A-ADRF determines storage approach
+
+[2] ```
+**Figure 8.10.2.1-1: Support for data storage to A-ADRF**
+
+Question: Which entity determines the storage approach during the data storage subscription process illustrated in Figure 8.10.2.1‑1? (according to 3GPP Rel-19, TS 23.436 v19.3.0)
+Options:
+A. DataProd
+B. ADAEsv
+C. A‑DCCF
+D. A‑ADRF
+E. Consumer
+Answer with only the letter of the correct option.","D"
+"a9181a3ed76b","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 1 12 V DC powered equipment
+- pulse 3a and 3b, level II ( $\pm 50$ V), with the test time reduced to 5 minutes for each;
+Supply voltage $V_A = 13,5 \pm 0,5$ V DC
+- pulse 4, level II, 5 pulses, with the characteristics as follows:
+Supply voltage $V_B = 12,0 \pm 0,2$ V DC
+
+[2] - pulse 1, level II ( $-50$ V), $t_1 = 2,5$ s, 10 pulses; Supply voltage $V_A = 13,5 \pm 0,5$ V DC;
+- pulse 2, level II ( $+50$ V), $t_1 = 2,5$ s, 10 pulses. Supply voltage $V_A = 13,5 \pm 0,5$ V DC.
+
+Question: What is the specified supply voltage V_B for the pulse 4 test of 12 V DC powered equipment? (according to 3GPP Rel-19, TS 36.124 v19.0.0)
+Options:
+A. 12,0 ± 0,2 V DC
+B. 12,5 ± 0,3 V DC
+C. 13,0 ± 0,5 V DC
+Answer with only the letter of the correct option.","A"
+"aab743c90550","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] IS Operation parameter | SS Method parameter | Qualifier
+plannedData | RPTAIRPData:plannedDataOut | M
+status | RPTAIRPData:status | M
+Here is the XML schema fragment of the getPlannedData response:
+```
+<element name=""getPlannedDataResponse"">
+<complexType>
+<sequence>
+<element name=""plannedDataOut"" type=""xrpo:plannedDataOutType""/>
+<element name=""status"" type=""xrpo:operationStatusType""/>
+</sequence>
+</complexType>
+</element>
+```
+
+[2] IS Operation parameter | SS Method parameter | Qualifier
+scope | Request-URI in the Request-Line (Request message) | M
+plannedData | message-body (Response message): siteList | M
+status | Status-Line (Response message) | M
+### C.3 Solution Set definitions
+#### C.3.1 XML Schema ""rptaIRPHTTP.xsd""
+```
+<?xml version=""1.1"" encoding=""UTF-8""?>
+
+Statement: In the XML schema **rptaIRPHTTP.xsd**, the element **getPlannedDataResponse** includes a child element named **plannedDataOut**. (according to 3GPP Rel-19, TS 28.669 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"b0b86a873ce1","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] <xs:element name=""anonymous"" type=""ss:empty-element-type""/>
+<xs:element name=""presence-status"" type=""ss:presence-status-activity-type""/>
+<xs:element name=""media"" type=""ss:media-type""/>
+<xs:element name=""busy"" type=""ss:empty-element-type""/>
+<xs:element name=""no-answer"" type=""ss:empty-element-type""/>
+<xs:element name=""not-reachable"" type=""ss:empty-element-type""/>
+
+[2] <xs:element name=""roaming"" type=""ss:empty-element-type""/>
+<xs:element name=""international"" type=""ss:empty-element-type""/>
+<xs:element name=""international-exHC"" type=""ss:empty-element-type""/>
+<xs:element name=""request-name"" type=""ss:request-name-type""/>
+
+Question: Which element defined in the XML schema template is associated with a type that restricts its value to uppercase alphabetic characters only? (according to 3GPP Rel-19, TS 24.623 v19.0.0)
+Options:
+A. not-reachable
+B. presence-status
+C. no-answer
+D. international
+E. request-name
+Answer with only the letter of the correct option.","E"
+"b4da946df3ce","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] # --- 1 Scope
+When 64 kbit/s traffic channels are used on the Abis interface, the speech shall be coded according to CCITT Recommendation G.711 and the data rate adaptation shall be as specified in 3GPP TS 44.021 and 3GPP TS 48.020.
+In the case where 16 kbit/s traffic channels are used for full rate speech, enhanced full rate speech, Adaptive Multi-Rate speech, Adaptive Multi-Rate Wideband speech or full rate data service, then the present document shall apply for frame structure and for control of remote transcoders and additional rate adaptors.
+For Adaptive Multi-Rate speech the present document specifies the 16 kBit/s submultiplexing, both for the full and the half rate traffic channels (TCH/AFS, TCH/AHS, TCH/WFS and O-TCH/WHS). The specification for 8 kBit/s submultiplexing is given in 3GPP TS 48.061, both for the full and the half rate traffic channels (TCH/AFS and TCH/AHS).
+
+[2] Additionally, the present document specifies the 32 kBit/s submultiplexing for Adaptive Multi-Rate Wideband speech. However it reuses the frame structure of the 16 kBit/s submultiplexing for Adaptive Multi-Rate speech.
+The use and general aspects of the Abis interface are given in 3GPP TS 48.051.
+NOTE: The present document should be considered together with the 3GPP TS 06 series of specifications, 3GPP TS 44.021 (Rate Adaptation on the MS-BSS Interface) and 3GPP TS 48.020 (Rate Adaptation on the BS/MSC Interface).
+# --- 2 References
+The following documents contain provisions which, through reference in this text, constitute provisions of the present document.
+- References are either specific (identified by date of publication, edition number, version number, etc.) or non-specific.
+- For a specific reference, subsequent revisions do not apply.
+
+Statement: The present document specifies the 8 kBit/s submultiplexing for Adaptive Multi-Rate Wideband speech. (according to 3GPP Rel-19, TS 48.060 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"bb0d6b53a5da","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] When the XCAP server responds with an HTTP 409 (Conflict) response where the XUI in the received request is not a SIP URI, the XCAP server shall include an <incorrect-xui-format> element in the HTTP 409 (Conflict) response.
+If the XCAP server receives a request for
+- a password check;
+and the user has the subscription option ""control of supplementary service"" set to ""by the service provider"", the XCAP server shall reject the request with an HTTP 403 (Forbidden) response.
+
+[2] If the username identified by the XUI in the HTTP PUT, HTTP GET or HTTP DELETE request, is not allowed to manipulate settings via XCAP, then the XCAP server shall respond with a HTTP 403 (Forbidden) response.
+NOTE: If the UE is not configured for supplementary service management as specified in 3GPP TS 24.167 [19], it is expected that operators do not configure their XCAP servers to return the HTTP 403 error response code for any other reason than specified above.
+
+Question: Which HTTP status code does the XCAP server return when a password is missing or incorrect in the request? (according to 3GPP Rel-19, TS 24.623 v19.0.0)
+Options:
+A. 409 Conflict
+B. 403 Forbidden
+C. 401 Unauthorized
+D. 400 Bad Request
+Answer with only the letter of the correct option.","B"
+"bd86a951800f","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] #### **Override category within a PLMN**
+Override category within an ISDN/PLMN. Depending on national regulations, some networks may define categories of subscribers that have the ability to override the presentation restriction (COLR, clause4) and have the connected line identity presented (e.g., the police). The ability to have such an override category is a national option.
+##### **Override category between a PLMN and a network providing connected line identification restriction.**
+The override category is only applicable within the HPLMN country.
+
+[2] #### **Override category between a PLMN and a network providing calling line identification restriction**
+The override category is only applicable within the HPLMN country.
+### 1.3.2 Withdrawal
+The CLIP Supplementary Service shall be withdrawn at the customer's request or for administrative reasons.
+### 1.3.5 Activation
+The CLIP Supplementary Service is activated as a result of provision.
+### 1.3.6 Deactivation
+The CLIP Supplementary Service is deactivated as a result of withdrawal.
+
+Question: According to the specification, the override category between a PLMN and a network providing connected line identification restriction is applicable under which condition? (according to 3GPP Rel-19, TS 22.081 v19.0.0)
+Options:
+A. Only for calls in the visited PLMN.
+B. Only for calls between any PLMNs worldwide.
+C. Only for calls using ISDN networks.
+D. Only for calls within the HPLMN country.
+Answer with only the letter of the correct option.","D"
+"bfaa7663f898","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] ## Annex B (normative): Downlink physical channels
+### B.1 General
+This annex specifies the downlink physical channels that are needed for setting a connection and channels that are needed during a connection.
+### B.2 Set-up
+Table B.2-1 and B.2-2 describes the downlink Physical Channels that are required for connection set up.
+**Table B.2-1: Downlink Physical Channels required
+for connection set-up (Cat-M1)**
+Physical Channel
+PBCH
+SSS
+PSS
+MPDCCH
+PDSCH
+
+[2] <b>Parameter</b> | <b>Unit</b> | <b>Value</b>
+Number of HARQ processes | Processes | None
+Subcarrier spacing | kHz | 15 kHz
+Allocated subframes per Radio Frame |  | 10 subframes
+Number of OFDM symbols for PDCCH |  | 2
+Cyclic Prefix |  | Extended
+Downlink power allocation | $\rho_A$ | dB 0
+ | $\rho_B$ | dB 0 (Note 1)
+ | $\sigma$ | dB 0
+$N_{oc}$ at antenna port | dBm/15kHz | -98
+Note 1: $P_B = 0$ . |  | 
+
+Statement: For all three tests, the downlink power allocation parameter ρ_A is set to -3. (according to 3GPP Rel-19, TS 36.102 v19.3.0)
+Answer with only TRUE or FALSE.","FALSE"
+"c05141ddace9","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The diagram illustrates the VCS from a Proxy Function online charging architecture. It is divided into two service provider domains by a horizontal dashed line. Service Provider 2 contains the OCS. Service Provider 1 contains the Proxy Function, which is connected to the OCS via the Ro interface. Below the Proxy Function is the gsmSCF. The gsmSRF is connected to the gsmSCF. The gsmSRF is also connected to the GMSC. The gsmSCF is connected to the HLR via the G interface. The HLR is connected to the VLR via the D interface. The gsmSSF is connected to the gsmSCF. The gsmSSF is also connected to the GMSC and the MSC. The GMSC is connected to the MSC. The MSC is connected to the VLR via the B interface. A thick black line indicates a specific signalling path from the gsmSRF, through the gsmSSF, to the MSC.
+
+[2] Diagram of VCS from a Proxy Function online charging architecture showing Service Provider 2 (OCS), Service Provider 1 (Proxy Function, gsmSCF), gsmSRF, HLR, gsmSSF, GMSC, MSC, and VLR with various interfaces like Ro, G, D, and B.
+Figure 4.3.1: VCS from a Proxy Function online charging architecture
+The signalling between the CS domain elements and a voice Proxy Function is implemented by CAMEL techniques as described in TS 23.078 [207] and TS 29.078 [212], i.e. outside the scope of the 32 series of charging TSs. The interface between a voice Proxy Function and the OCS utilizes Diameter Ro for the voice call service online charging as specified in the present document and utilizes the Proxy Function for mapping between CAMEL and Diameter as specified in TS 32.293 [56].
+# 5 VCS charging principles and scenarios
+## 5.1 VCS charging principles
+The charging functions specified for VCS charging relate to:
+- mobile originating calls;
+- mobile terminating calls;
+- mobile forwarded calls.
+
+Statement: In the VCS online charging architecture, the Proxy Function is connected to the OCS via the G interface. (according to 3GPP Rel-19, TS 32.276 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"c4a40b85cbc1","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Information element | Status | Description
+ADAE server ID | M | The identifier of the ADAE server.
+Data Collection Event ID | M | The identifier of the data collection event.
+
+[2] Information element | Status | Description
+ADAE server ID | M | The identifier of the ADAE server.
+Data Collection Event ID | M | The identifier of the data collection event.
+
+Statement: The ADAE server ID information element is marked as mandatory (M) in the data collection subscription request table. (according to 3GPP Rel-19, TS 23.436 v19.3.0)
+Answer with only TRUE or FALSE.","TRUE"
+"c56fe2374050","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Figure 5.2.2.1.1: Information model for solution 2 - Relationships
+#### 5.2.2.2 Inheritance
+There is no inheritance defined.
+### 5.2.3 Class definitions
+#### 5.2.3.1 PEEMonitoredEntity
+##### 5.2.3.1.1 Definition
+This IOC represents the monitoring of a base station whose Power, Energy and Environmental (PEE) parameters are monitored. It can apply to a GERAN, UTRAN or E-UTRAN base station. It can apply to a base station with either a built-in sensor or an external sensor.
+##### 5.2.3.1.2 Attributes
+
+[2] 5.2.3.1.4 Notifications..... | 11
+5.2.3.1.5 State diagram..... | 11
+5.2.3.2 PEEMEDescription..... | 12
+5.2.3.2.1 Definition ..... | 12
+5.2.3.2.2 Attributes..... | 12
+5.2.3.2.3 Attribute constraints ..... | 12
+5.2.3.2.4 Notifications..... | 12
+5.2.3.2.5 State diagram..... | 12
+
+Statement: PEEMonitoredEntity is defined in section 5.2.3.2 of the specification. (according to 3GPP Rel-19, TS 28.305 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"c5d7151241a0","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] = Stored VLR No.?}; VLRNo -- Yes --> FlagMS1[Set Flag MS Purged for non-GPRS]; VLRNo -- No --> Ack{Purge MS Ack.}; FlagMS1 --> FlagTMSI1[Set Flag Freeze TMSI]; FlagTMSI1 --> SGSNNo{Received SGSN No.
+
+[2] ```
+Flowchart for Process Purge\_MS\_HLR. The process starts at 'Idle', receives a 'Purge MS' request, checks parameters (referencing TS 23.018), and then checks if the subscriber is known. If not known, it sets a negative response, reports an error, and returns a negative response. If known, it checks if the received VLR No. matches the stored one. If yes, it sets flags for non-GPRS purge and TMSI freeze, then checks if the received SGSN No. matches the stored one. If that also matches, it sets flags for GPRS purge and P-TMSI freeze, sends an acknowledgment, and returns to 'Idle'. If any check fails, it returns a negative response and 'Idle'.
+Figure 4.4.2.1 (Sheet 1 of 1): Procedure Purge\_MS\_HLR
+
+Statement: When the subscriber is known and the received VLR number equals the stored VLR number, the process sets the flag “MS Purged for non‑GPRS”. (according to 3GPP Rel-19, TS 23.012 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"c6f050e07911","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The source Layer-2 ID and destination Layer-2 ID used to send the Direct Communication Request message are determined as specified in clauses 5.8.2.1 and 5.8.2.4. The destination Layer-2 ID may be broadcast or unicast Layer-2 ID. When unicast Layer-2 ID is used, the Target User Info shall be included in the Direct Communication Request message.
+UE-1 sends the Direct Communication Request message via PC5 broadcast or unicast using the source Layer-2 ID and the destination Layer-2 ID.
+A default PC5 DRX configuration may be used for transmitting and receiving of this message (see TS 38.300 [12]).
+
+[2] 6. (Optional) When the security protection is enabled, the UE-to-UE Relays may establish security association as described in clause 6.4.3.10.2.
+7. A UE-to-UE Relay may know it is the last Relay in the path (e.g. according to the User Info ID of Relays in the received Direct Communication Request/Link Modification Request message). The UE-to-UE Relay sends a Direct Communication Request/Link Modification Request message to the target 5G ProSe Layer-3 End UE.
+The Destination Layer-2 ID is the unicast Layer-2 ID of target End UE or a broadcast Layer-2 ID. Unicast Layer-2 ID is used if the Layer-2 ID of the Target End UE is known to the UE-to-UE Relay.
+
+Statement: The Destination Layer‑2 ID in the Direct Communication Request message must always be a unicast Layer‑2 ID. (according to 3GPP Rel-19, TS 23.304 v19.3.0)
+Answer with only TRUE or FALSE.","FALSE"
+"c810e3184104","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Core Network (CN) subsystem (IMS) Management Object (MO).</DFTitle>
+<DFType>
+<DDFName>urn:oma:mo:ext-3gpp-ussi:1.0</DDFName>
+</DFType>
+</DFProperties>
+<Node>
+<NodeName>Name</NodeName>
+<DFProperties>
+<AccessType>
+<Get/>
+</AccessType>
+<DFFormat>
+<chr/>
+</DFFormat>
+<Occurrence>
+<ZeroOrOne/>
+</Occurrence>
+<Scope>
+<Dynamic/>
+</Scope>
+<DFTitle>The name for the USSI setting.</DFTitle>
+<DFType>
+<MIME>text/plain</MIME>
+</DFType>
+</DFProperties>
+</Node>
+<Node>
+<NodeName>USSD_using_CS_domain_only</NodeName>
+<DFProperties>
+<AccessType>
+<Get/>
+<Replace/>
+</AccessType>
+
+[2] # --- 1 Scope
+The present document defines the unstructured supplementary service data (USSD) using IP Multimedia (IM) Core Network (CN) subsystem (IMS) management object (MO). The MO is compatible with OMA device management protocol specifications, version 1.2 and upwards, and is defined using the OMA DM device description framework as described in the enabler release definition OMA-ERELD\_DM-V1\_2 [2].
+The USSD using IMS (USSI) MO consists of relevant configuration parameters that can be managed for the UE's USSI capabilities specified in 3GPP TS 24.390 [3].
+# --- 2 References
+The following documents contain provisions which, through reference in this text, constitute provisions of the present document.
+
+Statement: The **Name** node is defined with a **Permanent** scope in the USSI management object. (according to 3GPP Rel-19, TS 24.391 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"cb1431475866","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] # --- 9 Interaction with supplementary services
+The current section lists the supplementary services as specified in 3GPP TS 22.004 [4].
+## 9.1 Line Identification
+### 9.1.1 Calling Line Identity Presentation (CLIP)
+When CLIP is used in conjunction with a combinational service, it shall function as specified for CS voice and data calls.
+If the called party does not subscribe to CLIP or the CLI is not available, then the called party's UE may treat an incoming IMS session as an independent IMS session and the called party may establish an independent IMS session with the calling party.
+### 9.1.2 Calling Line Identity Restriction (CLIR)
+Existing CLIR rules apply, even if this results in the called party being unable to establish a combinational call.
+
+[2] If a calling party uses CLIR when establishing a CS call, either by subscription or per call basis, and the called party does not have CLIR override, then the called party's UE may treat an incoming IMS session as an independent IMS session and the called party may establish an independent IMS session with the calling party.
+If the CLI of the calling party is restricted as a result of CLIR, then the calling party's UE or the network shall ensure that the Public User Identity of the calling party is also restricted when establishing an outgoing IMS session associated with this CS call and when responding to an incoming IMS session associated with this CS call.
+### 9.1.3 Connected Line Identification Presentation (COLP)
+When COLP is used in conjunction with a combinational service, it shall function as specified for CS voice and data calls.
+
+Statement: If the called party does not subscribe to CLIP, the called party's UE must reject the incoming IMS session and cannot establish an independent IMS session. (according to 3GPP Rel-19, TS 22.279 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"cce97d1068c4","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] }
+resourceStatusReportingInitiation FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY reject
+}
+resourceStatusReporting FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY ignore
+}
+accessAndMobilityIndication FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY ignore
+referenceTimeInformationReportingControl FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY ignore
+referenceTimeInformationReport FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY ignore
+
+[2] broadcastTransportResourceRequest FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY reject
+dUCUAccessAndMobilityIndication FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY ignore
+sRSInformationReservationNotification FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY reject
+cUDUMobilityInitiation FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY ignore
+cLI-Indication FLAP-ELEMENTARY-PROCEDURE ::= {
+CRITICALITY ignore
+
+Question: What is the CRITICALITY setting for the **resourceStatusReporting** FLAP‑ELEMENTARY‑PROCEDURE? (according to 3GPP Rel-19, TS 38.473 v19.2.0)
+Options:
+A. defer
+B. discard
+C. ignore
+D. reject
+Answer with only the letter of the correct option.","C"
+"cee2740c6236","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] If an error must be set as a result of the check ""terminate"", the user error ""unknown subscriber"" shall be used. If version 3 or higher of the MAP protocol is in use, then the diagnostic ""NPDB mismatch"" may be used.
+### C.2.3 Procedure MNP\_SRF\_MATF\_Info\_Request
+
+[2] OPT1 -- yes --> SE_US[Set: error Unknown Subscriber]
+OPT1 -- no --> SRN1[Set: RN (+MSISDN)]
+OPT2 -- yes --> CHRN[Check HPLMN RN RANGE]
+CHRN --> RNIN[RN in HPLMN RN Ranges]
+RNIN --> OPT4{OPTION}
+OPT3 -- yes --> CHMS[Check HPLMN MSISDN RANGE]
+OM --> SMS[Set: MSISDN]
+SMS --> SRIack
+
+Question: If version 3 or higher of the MAP protocol is in use and an error must be set as a result of the check “terminate”, which diagnostic may be used? (according to 3GPP Rel-19, TS 23.066 v19.0.0)
+Options:
+A. Subscriber error
+B. HPLMN mismatch
+C. Routing error
+D. NPDB mismatch
+Answer with only the letter of the correct option.","D"
+"d0a8f29c049a","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 1 General
+The avatar timing information data recorded at the MF or at the RTP sender (UE) can be transmitted to another entity by enhancing the RTCP XR packets, which are specified in IETF RFC 3611 [16]. The RTCP XR report is identified by payload type (PT) equal to 207, which refers to an extended report block message. For transmission of timing information data using RTCP XR messages, the block type (BT) defined in RFC 3611 [16] can be extended with a value TBD.
+NOTE: The block type value for the QoE timing information RTCP XR message will be assigned by IANA and the specification will be updated with that block type value later.
+#### 9.2.2.2 Extended report block for avatar QoE timing information
+This extended report block type permits detailed reporting of avatar timing information recorded at the MF or UE. These reports can be used, for example, for calculating the QoE metrics such as the *posture to render to photon time delay* at the UE.
+
+[2] - **block type (BT)** [8 bits]: A QoE time information Report Block is identified by a constant value.
+- **block length** [16 bits]: The length of this report block, including the header, in 32-bit words minus one.
+- **resv** [3 bits]: This field is reserved for future definition. In the absence of such definition, the bits in this field shall be set to zero by the sender and shall be ignored by the receiver.
+- **t\_info** [4 bits]: This field bits represent the timestamps that are present in the RTCP XR report block. When T1 is present in the RTCP XR report, first bit (least significant bit) is set to 1. When the LSB is set to 0, T1 information shall not be present. When T3, T5 and T6 are present in the RTCP XR block data, bits 2, 3 and 4 are set to 1 respectively.
+
+Statement: The RTCP XR report is identified by payload type (PT) equal to 208. (according to 3GPP Rel-19, TS 26.264 v19.2.0)
+Answer with only TRUE or FALSE.","FALSE"
+"d4c140e4ab78","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 6.3.3.1 | Key issue #3.1: Charging information required ..... | 31
+6.3.3.2 | Key issue #3.2: Charging architecture and procedure ..... | 31
+6.3.4 | Possible solutions ..... | 32
+6.3.4.1 | Solution #3.1: CDR in MNO for SSP to perform wholesale to MNO ..... | 32
+6.3.4.1.1 | General description ..... | 32
+6.3.4.1.2 | Architecture description ..... | 32
+6.3.4.1.3 | Procedures description ..... | 32
+
+[2] 3 Key issues
+#### 6.3.3.1 Key issue #3.1: Charging information required
+This key issue is for investigating how to support the charging for satellite resource usage between SSP and MNO considering REQ-CH\_SAT\_PH3\_BH-01. This investigation covers the following:
+- identification of charging information required to support the satellite resource usage charging.
+#### 6.3.3.2 Key issue #3.2: Charging architecture and procedure
+This key issue is for investigating how to support the charging for satellite resource usage between SSP and MNO considering REQ-CH\_SAT\_PH3\_BH-01. This investigation covers the following:
+- identification of the charging architecture for the satellite resource usage between SSP and MNO;
+### 6.3.4 Possible solutions
+#### 6.3.4.1 Solution #3.1: CDR in MNO for SSP to perform wholesale to MNO
+##### 6.3.4.1.1 General description
+
+Statement: Solution #3.1 is titled “CDR in MNO for SSP to perform wholesale to MNO”. (according to 3GPP Rel-19, TS 28.846 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"d4c79376e20c","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 5.20 /<X>/IMS_EmergencyCalls/<X>/Country..... | 17
+5.21 /<X>/IMS_EmergencyCalls/<X>/Country/Network ..... | 18
+5.22 /<X>/Ext ..... | 18
+<b>Annex A (informative): Management Object DDF.....</b> | <b>19</b>
+<b>Annex B (informative): Change history.....</b> | <b>29</b>
+
+[2] - Values: <Mobile Network Code>
+The UE shall only use the information stored in the Network leaf when emergency call procedures over IMS are disabled (i.e. The IMS\_EmergencyCalls value is set to ""1""). Furthermore, the UE shall interpret the information stored in the Network leaf, if exists, in conjunction with the corresponding Country node.
+## 5.22 /<X>/Ext
+- Occurrence: ZeroOrOne
+- Format: node
+# Annex A (informative): Management Object DDF
+
+Question: What is the defined occurrence cardinality for the **Network** leaf in the IMS_EmergencyCalls management object? (according to 3GPP Rel-19, TS 24.305 v19.0.0)
+Options:
+A. ZeroOrOne
+B. OneOrMore
+C. OneOrZero
+D. ZeroOrMore
+Answer with only the letter of the correct option.","A"
+"d56e3877589c","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] To realise dynamic policies, the Media AF shall interact with the PCF using one of the following methods:
+A. If the Media AF is deployed in the Trusted DN, it may directly invoke the *Npcf\_PolicyAuthorization* service at reference point N5, as specified in TS 29.514 [18].
+NOTE 2: It is the responsibility of the Media AF in this case to discover and track changes to the PCF instance responsible for the PDU Session supporting the media streaming session at reference point M4 using the discovery services provided by the NRF and/or BSF.
+B. If the Media AF is deployed outside the Trusted DN, or if it is more convenient for a Media AF deployed in the Trusted DN to do so, it invokes the *Nnef\_AFSessionWithQoS* and/or *Nnef\_ChargeableParty* services exposed by the NEF, as specified in clauses 4.4.9 and 4.4.8 respectively of TS 29.522 [19], to indirectly invoke the PCF at reference point N33.
+
+[2] If it supports the Network Assistance feature, the Media AF shall offer the bit rate recommendation (throughput estimation) and delivery boost request API based on existing Policy Templates that match the filtering criteria for a media streaming session, and the Media AF shall interact with the PCF using one of the following methods:
+- A. If the Media AF is deployed in the Trusted DN, it may directly invoke the *Npcf\_PolicyAuthorization* service at reference point N5, as specified in TS 29.514 [18].
+NOTE 2: It is the responsibility of the Media AF in this case to discover and track changes to the PCF instance responsible for the PDU Session supporting the media streaming session at reference point M4 using the discovery services provided by the NRF and/or BSF.
+
+Statement: If the Media AF is deployed in the Trusted DN, it may directly invoke the *Npcf_PolicyAuthorization* service at reference point N5. (according to 3GPP Rel-19, TS 26.510 v19.1.0)
+Answer with only TRUE or FALSE.","TRUE"
+"d676aeec30b5","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] #
+The denotation of the Supplementary Information and the order of entry are specified in annex B. Supplementary Information Codes for the Teleservices and Bearer Services are given in annex C.
+The following procedures shall be used for application of supplementary services to the call set-up procedure:
+\*SCn\*SI#DN SEND;
+where SC is the service code defined in annex B and \*SI is an optional field which may be applicable to service SC. The ""n"" is a single digit used to indicate the numbering plan, profile, priority, etc. according to the service being applied. For simplicity of presentation, the leading \* is shown on the assumption that the action is to activate (switch on) the required service. However, for a deactivation (or switch off), this would become:
+#SCn\*SI#DN SEND;
+It is assumed that the \*# (interrogation) will not apply to call set-up.
+
+[2] - 1) UE-OFF: The UE is in OFF-condition. This means that the equipment is not active as an UE in a PLMN.
+- 2) WAIT: Waiting for the completion of the UE access conditions, which are related to the type of UE and to the PLMN, where in the UE is roaming (e.g. location updating).
+- 3) ENTER CARD: Request for entering of the subscriber card, (e.g. when no built in SIM module is available).
+- 4) ENTER PIN: Request for entering of the correct PIN.
+- 5) FAILURE TREATMENT: Waiting for removal the actual failure condition.
+- 6) ENTER PLMN: Request for selection of PLMN.
+- 7) SERV-AV: The UE is in a ready state. PLMN services are available to the user.
+- 8) In Case of Emergency (ICE) When a star key is pressed three times (\*\*\*), the UE is unlocked and ICE information is available unless the subscriber has decided to prevent the display of the ICE information.
+
+Statement: In the service request syntax, the leading “*” character indicates a deactivation (switch off) of the service. (according to 3GPP Rel-19, TS 22.030 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"d78a682c6454","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - 2) Adjust the input power to the Repeater to create the maximum nominal Repeater output power at maximum gain.
+- 3) Measure the Peak Code Domain Error for both paths uplink and downlink of the Repeater.
+### 10.2.5 Test requirements
+The peak code domain error measured according to subclause 10.2.4.2 shall not exceed -30 dB at spreading factor 16.
+# 11 Input Intermodulation
+
+[2] The code domain error is computed by projecting the error vector power onto the code domain at a specific spreading factor. The error power for each code is defined as the ratio to the mean power of the reference waveform expressed in dB. And the Peak Code Domain Error is defined as the maximum value for Code Domain Error. The measurement interval is one timeslot.
+The peak code domain error shall not exceed -30 dB at spreading factor 16.
+### 10.2.3 Test purpose
+### 10.2.4 Method of test
+
+Question: According to the test requirements, what is the maximum allowed Peak Code Domain Error when the spreading factor is 16? (according to 3GPP Rel-19, TS 25.153 v19.0.0)
+Options:
+A. -30 dB
+B. -28 dB
+C. -31 dB
+D. -32 dB
+E. -35 dB
+Answer with only the letter of the correct option.","A"
+"dbfb2b1e171e","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] In this example, a call request (ISUP IAM) makes an entry from the PLMN of the originating user (calling party) into the home PLMN of the terminating user (called party). The first entry point of the PLMN of the terminating user is the Gateway MSC (GMSC). The call request is a form of an ISUP IAM (Initial Address Message) and contains the called party number (MSISDN).
+In this example the MSISDN of the called party is +12134567897
+##### **2. MAP Send Routing Information (SRI) (GMSC to HSS)**
+
+[2] The CAMEL IDP message contains at least:
+- the calling party number;
+- the called party number;
+- the type of call; and
+- information from the T-CSI IE received by the GMSC in the SRI ACK from the HSS. This includes the CAMEL service key.
+##### 6. Reroute to IMS determination
+The gsmSCF invokes PNM redirection service logic to determine whether the call needs to be rerouted to the default UE located in the IM CN subsystem for UE redirection.
+##### 7. CAMEL CONNECT (gsmSCF to GMSC)
+The CAMEL service function causes the gsmSCF to respond to the CAMEL IDP message with a CAMEL CONNECT message containing
+MSISDN of default UE: 12134567897
+##### 8. IAM#2(GMSC to MGCF)
+The GMSC generates the IAM#2 containing the MSISDN of the default UE at which the call is to be redirected and signals it to the MGCF.
+MSISDN of default UE: 12134567897
+
+Statement: In the example, the ISUP Initial Address Message (IAM) contains the called party number +12134567897. (according to 3GPP Rel-19, TS 24.259 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"e00c99ed1f57","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Detailed procedures for exchange of and location updating information between visitor and home location registers are given in 3GPP TS 29.002 [8]. Below follows an overview of these procedures.
+#### 3.6.1.1 Location updating procedure
+This procedure is used when an MS registers with a Visitor Location Register.
+The VLR may also allocate an optional identity for the MS at location updating: the Local Mobile Station Identity (see 3GPP TS 23.003 [3]).
+
+[2] - a pre-Rel-8 MS will initiate a location updating if it roams back to the previous Location Area (allowed), i.e. to the location area whose identity is already stored in the MS, after having received the reject cause #13 or #15; otherwise the location updating may not be initiated and mobile terminated calls may not be delivered until the next mobile originated activity or periodic location update (see 3GPP TR 29.994 [18]).
+
+Question: During the location updating procedure, which optional identity may the Visitor Location Register (VLR) allocate for the mobile station (MS)? (according to 3GPP Rel-19, TS 23.012 v19.0.0)
+Options:
+A. Local Mobile Station Identity
+B. Temporary Mobile Subscriber Identity
+C. Global Unique Identifier
+Answer with only the letter of the correct option.","A"
+"e34168cebb16","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 6.2.3.1.6 | UE location information request ..... | 23
+6.2.3.1.7 | UE location information confirm ..... | 23
+6.2.4 | UE side only operations..... | 23
+6.2.4.1 | Dedicated control SAPs ..... | 23
+6.2.4.1.1 | Connection loss indication ..... | 23
+6.3.5 | QoS ..... | 24
+
+[2] 22
+6.2.3.1 | Dedicated control SAPs ..... | 22
+6.2.3.1.1 | Position update indication ..... | 22
+6.2.3.1.2 | Connection loss indication ..... | 22
+6.2.3.1.3 | Streamlining required indication ..... | 22
+6.2.3.1.4 | Branch establishment request..... | 22
+6.2.3.1.5 | Branch establishment confirm..... | 22
+
+Question: Which section number in the table of contents corresponds to the ""UE location information confirm"" dedicated control SAP? (according to 3GPP Rel-19, TS 23.110 v19.0.0)
+Options:
+A. 6.2.3.1.6
+B. 6.2.2.4.1
+C. 6.2.4.1.1
+D. 6.2.3.1.5
+E. 6.2.3.1.7
+Answer with only the letter of the correct option.","E"
+"e76cb2e2f0fb","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] In case of inter-MME TAU, Tracking Area/EPS Location Update REPORT Record shall be sent in the following cases:
+- when the target's UE moves to the new MME.
+In addition to the case of Tracking Area Update, a Tracking Area/EPS Location Update REPORT Record shall also be sent in the following cases:
+- the target's UE performs an UE triggered service request.
+**Table 10.5.1.1.6: UE requested PDN connectivity REPORT Record**
+
+[2] - the target's UE performs an E-UTRAN detach procedure including via a HeNB;
+- the target's UE is unsuccessful at performing an EPS bearer activation procedure;
+- the target's UE performs an UE requested bearer resource modification;
+- the target's UE performs a tracking area/EPS location update;
+- the target's UE performs an UE requested PDN connectivity procedure;
+- the target's UE performs an UE requested PDN disconnection procedure;
+
+Question: According to the specification, in which of the following situations must a Tracking Area/EPS Location Update REPORT Record be sent? (according to 3GPP Rel-19, TS 33.108 v19.0.0)
+Options:
+A. When the UE initiates a periodic registration update.
+B. When the UE releases a secondary PDN connection.
+C. When the UE performs an UE‑triggered service request.
+Answer with only the letter of the correct option.","C"
+"e873c3a8a71b","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] Pre-conditions:
+1. The TSN CNC has stored the 5GS TSN Bridge information received from the NRM server acting as TSN AF.
+```
+sequenceDiagram
+participant 5GS
+participant NRM server
+participant VAL server
+Note right of NRM server: 1. Request TSN Bridge configuration
+Note left of NRM server: 2. AF request procedure
+Note right of NRM server: 3. Respond with TSN Bridge configuration
+Sequence diagram for TSN Bridge configuration procedure
+
+[2] 2-1: TSN Bridge information reporting procedure**
+2. Whenever there is a new or updated bridge information the NRM server interacts with the TSN CNC and reports the TSN Bridge information to register a new TSN Bridge or update an existing TSN Bridge. The TSN CNC stores the TSN Bridge information and confirms to the NRM server.
+#### 14.3.8.3 5GS TSN Bridge configuration procedure
+Pre-conditions:
+
+Question: Through which N‑interface does the NRM server trigger the AF request procedure in the TSN Bridge configuration? (according to 3GPP Rel-19, TS 23.434 v19.5.0)
+Options:
+A. N2
+B. N1
+C. N5
+D. N6
+E. N3
+Answer with only the letter of the correct option.","B"
+"ec037bcd8eb5","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The R99+ VLR/SGSN shall accept authentication if a valid SRES is received in response of a UMTS challenge (RAND, AUTN) over A or Gb-Interface. This will happen in case a UICC is inserted in a ME that is not capable of UMTS AKA and is attached to a GSM BSS. In this case the R99+ VLR/SGSN uses function c2 to convert RES (from the quintet) to SRES to verify the received SRES.
+
+[2] In this case, the GSM user response SRES and the 64-bit GSM cipher key $K_c$ are derived from the UMTS user response RES and the UMTS cipher/integrity keys CK and IK. A R98- VLR/SGSN uses the stored $K_c$ and RES and a R99+ VLR/SGSN derives the SRES from RES and $K_c$ from CK, IK.
+
+Question: Which conversion function does the R99+ VLR/SGSN use to convert RES to SRES when authenticating a subscriber whose ME cannot perform UMTS AKA? (according to 3GPP Rel-19, TS 33.102 v19.0.0)
+Options:
+A. It uses function c3 to convert RES to SRES.
+B. It uses function c1 to convert RES to SRES.
+C. It uses function c2 to convert RES to SRES.
+Answer with only the letter of the correct option.","C"
+"ee63abf5fb06","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] In this collaboration, the DVB-MABR *Multicast gateway* function could, for example, play the role of the 5MBS-Aware Application.
+This collaboration is further described in clause 7.2.2.3 below.
+#### 7.2.2.2 Interworking architecture for Collaboration C
+
+[2] In the UE:
+3. The *Content playback* function and the *Multicast rendezvous service* are realised as a 5MBS-Aware Application.
+4. The *Multicast gateway* function is realised by the 5MBS Client.
+- The 5MBS AS may act as a unicast proxy for the external *Content hosting* function.
+6. Reference point **L** is realised by MBS-7.
+
+Question: In Collaboration D, which function is cited as an example that could act as the 5MBS‑Aware Application? (according to 3GPP Rel-19, TS 26.802 v19.1.0)
+Options:
+A. MBS‑7 Media Reassembly Service
+B. 5G Core Network Function (5GC NF)
+C. DVB‑MABR Multicast gateway
+D. UE Application Layer Manager
+Answer with only the letter of the correct option.","C"
+"eea91e42a160","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - $P_{\text{in,p,AC}} + 10\text{dB}$ for RF repeater type 1-C;
+- $P_{\text{in,p,AC}} + 10\text{dB}$ for NCR type 1-C,
+- $P_{\text{in,p,TABC}} + 10\text{dB}$ for NCR type 1-H.
+Set the input signal to the representative connectors under test according to the applicable test configuration in clause 4.8 using the corresponding test models in clause 4.9.2 at the input power intended to produce the maximum rated output power, $P_{\text{rated,in, AC}} + 10\text{dB}$ .
+
+[2] 1 in
+clause 4.9.2 at the input power intended to produce the maximum rated output power for RF repeater and using the corresponding test models NCRDL-FR1-TM1.1 and NCRUL-FR1-TM1.1 in clause 4.9A.2 at the input power intended to produce the maximum rated output power for NCR.
+- $P_{\text{in,p,AC}} + 10\text{dB}$ for RF repeater type 1-C;
+- $P_{\text{in,p,AC}} + 10\text{dB}$ for NCR type 1-C,
+- $P_{\text{in,p,TABC}} + 10\text{dB}$ for NCR type 1-H.
+For NCR-MT, set the NCR-MT transmitting with declared maximum output power according to the applicable test configuration in clause 4.7 using the corresponding test models NCRUL-FR1-TM1.1 in clause 4.9.2.
+
+Statement: When NCR‑Fwd and NCR‑MT transmit simultaneously, the input signal for NCR type 1‑C is set to the maximum rated output power plus 10 dB (P₍in,p,AC₎ + 10 dB). (according to 3GPP Rel-19, TS 38.115-1 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"f1c2d060d4de","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] # 5a The RA1' Function
+The RA1' function is used to adapt between the synchronous data rates and the radio interface rates, i.e. it maps the data provided in the Iu UP SDUs into modified V.110 60 bit frame structure. It is specified in 3GPP TS 44.021.
+In the BSS, the RA1' function is only applicable in GERAN Iu mode if TCH/F9.6 channel coding is used.
+# 6 The RA1"" Function
+The RA1"" function shall be used for converting between synchronous user rates of 48 and 56 kbit/s and the 'intermediate' rate of 64 kbit/s in A/Gb mode.
+Note, RA1"" is a 3GPP-specific term which is used for the one-step adaptation of 48 and 56 kbit/s rates into 64 kbit/s as specified in ITU-T V.110. For the purposes of 3GPP specifications the term 'intermediate rate' is used for the resulting 64 kbit/s rate although this is not done in ITU-T V.110.
+
+[2] The BSS uses the information contained in the ASSIGNMENT REQUEST message on the A-interface (see 3GPP TS 48.008) to set the ""E bits"" and to map the ""D bits"" as shown below, as well as to choose the correct channel coding.
+# --- 4 The RA0 Function
+The RA0 function is specified in 3GPP TS 44.021.
+# --- 5 The RA1 Function
+This function shall be used to adapt between the synchronous user rates, or the output of the RA0 function or Split/Combine function and the intermediate rate of 8, 16, 32 or 64 kbit/s.
+For multislot operations RA1 applies per substream. RA1 applies only if TCH/F4.8 or TCH/F9.6 is used for user rates up to 38,4 kbit/s. The RA1 function is only applicable for A/Gb mode.
+
+Statement: The RA1' function is used to adapt between synchronous user rates of 48 kbit/s and 56 kbit/s and the intermediate rate of 64 kbit/s in A/Gb mode. (according to 3GPP Rel-19, TS 48.020 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"f3d308feeb31","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 3 Test Requirements
+For a *repeater type 1-C* operating at *passband* below 2496 MHz, the ACRR requirements in table 6.9.2.3.3-1 shall apply in downlink. In normal conditions the ACRR for downlink shall be higher than the value specified in the Table 6.9.2.3.3-1.
+For a *NCR-Fwd type 1-H* operating at *passband* below 2496 MHz, the ACRR requirements in table 6.9.2.3.3-1 shall apply in downlink. In normal conditions the ACRR for downlink between corresponding input/output TAB connectors shall be higher than the value specified in the Table 6.9.2.3.3-1.
+**Table 6.9.2.3.3-1: Repeater Downlink ACRR below 2496MHz**
+
+[2] For a *NCR-Fwd type 1-H* operating at *passband* above 2496 MHz, the ACRR requirements in table 6.9.2.3.3-1a shall apply in downlink. In normal conditions the ACRR for downlink between corresponding input/output TAB connectors shall be higher than the value specified in the Table 6.9.2.3.3-1a.
+**Table 6.9.2.3.3-1a: Repeater Downlink ACRR above 2496 MHz**
+
+Statement: For a repeater type 1-C operating at a passband below 2496 MHz, the downlink ACRR requirements in Table 6.9.2.3.3‑1 shall apply. (according to 3GPP Rel-19, TS 38.115-1 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"f738de2f24be","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - receipt of the minimum set of emergency related data (MSD) in an INVITE or INFO request;
+- the EmergencyCallData.eCall.MSD Info-Package and the ability to request an updated MSD by including an ""application/EmergencyCallData.Control+xml"" MIME body part containing a ""request"" element with an ""action"" attribute set to ""send-data"" and a ""datatype"" attribute set to ""eCall.MSD"" in an INFO request as defined in RFC 8147 [244];
+
+[2] 6B, respectively, if the UE receives an INFO request with:
+- 1) an Info-Package header field set to ""EmergencyCallData.eCall.MSD"" as defined in RFC 8147 [244];
+- a) an ""application/EmergencyCallData.Control+xml"" MIME body part as defined in RFC 8147 [244] containing a ""request"" element with an ""action"" attribute set to ""send-data"" and a ""datatype"" attribute set to ""eCall.MSD""; and
+
+Question: When requesting an updated Minimum Set of Data (MSD) via an INFO request, which value must the **action** attribute be set to? (according to 3GPP Rel-19, TS 24.229 v19.2.0)
+Options:
+A. update-data
+B. send-data
+C. retrieve
+D. store-data
+E. fetch-data
+Answer with only the letter of the correct option.","B"
+"f75c67c83d6b","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] 1. The consumer (VAL server, API provider) sends a service API event subscription request to the ADAE server to receive analytics for one or more service APIs.
+2. Upon receiving the subscription request from the subscribing entity, the ADAE server checks for the relevant authorization for the event subscription. If the authorization is successful, the ADAE server stores the subscription information.
+3. The ADAE server sends a service API event subscription response indicating successful subscription.
+4. Upon sending the subscription response, the ADAE server requests to collect API logs to be used to derive analytics and triggers API invocation log pull request towards the CAPIF core function. The API invocation log fetch request indicates the API (or list of APIs) for which logs are required. Based on the ADAE server deployment, this can be a Query service API log request which is performed via CAPIF\_Auditing API as specified in 3GPP TS 23.222 [8].
+5. The CCF authorizes the request and fetches the API logs from the storage unit. CCF then sends the requested information to the ADAE server via a query service API log response.
+6.
+
+[2] ```
+Sequence diagram illustrating the Service API analytics procedure. The participants are A-ADRF, ADAE server, CAPIF Core Function, and Consumer. The sequence of messages is: 1. Service API event subscription request from Consumer to ADAE server; 2. Check authorization for subscription and store subscription info (internal ADAE server step); 3. Service API event subscription response from ADAE server to Consumer; 4. subscribe for logs report for all service API invocations for target API(s) (internal ADAE server step); 5. Fetch API logs and sends API invocation logs report (internal ADAE server step); 6. Historical service API logs request from ADAE server to A-ADRF; 7. Historical service API logs response from A-ADRF to ADAE server; 8. Authorize and anonymize invoker's info / derive service API analytics (internal ADAE server step); 9. Service API analytics notification from ADAE server to Consumer.
+**Figure 8.6.2-1: Service API analytics procedure**
+
+Statement: The ADAE server sends a service API event subscription request to the CAPIF core function. (according to 3GPP Rel-19, TS 23.436 v19.3.0)
+Answer with only TRUE or FALSE.","FALSE"
+"f799eebeb9c3","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] - The repeater RF Bandwidth of each supported operating band shall be the declared maximum repeater RF Bandwidth in multi-band operation (D.12).
+- The number of carriers of each supported *operating band* shall be sufficient to fill all of the *passbands* with one or two carriers (depending on the passband bandwidth). Carriers shall be selected according to 4.7.2 and shall first be placed at the outermost edges of the declared repeater Radio Bandwidth. Additional carriers shall next be placed at the repeater RF Bandwidths edges, if possible.
+- Each concerned band shall be considered as an independent band and the carrier placement in each band shall be according to RTC1, where the declared parameters for multi-band operation shall apply. The mirror image of the single-band test configuration shall be used in each alternate band(s) and in the highest band.
+
+[2] Wanted signal type | NR signal, filling all supported <i>passbands</i> in the operating band and with sufficient carriers to fill each <i>passband</i> . Minimum defined SCS for the operating band
+Interfering signal type | NR signal, with the minimum SCS and channel bandwidth defined in the operating band in [2]
+Interfering signal level | <i>Rated total output power</i> ( $P_{\text{rated,t,AC}}$ or $P_{\text{rated,t,TABC}}$ ) in the <i>passband</i> – 30 dB
+Interfering signal centre frequency offset from the lower/upper edge of the wanted signal or edge of <i>sub-block</i> inside a <i>sub-block gap</i> | $f_{\text{offset}} = \pm \text{minimum pass band} \left( n - \frac{1}{2} \right)$ , for $n=1, 2$ and $3$
+
+Statement: The number of carriers of each supported operating band shall be sufficient to fill all of the passbands with one or two carriers, depending on the passband bandwidth. (according to 3GPP Rel-19, TS 38.115-1 v19.0.0)
+Answer with only TRUE or FALSE.","TRUE"
+"f7c5035a42eb","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] The CTM adapter automatically detects the presence of CTM encoding and provides the necessary conversion to the appropriate ITU-T Recommendation V.18 [4] modem encoding.
+The diagram shows a 'CTM capable Mobile' on the left connected to a 'BSC/Transcoder' (orange box) via an antenna. The mobile sends 'CTM' data to the BSC/Transcoder. The BSC/Transcoder is connected to a 'CTM adapter' (yellow box). The CTM adapter is connected to an 'MSC' (orange box). The MSC is connected to a 'PSTN' (cloud icon). The PSTN is connected to a modem (represented by a modem icon). The CTM adapter, BSC/Transcoder, and MSC are all associated with 'V.18' encoding, as indicated by callouts. The mobile is also associated with 'V.18' encoding.
+
+[2] ## A.2 GTT-Voice specific information for CTM support in or associated with all transcoders in the core network for networks supporting the Iu interface
+For networks with GERAN and UTRAN radio access using the Iu interface, the CTM detection/conversion function may be incorporated in all transcoders where CTM activity can realistically be expected. It is also an option to incorporate a CTM detection/conversion function in separate entity associated with the Transcoder.
+The CTM adapter automatically detects the presence of CTM encoding and provides the necessary conversion to the appropriate ITU-T Recommendation V.18 [4] modem encoding.
+
+Statement: The CTM adapter automatically detects CTM encoding and converts it to the ITU‑T Recommendation V.22 modem encoding. (according to 3GPP Rel-19, TS 23.226 v19.0.0)
+Answer with only TRUE or FALSE.","FALSE"
+"feb8842f1250","Answer using the 3GPP excerpts. Reply with only the answer.
+
+[1] #### 4.4.2.15 EF<sub>PURI</sub> (Phonebook URIs)
+This EF contains the URI address that may be linked to a phonebook entry. Several URI addresses can be attached to one EF<sub>ADN</sub> record, using one or several EF<sub>PURI</sub>. The number of URI addresses may be equal to or less than the amount of records in EF<sub>ADN</sub>. Each record contains a URI address. The first part indicates the URI address, and the second part indicates the reference to the associated record in the EF<sub>ADN</sub> file. This record cannot be shared between several phonebook entries.
+### Structure of EF<sub>PURI</sub>
+
+[2] 10 EF<sub>SNE</sub> (Second Name Entry)
+The phone book also contains the option of a second name entry. The amount of second name entries may be less than or equal to the amount of records in EF<sub>ADN</sub>. Each record contains a second name entry. This record cannot be shared between several phonebook entries.
+##### Structure of EF<sub>SNE</sub>
+
+Statement: An EF<PURI> record can be shared between several phonebook entries. (according to 3GPP Rel-19, TS 31.102 v19.1.0)
+Answer with only TRUE or FALSE.","FALSE"
